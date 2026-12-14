@@ -256,7 +256,7 @@ namespace KAlign.Core.Engine
         /// 원본 HDIA 가 만든 보정후 파일 26개 전부에서 날짜는 보정한 날로, 상태는 C 로, 번호는 입력보다 1 큰 값으로 바뀌었다. 같은 규칙을 따른다.
         /// 날짜는 SnDate(없으면 오늘)를 쓴다. SN 줄이 없거나 형식이 다르면 그대로 둔다.</summary>
         public DateTime? SnDate;
-
+        public Func<string[], string[]> IncSn => WithSn;
         internal string[] WithSn(string[] lines)
         {
             var res = (string[])lines.Clone();

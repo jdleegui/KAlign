@@ -9,11 +9,12 @@
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <RootNamespace>KAlign.App</RootNamespace>
     <AssemblyName>K-align</AssemblyName>
-    <TargetFrameworkVersion>v4.6.1</TargetFrameworkVersion>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
     <LangVersion>7.3</LangVersion>
     <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
     <Deterministic>true</Deterministic>
+    <TargetFrameworkProfile />
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
     <PlatformTarget>x86</PlatformTarget>
@@ -53,56 +54,138 @@
     <Compile Include="Common\ThemeColors.cs" />
     <Compile Include="Common\UiKit.cs" />
     <Compile Include="Common\SimulationLauncher.cs" />
-    <Compile Include="Controls\CardHeader.cs" />
-    <Compile Include="Controls\ColorSplitContainer.cs" />
+    <Compile Include="Controls\CardHeader.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\ColorSplitContainer.cs">
+      <SubType>Component</SubType>
+    </Compile>
     <Compile Include="Controls\DevChart.cs" />
-    <Compile Include="Controls\HoleMapView.cs" />
-    <Compile Include="Controls\HeaderBar.cs" />
-    <Compile Include="Controls\SectionBox.cs" />
-    <Compile Include="Controls\StatCard.cs" />
-    <Compile Include="Controls\ImagePanel.cs" />
-    <Compile Include="Controls\MachineControl.cs" />
-    <Compile Include="Controls\MenuRadioButton.cs" />
-    <Compile Include="Controls\NCDiffBox.cs" />
-    <Compile Include="Controls\RoundButton.cs" />
+    <Compile Include="Controls\HoleMapView.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\HeaderBar.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\SectionBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\StatCard.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\ImagePanel.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\MachineControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\MenuRadioButton.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\NCDiffBox.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\RoundButton.cs">
+      <SubType>Component</SubType>
+    </Compile>
     <Compile Include="Dev\DevRunner.cs" />
-    <Compile Include="Forms\FrmAxisSetting.cs" />
-    <Compile Include="Forms\FrmDevChart.cs" />
-    <Compile Include="Forms\FrmHoleMap.cs" />
-    <Compile Include="Forms\FrmMain.cs" />
-    <Compile Include="Forms\FrmOpen.cs" />
-    <Compile Include="Forms\FrmPartTrace.cs" />
-    <Compile Include="Forms\FrmSaveReport.cs" />
-    <Compile Include="Menus\WorkMenu_Main.cs" />
-    <Compile Include="Menus\WorkMenu_NC.cs" />
-    <Compile Include="Menus\WorkMenu_Report.cs" />
-    <Compile Include="Menus\WorkMenu_Send.cs" />
+    <Compile Include="Forms\FrmAxisSetting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FrmDevChart.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FrmHoleMap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FrmMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FrmOpen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FrmPartTrace.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FrmSaveReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Menus\WorkMenu_Main.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Menus\WorkMenu_NC.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Menus\WorkMenu_Report.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Menus\WorkMenu_Send.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Views\GridStyle.cs" />
-    <Compile Include="Views\WorkView_MainCMMData.cs" />
-    <Compile Include="Views\WorkView_MainNCData.cs" />
-    <Compile Include="Views\WorkView_MainResult.cs" />
-    <Compile Include="Views\WorkView_NC.cs" />
-    <Compile Include="Views\WorkView_Report.cs" />
-    <Compile Include="Views\WorkView_Send.cs" />
-    <Compile Include="Views\WorkView_Title.cs" />
+    <Compile Include="Views\WorkView_MainCMMData.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\WorkView_MainNCData.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\WorkView_MainResult.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\WorkView_NC.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\WorkView_Report.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\WorkView_Send.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\WorkView_Title.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
-    <Content Include="Config.ini"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
-    <Content Include="HoleChart.xml"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
-    <Content Include="HoleMap\hole_map.json"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
-    <Content Include="HoleMap\TOP_base.png"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
-    <Content Include="HoleMap\BOTTOM_base.png"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
-    <Content Include="HoleMap\FRONT_base.png"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
-    <Content Include="HoleMap\BACK_base.png"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
-    <Content Include="HoleMap\LEFT_base.png"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
-    <Content Include="HoleMap\RIGHT_base.png"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
-    <Content Include="Simulation\ksim.html"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
+    <Content Include="Config.ini">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="HoleChart.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="HoleMap\hole_map.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="HoleMap\TOP_base.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="HoleMap\BOTTOM_base.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="HoleMap\FRONT_base.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="HoleMap\BACK_base.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="HoleMap\LEFT_base.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="HoleMap\RIGHT_base.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Simulation\ksim.html">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
     <!-- 시뮬레이션 검증이 기본으로 쓰는 가공 NC 프로그램(OP40 호기별 폴더, OP50·OP60 의 HTH20_OP## 폴더). 새 파일을 넣으면 자동으로 출력 폴더에 복사된다. -->
-    <Content Include="NcPrograms\**\*.*"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
-    <Content Include="Version.ini"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
+    <Content Include="NcPrograms\**\*.*">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Version.ini">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\K-align.Core\K-align.Core.csproj">

@@ -9,10 +9,11 @@
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <RootNamespace>KAlign.Tests</RootNamespace>
     <AssemblyName>K-align.Tests</AssemblyName>
-    <TargetFrameworkVersion>v4.6.1</TargetFrameworkVersion>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
     <LangVersion>7.3</LangVersion>
     <Deterministic>true</Deterministic>
+    <TargetFrameworkProfile />
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
     <PlatformTarget>x86</PlatformTarget>
@@ -53,7 +54,10 @@
     <Compile Include="SkipSaveTests.cs" />
     <Compile Include="GoldenDataTests.cs" />
     <Compile Include="SimulationPayloadTests.cs" />
-    <None Include="..\TestData\PartTrace\trace_261128232013.json"><Link>TestData\PartTrace\trace_261128232013.json</Link><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></None>
+    <None Include="..\TestData\PartTrace\trace_261128232013.json">
+      <Link>TestData\PartTrace\trace_261128232013.json</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
     <Compile Include="SampleTests.cs" />
     <Compile Include="TestRunner.cs" />
     <Compile Include="UnitTests.cs" />
@@ -63,17 +67,45 @@
     <Compile Include="VerifyFiles.cs" />
     <Compile Include="HdiaCompareDump.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <None Include="app.config" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="..\TestData\HoleChart.xml"><Link>TestData\HoleChart.xml</Link><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></None>
-    <None Include="..\TestData\O7013_after.NC"><Link>TestData\O7013_after.NC</Link><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></None>
-    <None Include="..\TestData\O7013_before.NC"><Link>TestData\O7013_before.NC</Link><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></None>
-    <None Include="..\TestData\F9\O7513_F9.NC"><Link>TestData\F9\O7513_F9.NC</Link><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></None>
-    <None Include="..\TestData\F9\O7013_F9.NC"><Link>TestData\F9\O7013_F9.NC</Link><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></None>
-    <None Include="..\TestData\OP40_4_measure.txt"><Link>TestData\OP40_4_measure.txt</Link><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></None>
-    <None Include="..\TestData\Config.test.ini"><Link>TestData\Config.test.ini</Link><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></None>
-    <None Include="..\TestData\Config.op40_verify.ini"><Link>TestData\Config.op40_verify.ini</Link><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></None>
-    <None Include="..\TestData\expected.txt"><Link>TestData\expected.txt</Link><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></None>
+    <None Include="..\TestData\HoleChart.xml">
+      <Link>TestData\HoleChart.xml</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="..\TestData\O7013_after.NC">
+      <Link>TestData\O7013_after.NC</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="..\TestData\O7013_before.NC">
+      <Link>TestData\O7013_before.NC</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="..\TestData\F9\O7513_F9.NC">
+      <Link>TestData\F9\O7513_F9.NC</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="..\TestData\F9\O7013_F9.NC">
+      <Link>TestData\F9\O7013_F9.NC</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="..\TestData\OP40_4_measure.txt">
+      <Link>TestData\OP40_4_measure.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="..\TestData\Config.test.ini">
+      <Link>TestData\Config.test.ini</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="..\TestData\Config.op40_verify.ini">
+      <Link>TestData\Config.op40_verify.ini</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="..\TestData\expected.txt">
+      <Link>TestData\expected.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\K-align.Core\K-align.Core.csproj">

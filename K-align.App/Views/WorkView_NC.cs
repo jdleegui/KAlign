@@ -36,7 +36,7 @@ namespace KAlign.App
             System.Collections.Generic.List<int> idx;
             if (CurrentFilterIndex == 0) { org = s.OrgCoordinateLines; mod = s.ModCoordinateLines; idx = s.ModCoordinateIndex; }
             else { org = s.OrgFeatureLines; mod = s.ModFeatureLines; idx = s.ModFeatureIndex; }
-            ncDiffBoxData.LoadContents(org, mod);
+            ncDiffBoxData.LoadContents(org, s.IncSn(mod));
             foreach (int n in idx)
                 if (n >= 0 && n < org.Length && n < mod.Length)
                     ncDiffBoxData.HighlightDiffLine(s.IsFanuc, n, org[n], mod[n], ThemeColors.crDiffHighlight);
