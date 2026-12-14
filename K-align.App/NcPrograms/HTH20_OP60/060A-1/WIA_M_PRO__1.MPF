@@ -1,0 +1,292 @@
+;N_WIA_M_PRO_MPF V7.00.18
+;APPLIED AT 2015.4.5 FOR WH50TFC
+;=====================================================
+DEF BOOL CARRY_OUT_MODE_ON_MC_STOP=1;M/C STOP-->1
+DEF INT WAIT_TOOL
+;=====================================================
+CALL "/_N_WKS_DIR/_N_APPLICATION_WPD/_N_INI_MAC_SPF"
+TOOL_LENGTH_CHECK
+TOOL_PAR
+;=====================================================
+$A_OUT[25] = 0    ;AIR_0 NG CANCEL TO PLC
+;============
+;FIX CLAMP
+;============
+IF FIXTURE_ALL_CLAMPED<>1
+ CALL "/_N_WKS_DIR/_N_APPLICATION_WPD/_N_FIX_CLAMPING_SPF"
+ENDIF
+
+;===============================
+; Machine Position Safety Check
+;===============================
+CALL "/_N_WKS_DIR/_N_APPLICATION_WPD/_N_SAFETY_CHECK_SPF"
+
+;============
+; WARM-UP
+;============
+IF (WARM_UP_BUTTON==1)
+  CALL "/_N_WKS_DIR/_N_WARM_UP_WPD/_N_WARM_UP_SPF"
+  M94 M95
+  STOPRE
+ENDIF
+
+;======================
+; Work Existence Check
+;======================
+IF (CYCLE_WITH_GANTRY_LOADER==TRUE)
+    IF (AIR_ZERO_OK<>1)AND(WORK_EXIST_MEMORY_STATUS<>1)AND(WORK_EXIST<>1)AND(WORK_CUTTING_FINISH<>1)AND(MCODEH30==0)
+     GOTOF LOADING
+    ENDIF
+
+    IF (AIR_ZERO_OK<>0)AND(WORK_EXIST_MEMORY_STATUS<>0)AND(WORK_EXIST<>0)AND(WORK_CUTTING_FINISH<>0)AND(MCODEH30==999)
+     GOTOF UNLOADING
+   ENDIF
+    IF (AIR_ZERO_OK<>1)AND(WORK_EXIST_MEMORY_STATUS==1)AND(WORK_EXIST==1)AND(WORK_CUTTING_FINISH<>1)
+     GOTOF FIN
+    ENDIF
+ENDIF
+
+;================
+CYLC:
+;================
+LOOP
+
+;============
+; Clamp Check
+;============
+IF (FIXTURE_ALL_CLAMPED<>1) GOTOF FIX_NOT_CLAMP
+
+;============
+; WARM-UP
+;============
+IF (SPINDLE_WARM_UP_REQUEST==1)OR(AXIS_WARM_UP_REQUEST==1)OR(WARM_UP_BUTTON==1)
+  CALL "/_N_WKS_DIR/_N_WARM_UP_WPD/_N_WARM_UP_SPF"
+  M94 M95
+  STOPRE
+ENDIF
+
+;============
+; Air-0 Check
+;============
+IF(WORK_EXIST==1) OR (WORK_EXIST_MEMORY_STATUS==1)
+  IF (OPT_AIR_ZERO) AND (WITHOUT_PART_CUTTING<>1)
+;======================================================================
+IF WORK_CUTTING_FINISH<>1
+RE_LOADING
+ENDIF
+;=======================================================================
+       G4 F0.5
+       IF $A_IN[32]==1 GOTOF FIN
+       STOPRE
+;=======================================================================
+  ENDIF
+ELSE
+  IF(WITHOUT_PART_CUTTING<>1)
+;   GOTOF NO_WORKPIECE
+  ENDIF
+ENDIF
+
+IF (CYCLE_WITH_GANTRY_LOADER==TRUE)
+;============
+; NG PART
+;============
+      IF(NG_WORKPIECE==TRUE)
+        M29 ;CUTING FINISHED
+        GOTOF UNLOADING
+      ENDIF
+
+;============
+; BY-PASS
+;============
+     IF GANTRY_CYCLE_WITHOUT_WORKPIECE==TRUE
+          G4F10
+          M29 ;CUTING FINISHED
+          GOTOF UNLOADING
+    ELSE
+;============
+; SPC_CHECK
+;============
+        SPC_QC_CHECK:
+        $AC_TIMER[3]=0
+        STOPRE
+        IF (NEW_TOOL_QC_REQ_ON) AND (NTSPC_MACHINING_SETTING_VALUE==0) AND (MCODEH30==0)
+
+          REPEAT
+          MSG(" WAIT--->NOW QC CHECK OK???")
+          IF SPC_CHECK_NG==TRUE
+            SETAL(66714);(SPC WORKPIECE NG)
+            M30
+          ENDIF
+          ID=2 WHEN $AC_TIMER[3]>=500 DO SETAL(66712) ;(SPC WORK QC NOT CHECK ALARM)
+          UNTIL (NEW_TOOL_QC_REQ_ON==1)
+          CANCEL(2)
+          MSG()
+        ENDIF
+        IF NEW_TOOL_QC_REQ_ON==FALSE
+         NTSPC_MACHINING_ACTUAL_VALUE = -1
+        ENDIF
+    ENDIF
+ENDIF
+
+;CC_START_TASK_P("OACM",444,3000)               ;OMATIVE READY
+;CC_IMD_WRITE("OACM",0,0,0,998)		;OMATIVE JOB CANCEL
+;============
+MACHINING:
+;============
+SEC_CYCLE_TIME=FIR_CYCLE_TIME
+FIR_CYCLE_TIME=NOW_CYCLE_TIME
+GAN_TIME=$AC_TIMER[4]
+NOW_CYCLE_TIME=(GAN_TIME+MAC_TIME) ; total cycle time(cutting+gantry loading/unloading time)
+$AC_TIMER[1]= 0 ;MACHINING TIME START
+
+NREP=MCODEH30  MOD 1000
+IF NREP<> 999
+ $A_DBB[1]=100 ; MACHINING TIME CHECK START
+
+  ;============ Touch Probe =============
+  ; CHECK THE WORKPIECE CUTTING PROGRAM
+  ;======================================
+
+  R88=0
+  IF(WITHOUT_PART_CUTTING==1) AND (WORK_EXIST==0) AND (WORK_EXIST_MEMORY_STATUS==0)
+   R88=1
+  ENDIF
+  ID=5 WHENEVER ($R88==1) DO $AA_OVR[S1]=20
+    CALL "/_N_WKS_DIR/_N_APPLICATION_WPD/_N_WORK_TYPE_SPF"
+  CALL "/_N_WKS_DIR/_N_"<<name_op<<"_"<<NAME_PIECE<<"_WPD/_N_OP"<<NAME_OP<<"_"<<NAME_PIECE<<"_SPF"
+  CANCEL(5)
+  STOPRE
+  $A_DBB[1]=255 ; MACHINING TIME CHECK FINISH
+  MAC_TIME=$AC_TIMER[1] ; CUTTING CYCLE TIME STOP
+ENDIF
+M29
+STOPRE
+;============
+; SPC_CHECK
+;============
+IF (NEW_TOOL_QC_REQ_ON) AND (NTSPC_MACHINING_ACTUAL_VALUE >=(NTSPC_MACHINING_SETTING_VALUE-1))
+    REPEAT
+    MSG(" WAIT--->NOW QC CHECK OK???")
+    IF SPC_CHECK_NG==TRUE
+       SETAL(66714);(SPC WORKPIECE NG)
+       M30
+    ENDIF
+    UNTIL (NEW_TOOL_QC_REQ_ON==1)
+    MSG()
+ENDIF
+STOPRE
+
+IF (CYCLE_WITH_GANTRY_LOADER<>1)OR(ONE_CYCLE_STOP==1)
+  GOTOF MC_FINISHED
+  ENDIF
+STOPRE
+
+$AC_TIMER[4]= 0         ; LOADING TIME START
+STOPRE
+;============
+UNLOADING:
+;============
+MSG( "GANTRY  UN_LOADING CALL")
+CALL "/_N_WKS_DIR/_N_APPLICATION_WPD/_N_UNLOAD_POSITION_SPF"
+CALL "/_N_WKS_DIR/_N_APPLICATION_WPD/_N_FIX_UNCLAMPING_SPF"
+;===========================
+M82 ; Gantry Unloading Call
+;===========================
+REPEAT
+ G4 F0.1
+ UNTIL(WORK_EXIST==0)
+STOPRE
+MCODEH30=0
+
+;============
+CARRY_OUT:
+;============
+STOPRE
+IF CARRY_OUT_MODE_ON==1
+ IF CARRY_OUT_MODE_ON_MC_STOP==1
+   GOTOF MC_FINISHED
+ ENDIF
+ENDIF
+MSG()
+
+;============
+LOADING:
+;============
+MSG( "GANTRY  LOADING CALL")
+R91=0
+CALL "/_N_WKS_DIR/_N_APPLICATION_WPD/_N_LOAD_POSITION_SPF"
+CALL "/_N_WKS_DIR/_N_APPLICATION_WPD/_N_FIX_UNCLAMPING_SPF"
+
+MCODEH30=0
+;=======================
+M81;Gantry Loading Call
+;=======================
+ID=3 WHENEVER GANTRY_LOADING_GRIP_OPEN==1 DO $R91=1
+STOPRE
+REPEAT
+ MCODEH30=0
+ M29
+UNTIL(R91==1)
+STOPRE
+MCODEH30=0
+M28;NEW WORKPIECE
+;=====================
+M83;Loading end
+;=====================
+M86;TOP DOOR CLOSE
+
+STOPRE
+STOPRE
+MCODEH30=0
+M28;NEW WORKPIECE
+NTSPC_MACHINING_ACTUAL_VALUE = NTSPC_MACHINING_ACTUAL_VALUE +1 ;   STOPRE
+CANCEL(3)
+MSG()
+
+;============
+;CLAMPING
+;============
+IF FIXTURE_ALL_CLAMPED<>1
+ CALL "/_N_WKS_DIR/_N_APPLICATION_WPD/_N_FIX_CLAMPING_SPF"
+ENDIF
+
+;============
+;NG WORKPIECE
+;============
+IF NG_WORKPIECE==1
+ GOTOF MC_FINISHED
+ENDIF
+;================
+ENDLOOP
+STOPRE
+
+;================
+M30
+
+FIX_NOT_CLAMP:
+SETAL(66713,"FIXTURE CLAMP MISS")
+M30
+
+MC_FINISHED:
+M9  ;ALL COOLANT OFF
+M29 ;CUTING FINISHED
+IF FIXTURE_ALL_CLAMPED<>1
+ CALL "/_N_WKS_DIR/_N_APPLICATION_WPD/_N_FIX_CLAMPING_SPF"
+ENDIF
+M30 ;PROGRAM STOP
+
+FIN:
+STOPRE
+$A_OUT[25] = 1    ;AIR_0 NG OUTPUT TO PLC
+G4 F1
+STOPRE
+SETAL(66711,"AIR-0 ALARM AFTER RELOADING")
+M30 ;PROGRAM STOP
+
+NG_WORKPIECE:
+SETAL(66714,"SPC WORKPIECE NG")
+
+NO_WORKPIECE:
+SETAL(66715,"NO WORK")
+
+M30

@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>K-align NC 시뮬레이션 검증</title>
+<style>
+/* 공구 1개씩 보기: 목록 + 선택 공구 머리글 */
+/* 시각 언어: 가공 도면의 검사 시트. 보정 전=파랑(반투명), 보정 후=빨강(실선), 차이=호박색. 숫자는 고정폭. */
+:root{
+  --bg:#eef1f4; --panel:#ffffff; --ink:#18212b; --mut:#5d6b79; --line:#d3dae1; --soft:#f4f6f8;
+  --before:#2f7df6; --after:#e5322d; --delta:#d98c00; --ok:#1f8a4c; --warn:#b36b00; --bad:#c62828;
+  --ok-bg:#e7f5ec; --warn-bg:#fff3dc; --bad-bg:#fde9e8; --sel:#fff6cc; --add:#e3f4e8; --del:#fbe4e2;
+  --mono:"Cascadia Mono","D2Coding",Consolas,"Malgun Gothic",monospace; --sans:"Malgun Gothic","Segoe UI",system-ui,sans-serif;
+  color-scheme:light;
+}
+:root:not([data-theme="light"]){}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0d1217; --panel:#151c24; --ink:#e4eaf0; --mut:#93a1af; --line:#2a3541; --soft:#1b242d;
+  --before:#5b9bff; --after:#ff5f58; --delta:#f0b030; --ok:#4cc27c; --warn:#f0b030; --bad:#ff6b63;
+  --ok-bg:#16301f; --warn-bg:#352a10; --bad-bg:#3a1a19; --sel:#3b3512; --add:#173523; --del:#3b1d1c; color-scheme:dark;}}
+:root[data-theme="dark"]{
+  --bg:#0d1217; --panel:#151c24; --ink:#e4eaf0; --mut:#93a1af; --line:#2a3541; --soft:#1b242d;
+  --before:#5b9bff; --after:#ff5f58; --delta:#f0b030; --ok:#4cc27c; --warn:#f0b030; --bad:#ff6b63;
+  --ok-bg:#16301f; --warn-bg:#352a10; --bad-bg:#3a1a19; --sel:#3b3512; --add:#173523; --del:#3b1d1c; color-scheme:dark;}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:13px/1.45 var(--sans);overflow:hidden}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--before);outline-offset:1px}
+.app{height:100%;display:grid;grid-template-rows:auto auto 1fr;gap:0}
+.top{display:flex;align-items:center;gap:12px;padding:8px 14px;background:var(--panel);border-bottom:1px solid var(--line);flex-wrap:wrap}
+.top h1{font-size:15px;margin:0;font-weight:700;letter-spacing:.01em}
+.top .sub{color:var(--mut);font-family:var(--mono);font-size:12px}
+.top .sp{flex:1}
+.btn{border:1px solid var(--line);background:var(--soft);padding:5px 11px;border-radius:5px}
+.btn:hover{border-color:var(--before)}
+.btn.pri{background:var(--before);border-color:var(--before);color:#fff}
+.banner{display:flex;align-items:center;gap:12px;padding:8px 14px;border-bottom:1px solid var(--line)}
+.banner.ok{background:var(--ok-bg)} .banner.warn{background:var(--warn-bg)} .banner.alarm{background:var(--bad-bg)}
+.banner .ic{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff}
+.banner.ok .ic{background:var(--ok)} .banner.warn .ic{background:var(--warn)} .banner.alarm .ic{background:var(--bad)}
+.banner .tx{font-weight:700;font-size:14px}
+.banner .sb{color:var(--mut);font-family:var(--mono);font-size:12px}
+.banner .cnt{margin-left:auto;display:flex;gap:6px}
+.badge{padding:2px 9px;border-radius:11px;font-weight:700;font-family:var(--mono);border:1px solid transparent}
+.badge.a{background:var(--bad);color:#fff} .badge.w{background:var(--warn);color:#fff} .badge.i{background:var(--soft);color:var(--mut);border-color:var(--line)}
+.cols{display:grid;grid-template-columns:minmax(300px,30%) minmax(360px,1fr) minmax(320px,34%);gap:8px;padding:8px;min-height:0}
+.col{background:var(--panel);border:1px solid var(--line);border-radius:6px;display:flex;flex-direction:column;min-height:0;min-width:0;overflow:hidden}
+.hd{display:flex;align-items:center;gap:8px;padding:6px 10px;border-bottom:1px solid var(--line);background:var(--soft);font-weight:700}
+.hd .mut{font-weight:400;color:var(--mut)}
+.tabs{display:flex;gap:2px;padding:6px 8px 0;border-bottom:1px solid var(--line);background:var(--soft)}
+.tab{border:1px solid transparent;border-bottom:0;background:none;padding:5px 10px;border-radius:5px 5px 0 0;color:var(--mut)}
+.tab.on{background:var(--panel);border-color:var(--line);color:var(--ink);font-weight:700;margin-bottom:-1px}
+.pill{display:inline-block;min-width:18px;text-align:center;background:var(--delta);color:#fff;border-radius:9px;padding:0 5px;font-size:11px}
+.opt{display:flex;gap:10px;align-items:center;padding:4px 10px;border-bottom:1px solid var(--line);color:var(--mut);font-size:12px;flex-wrap:wrap}
+.ed-head,.ln{display:grid;grid-template-columns:34px 1fr 34px 1fr}
+.ed-head{background:var(--soft);border-bottom:1px solid var(--line);font-size:11px;color:var(--mut);font-weight:700;padding:3px 0}
+.ed-head span:nth-child(2),.ed-head span:nth-child(4){padding-left:6px}
+#editor{overflow:auto;font-family:var(--mono);font-size:12px;flex:1;min-height:90px}
+.ln{border-bottom:1px solid transparent;cursor:default}
+.ln .no{color:var(--mut);text-align:right;padding:0 5px;user-select:none;background:var(--soft)}
+.ln .code{white-space:pre;padding:0 6px;overflow:hidden;text-overflow:clip}
+.ln.chg .l,.ln.del .l{background:var(--del)} .ln.chg .r,.ln.add .r{background:var(--add)}
+.ln.add .l,.ln.del .r{background:repeating-linear-gradient(45deg,transparent 0 4px,var(--line) 4px 5px)}
+.ln[data-w]{cursor:pointer} .ln[data-w]:hover{outline:1px solid var(--before)}
+.ln.sel{outline:2px solid var(--delta);outline-offset:-2px}
+mark.x-del{background:#f5a29b;color:inherit;border-radius:2px} mark.x-add{background:#8fd6a8;color:inherit;border-radius:2px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) mark.x-del{background:#7d2b27} :root:not([data-theme="light"]) mark.x-add{background:#21683d}}
+.gap{color:var(--mut);text-align:center;font-size:11px;background:var(--soft);padding:1px}
+.empty{color:var(--mut);padding:14px;text-align:center}.empty.big{padding:40px 20px;line-height:1.8}
+#prog{border-top:1px solid var(--line);display:flex;flex-direction:column;height:210px}
+#progView{overflow:auto;font-family:var(--mono);font-size:12px;flex:1}
+.pf{padding:3px 8px;background:var(--soft);color:var(--mut);font-size:11px;position:sticky;top:0}
+.pl{display:grid;grid-template-columns:40px 1fr}.pl .no{text-align:right;padding:0 6px;color:var(--mut);background:var(--soft)}.pl .code{white-space:pre;padding:0 6px}
+.pl.now{background:var(--sel);outline:2px solid var(--delta);outline-offset:-2px;font-weight:700}
+.stage{display:flex;flex:1;min-height:200px;min-width:0}
+.view{position:relative;flex:1;min-height:200px;min-width:0;overflow:hidden}
+.toollist{width:112px;flex:none;overflow:auto;border-right:1px solid var(--line);background:var(--soft);display:flex;flex-direction:column}
+.tl{display:grid;grid-template-columns:1fr;gap:1px;text-align:left;border:0;border-bottom:1px solid var(--line);background:none;padding:5px 8px;border-left:3px solid transparent}
+.tl:hover{background:var(--panel)}
+.tl.on{background:var(--panel);border-left-color:var(--after);box-shadow:inset 0 0 0 1px var(--line)}
+.tl.alarm{border-left-color:var(--bad)} .tl.warn:not(.on){border-left-color:var(--warn)}
+.tl .tn{font:700 13px var(--mono)} .tl .tt{font-size:11px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tl .tm{font:11px var(--mono);color:var(--mut)}
+.tl .chip{justify-self:start;margin-top:2px}
+.toolhead{display:flex;gap:10px;align-items:center;padding:6px 10px;border-bottom:1px solid var(--line);background:var(--panel)}
+.toolhead .tbtns{display:flex;gap:4px;flex:none}
+.toolhead .ttl{display:flex;flex-direction:column;min-width:0}
+.toolhead .ttl b{font:700 14px var(--mono);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.toolhead .ttl span{font-size:12px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chip.info{background:var(--soft);color:var(--mut);border:1px solid var(--line)}
+.dlg.wide{width:min(900px,100%);max-height:calc(100vh - 32px);grid-template-rows:auto auto minmax(0,1fr) auto auto}
+.setbody{overflow:auto;min-height:260px;border:1px solid var(--line);border-radius:6px;padding:10px;display:grid;gap:10px;align-content:start}
+.setbody table{font-size:12px}.setbody .frm{display:flex;gap:8px;flex-wrap:wrap;align-items:end;padding:8px;background:var(--soft);border:1px solid var(--line);border-radius:6px}
+.setbody .frm label{display:grid;gap:2px;font-size:11px;color:var(--mut)}.setbody .frm input,.setbody .frm select{padding:4px 7px;border:1px solid var(--line);border-radius:5px;background:var(--panel);min-width:90px}
+.setbody .frm .grow{flex:1;min-width:180px}.setbody .hint{font-size:12px;color:var(--mut);line-height:1.6}
+.setbody .bi{color:var(--mut);font-size:11px}.setbody td .btn{padding:1px 8px;font-size:11px}
+.tabs .tab .pill{margin-left:4px}
+td.nm{max-width:none;white-space:nowrap}
+.tb-proc{table-layout:auto}.tb-proc th,.tb-proc td{padding:3px 5px;white-space:nowrap}.tb-proc th:nth-child(1),.tb-proc td:nth-child(1){width:34px}.tb-proc td.nm{font-size:12px;overflow:hidden;text-overflow:ellipsis;max-width:150px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;vertical-align:middle}.dot.ok{background:var(--ok)}.dot.warn{background:var(--warn)}.dot.alarm{background:var(--bad)}
+.tb-proc td:last-child{text-align:center;width:26px}
+.right{grid-template-rows:minmax(120px,1.3fr) minmax(90px,.8fr) minmax(110px,1fr)}
+.cols{grid-template-columns:minmax(260px,22%) minmax(420px,1fr) 262px}
+.pk{display:inline-block;margin-left:6px;color:var(--mut);font-size:11px}
+.chip.unit{background:var(--warn-bg);color:var(--warn);border:1px solid var(--warn)}
+.mname{font:700 12px var(--mono);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+#prog .hd #sideSel{margin-left:auto}
+.mrow{display:flex;align-items:center;gap:8px;padding:4px 10px;border-bottom:1px solid var(--line);min-height:28px}.mrow:has(#mainName:empty):has(#unitChip[hidden]){display:none}
+.mrow .chip{flex:none;white-space:nowrap}
+#prog{height:230px}
+body.solo #sideSel,body.solo .ed-head span:nth-child(3),body.solo .ed-head span:nth-child(4){display:none}
+body.solo .ed-head,body.solo .ln{grid-template-columns:34px 1fr}body.solo .lg-b,body.solo .lg-d{display:none}
+body.solo .ln > :nth-child(3),body.solo .ln > :nth-child(4){display:none}
+body.solo #btnDiffPrev,body.solo #btnDiffNext,body.solo #showB,body.solo label.chk.b,body.solo #diffSec,body.solo label.chk.d{display:none}
+.dlgwrap{position:fixed;inset:0;background:rgba(0,0,0,.4);display:grid;place-items:center;z-index:12;padding:16px}
+.dlg{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px 18px;width:min(640px,100%);display:grid;gap:10px;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.dlg h2{margin:0 0 4px;font-size:15px}.dlg h2 .mut{font-weight:400;color:var(--mut);font-size:12px;margin-left:8px}
+.lrow{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.lrow .btn{flex:none;min-width:236px;text-align:left}
+.lrow.end{justify-content:flex-end;margin-top:6px}.lrow.end .btn{min-width:0}.lrow .sp{flex:1}
+.lst{flex:1;min-width:160px;font:12px var(--mono);color:var(--mut);overflow-wrap:anywhere}.lst.ok{color:var(--ok)}.lst.bad{color:var(--bad)}
+.lmsg{font-size:12px;color:var(--mut);min-height:18px;white-space:pre-line}.lmsg.bad{color:var(--bad)}.lmsg.warn{color:var(--warn)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.chip.clk{border:0;cursor:pointer;font-family:inherit}.chip.info.clk{border:1px solid var(--line)}
+.toolhead .chip{flex:none;margin-left:auto}
+.toolhead .chip + .chip{margin-left:0}
+.note.clk{cursor:pointer;z-index:3}
+#marks i.t{background:var(--mut);height:12px}
+#gl{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hud{position:absolute;left:8px;top:8px;background:color-mix(in srgb,var(--panel) 88%,transparent);border:1px solid var(--line);border-radius:6px;padding:6px 9px;font-family:var(--mono);font-size:12px;max-width:62%;pointer-events:none}
+.hud b{color:var(--mut);font-weight:400;display:inline-block;min-width:34px}
+.hud .big{color:var(--bad);font-weight:700}
+.legend{position:absolute;right:8px;top:8px;background:color-mix(in srgb,var(--panel) 88%,transparent);border:1px solid var(--line);border-radius:6px;padding:6px 9px;font-size:12px;display:grid;gap:3px}
+.legend i{display:inline-block;width:26px;height:0;border-top:3px solid;margin-right:6px;vertical-align:middle}
+.legend .b{border-color:var(--before);opacity:.6}.legend .a{border-color:var(--after)}.legend .d{border-color:var(--delta)}.legend .r{border-top-style:dashed;border-color:var(--mut)}
+.viewbtn{position:absolute;left:8px;bottom:8px;display:flex;gap:4px;flex-wrap:wrap}
+.viewbtn button{padding:3px 8px;font-size:12px;background:color-mix(in srgb,var(--panel) 90%,transparent)}
+.note{position:absolute;left:8px;right:8px;bottom:42px;background:var(--warn-bg);border:1px solid var(--warn);padding:5px 9px;border-radius:5px;font-size:12px}
+.ctl{border-top:1px solid var(--line);padding:6px 10px;display:grid;gap:6px;background:var(--soft)}
+.row{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.seekwrap{position:relative;flex:1;min-width:160px}
+#seek{width:100%;margin:0}
+#marks{position:absolute;left:0;right:0;top:-5px;height:5px;pointer-events:none}
+#marks i{position:absolute;width:3px;height:9px;top:-2px;background:var(--delta)}#marks i.a{background:var(--bad);height:12px}
+.chk{display:inline-flex;gap:4px;align-items:center;color:var(--mut)}
+.chk.b{color:var(--before)}.chk.a{color:var(--after)}.chk.d{color:var(--delta)}
+#live{display:grid;grid-template-columns:1fr;max-height:34%;overflow:auto;border-top:1px solid var(--line)}
+table{border-collapse:collapse;width:100%}
+th,td{padding:3px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:600;color:var(--mut);position:sticky;top:0;white-space:nowrap;z-index:1}
+td.num{font-family:var(--mono);text-align:right;white-space:nowrap}
+td.nm{max-width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+td.z{color:var(--mut)} td.big{color:var(--bad);font-weight:700} td.sm{color:var(--delta);font-weight:600}
+td.empty{text-align:center}
+tr[data-p],tr[data-w]{cursor:pointer}tr[data-p]:hover td,tr[data-w]:hover td{background:var(--soft)}
+tr.sel td{background:var(--sel)}
+tr.alarm td:first-child{box-shadow:inset 3px 0 var(--bad)} tr.warn td:first-child{box-shadow:inset 3px 0 var(--warn)}
+.chip{padding:1px 7px;border-radius:9px;font-size:11px;font-weight:700}
+.chip.ok{background:var(--ok-bg);color:var(--ok)}.chip.warn{background:var(--warn-bg);color:var(--warn)}.chip.alarm{background:var(--bad);color:#fff}
+.right{display:grid;grid-template-rows:minmax(120px,1fr) minmax(90px,.8fr) minmax(120px,1.2fr);min-height:0}
+.sec{min-height:0;display:flex;flex-direction:column;border-bottom:1px solid var(--line)}
+.sec:last-child{border-bottom:0}
+.scroll{overflow:auto;flex:1;min-height:0}
+.iss{display:grid;grid-template-columns:44px 1fr;gap:1px 8px;text-align:left;width:100%;border:0;border-bottom:1px solid var(--line);background:none;padding:6px 10px}
+.iss:hover{background:var(--soft)}
+.iss .sev{grid-row:1/3;align-self:start;text-align:center;border-radius:4px;color:#fff;font-weight:700;padding:1px 0;font-size:11px}
+.iss.alarm .sev{background:var(--bad)}.iss.warn .sev{background:var(--warn)}.iss.info .sev{background:var(--mut)}
+.iss .wh{font-family:var(--mono);color:var(--mut);font-size:11px;overflow-wrap:anywhere}.iss .ms{white-space:normal;overflow-wrap:anywhere;min-width:0}
+.iss{grid-template-columns:38px minmax(0,1fr);padding:5px 8px;gap:1px 6px}
+#diffTable th,#diffTable td{padding:3px 5px;white-space:nowrap}#diffTable td.nm{max-width:90px;overflow:hidden;text-overflow:ellipsis}
+.ok-note{padding:14px;color:var(--ok);font-weight:600}
+#detailBox{border-top:2px solid var(--delta);background:var(--soft)}
+#detailHead{padding:5px 10px;font-family:var(--mono);font-weight:700}
+.chg-line{padding:1px 10px;color:var(--bad);font-weight:600}.muted{padding:1px 10px;color:var(--mut)}
+.busy{position:fixed;inset:0;background:rgba(0,0,0,.35);display:grid;place-items:center;color:#fff;font-weight:700;z-index:10}
+#toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:#222;color:#fff;padding:7px 14px;border-radius:6px;z-index:11;max-width:80vw}
+[hidden]{display:none!important}
+@media (max-width:1100px){body{overflow:auto}.app{height:auto}.cols{grid-template-columns:1fr}.col{min-height:520px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <h1>NC 시뮬레이션 검증</h1>
+    <span class="sub" id="metaTitle">-</span><span class="sub" id="metaSub"></span>
+    <span class="sp"></span>
+    <button class="btn" id="btnFile" title="메인 프로그램·좌표계(O7513)·개별 형상(O7013)을 불러와 공정별 가공 시뮬레이션을 합니다">NC 파일 불러오기</button>
+    <button class="btn" id="btnSettings" title="라인·공정·메인 프로그램·좌표계·개별 형상·공구·모델 설정">설정</button>
+    <input id="inMain" type="file" webkitdirectory directory multiple hidden><input id="inC" type="file" hidden accept=".nc,.txt,.spf,.NC,.SPF"><input id="inF" type="file" hidden accept=".nc,.txt,.spf,.NC,.SPF"><input id="fileIn" type="file" multiple hidden accept=".nc,.txt,.spf,.json,.NC,.SPF">
+    <button class="btn" id="btnSnap">3D 이미지 저장</button>
+    <button class="btn pri" id="btnReport">결과 보고서 저장</button>
+  </header>
+  <div class="banner ok" id="banner" role="status" aria-live="polite">
+    <span class="ic" id="bannerIcon">✓</span><span class="tx" id="bannerText">NC 를 불러오세요</span><span class="sb" id="bannerSub"></span>
+    <span class="cnt"><span class="badge a" title="이상">이상 <span id="cntAlarm">0</span></span><span class="badge w" title="주의">주의 <span id="cntWarn">0</span></span><span class="badge i" title="참고">참고 <span id="cntInfo">0</span></span></span>
+  </div>
+  <main class="cols">
+    <!-- 좌: 에디터 -->
+    <section class="col" aria-label="NC 코드 비교">
+      <div class="hd">NC 코드 <span class="mut" id="edSub">보정 전 | 보정 후</span><span class="mut" style="margin-left:auto" id="lnCount"></span></div>
+      <div class="tabs" id="fileTabs" role="tablist"></div>
+      <div class="opt"><label class="chk"><input type="checkbox" id="onlyChanged"> 변경된 줄만 보기</label><span>줄을 누르면 오른쪽 상세와 3D 위치가 선택됩니다</span></div>
+      <div class="ed-head"><span>줄</span><span id="edHeadL">보정 전</span><span>줄</span><span>보정 후</span></div>
+      <div id="editor"></div>
+      <div id="prog"><div class="hd">실행 중인 가공 프로그램 <select id="sideSel" class="btn" aria-label="표시할 쪽"><option value="after">보정 후</option><option value="before">보정 전</option></select></div><div class="mrow"><b id="mainName" class="mname"></b><button type="button" class="chip info clk" id="unitChip" hidden></button></div><div id="progView"></div></div>
+    </section>
+    <!-- 중: 3D -->
+    <section class="col" aria-label="3D 시뮬레이션">
+      <div class="hd">공구 1개씩 보기 <span class="mut">공정별 TOOL NO 기준 · 공구는 오른쪽 고정, 헤드가 NC 각도로 회전 · mm</span></div>
+      <div class="toolhead"><div class="tbtns"><button class="btn" id="btnToolPrev" title="이전 공구 ([)">◀ 공구</button><button class="btn" id="btnToolNext" title="다음 공구 (])">공구 ▶</button></div><div class="ttl"><b id="toolTitle">-</b><span id="toolSub"></span></div><button type="button" class="chip warn clk" id="toolChip" hidden>확인 필요</button><button type="button" class="chip info clk" id="noteChip" hidden>NC 안내</button></div>
+      <div class="stage"><nav class="toollist" id="toolList" role="listbox" aria-label="공구 목록"></nav>
+      <div class="view" id="viewport">
+        <canvas id="gl" aria-label="3D 가공 경로"></canvas>
+        <div class="hud" id="hud"><div><b>공정</b><span id="liveProc">-</span></div><div><b>공구</b><span id="liveTool">-</span></div><div><b>각도</b><span id="liveAng">-</span></div><div><b>홀</b><span id="liveTag">-</span></div><div><b>위치</b><span id="liveDelta">-</span></div></div>
+        <div class="legend"><span class="lg-b"><i class="b"></i>보정 전 공구·경로</span><span><i class="a"></i><span id="lgA">보정 후 공구·경로</span></span><span class="lg-d"><i class="d"></i>차이 방향 <span id="ampV">×50</span></span><span><i class="r"></i>급송(G0)</span></div>
+        <div class="viewbtn"><button class="btn" id="v_iso">입체</button><button class="btn" id="v_top">위</button><button class="btn" id="v_front">앞</button><button class="btn" id="v_side">옆</button><button class="btn" id="v_fit">전체</button></div>
+        <div class="note" id="glFail" hidden></div>
+        <div class="note clk" id="warnPop" hidden role="status"></div>
+      </div>
+      </div>
+      <div class="ctl">
+        <div class="row">
+          <button class="btn pri" id="btnPlay" aria-pressed="false" title="선택한 공구 1개만 재생 (Space)">▶ 재생</button><button class="btn pri" id="btnAll" aria-pressed="false" title="모든 공구를 NC 순서대로 이어서 재생(공구 교환 1초 포함)">▶ 전체 재생</button>
+          <button class="btn" id="btnReset" title="처음으로">⏮</button><button class="btn" id="btnPrev" title="한 점 뒤로 (←)">◀</button><button class="btn" id="btnNext" title="한 점 앞으로 (→)">▶</button>
+          <span class="seekwrap"><span id="marks"></span><input type="range" id="seek" min="0" max="0" value="0" aria-label="재생 위치"></span>
+          <span class="mut" style="font-family:var(--mono)"><span id="frameNo">0</span>/<span id="frameTotal">0</span></span>
+          <label class="chk">속도 <select id="speed" class="btn"><option value="1" selected>1× 실제</option><option value="2">2×</option><option value="5">5×</option><option value="10">10×</option><option value="30">30×</option></select></label><span class="mut" id="cycleInfo"></span>
+        </div>
+        <div class="row">
+          <button class="btn" id="btnDiffPrev" title="이전 차이 지점 (Shift+N)">◀ 차이</button><button class="btn" id="btnDiffNext" title="다음 차이 지점 (N)">차이 ▶</button>
+          <button class="btn" id="btnIssuePrev">◀ 이상</button><button class="btn" id="btnIssueNext" title="다음 이상 (A)">이상 ▶</button>
+          <label class="chk b"><input type="checkbox" id="showB" checked> 보정 전</label><label class="chk a"><input type="checkbox" id="showA" checked> 보정 후</label>
+          <label class="chk d"><input type="checkbox" id="showArrows" checked> 차이 화살표</label><label class="chk"><input type="checkbox" id="showRapid" checked> 급송</label><label class="chk"><input type="checkbox" id="showTool" checked> 공구 3D</label><label class="chk"><input type="checkbox" id="showHead" checked> 헤드(Creo)</label><label class="chk">헤드 투명도 <input type="range" id="headOpacity" min="0.05" max="0.8" step="0.05" value="0.22" style="width:80px"></label><label class="chk"><input type="checkbox" id="showHoles" checked> 홀</label>
+          <label class="chk">확대 <input type="range" id="amp" min="1" max="400" value="50" style="width:90px"></label>
+        </div>
+      </div>
+      <div id="live"><table id="liveTable"></table><div id="liveChg"></div></div>
+    </section>
+    <!-- 우: 표 -->
+    <section class="col right" aria-label="비교 표와 이상 알람">
+      <div class="sec"><div class="hd">공정 <span class="mut">공구 · 가공 · 공구경</span></div><div class="scroll"><table id="procTable" class="tb-proc"></table></div></div>
+      <div class="sec" id="diffSec"><div class="hd">변경된 보정 줄</div><div class="scroll"><table id="diffTable"></table></div>
+        <div id="detailBox" hidden><div id="detailHead"></div><table id="detailTable"></table></div></div>
+      <div class="sec"><div class="hd">이상 감지</div><div class="scroll" id="alarmList"></div></div>
+    </section>
+  </main>
+</div>
+<div class="dlgwrap" id="loadDlg" hidden role="dialog" aria-modal="true" aria-labelledby="loadTitle">
+  <div class="dlg">
+    <h2 id="loadTitle">NC 파일 불러오기 <span class="mut">공정별 가공 시뮬레이션</span></h2>
+    <div class="lrow"><button class="btn" id="btnPickMain">메인 프로그램 불러오기 (OP40·OP50·OP60)</button><span class="lst" id="stMain">폴더를 고르세요 (예: OP40A-2, HTH20_OP50\050A-1)</span></div>
+    <div class="lrow"><button class="btn" id="btnPickC">좌표계 불러오기 (O7513)</button><span class="lst" id="stC">파일을 고르세요</span></div>
+    <div class="lrow"><button class="btn" id="btnPickF">개별 형상 불러오기 (O7013)</button><span class="lst" id="stF">파일을 고르세요</span></div>
+    <div class="lmsg" id="loadMsg"></div>
+    <div class="lrow end"><button class="btn" id="btnPickCmp" title="보정 전·후 4개 파일과 가공 프로그램을 한꺼번에 불러오는 예전 방식">보정 전·후 비교로 불러오기…</button><button class="btn" id="btnLoadSet" title="저장해 둔 메인 프로그램·좌표계·개별 형상 관리">설정…</button><span class="sp"></span><button class="btn" id="btnLoadCancel">닫기</button><button class="btn pri" id="btnLoadRun" disabled>시뮬레이션 실행</button></div>
+  </div>
+</div>
+<div class="dlgwrap" id="setDlg" hidden role="dialog" aria-modal="true" aria-labelledby="setTitle">
+  <div class="dlg wide">
+    <h2 id="setTitle">설정 <span class="mut">라인 · 공정 · 메인 프로그램 · 좌표계 · 개별 형상 · 공구 · 모델</span></h2>
+    <div class="tabs" id="setTabs" role="tablist"></div>
+    <div id="setBody" class="setbody"></div>
+    <div class="lmsg" id="setMsg"></div>
+    <div class="lrow end"><span class="lst" id="setInfo"></span><button class="btn" id="btnSetExport" title="추가한 항목을 JSON 파일로 저장합니다(다른 PC 로 옮길 때)">내보내기</button><button class="btn" id="btnSetImport" title="내보낸 JSON 파일을 불러옵니다">가져오기</button><button class="btn pri" id="btnSetClose">닫기</button></div>
+    <input id="setImportIn" type="file" accept=".json" hidden><input id="setFileIn" type="file" hidden><input id="setDirIn" type="file" webkitdirectory directory multiple hidden>
+  </div>
+</div>
+<div class="busy" id="busy" hidden>계산 중…</div>
+<div id="toast" hidden role="status"></div>
+<!--PAYLOAD-->
+<!--SCRIPTS-->
+</body>
+</html>

@@ -1,0 +1,28 @@
+Case NDEG_US of 10 gotof DEG_US_10 11 gotof DEG_US_11 12 gotof DEG_US_12 13 gotof DEG_US_13 14 gotof DEG_US_14 default gotof ELSECASE
+
+DEG_US_11:     ; blank 
+  soft
+MSG("777")
+  D0 G1 G40 G53 F10000 G60 G90 Z0
+M0
+  gotof ENDCASE
+
+DEG_US_12:     ; blank
+  
+  gotof ENDCASE
+
+DEG_US_13:     ; blank
+  
+  gotof ENDCASE
+
+DEG_US_14:     ; blank
+  
+  gotof ENDCASE
+
+ELSECASE:
+MSG(" DEG_US IS NOT EXIST")    
+setal(60001,"deg_us unmached")
+
+ENDCASE:
+ret
+

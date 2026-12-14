@@ -1,0 +1,82 @@
+;----------------------------------------------------
+;== HYUNDAI-WIA-FA MANUFACTURING MANAGEMENT TEAM ==
+;== INITIAL SET-UP ==
+;----------------------------------------------------
+
+DEF INT ERR_NO
+
+;=============================
+; OP NO. & MACH NO.
+;=============================
+MACH_TYPE=1 ;(1:WH50TFC 2:WH63TM/B)
+NAME_OP="60"
+NAME_CLONE="A"
+
+;=============================
+; WARM-UP
+;=============================
+T_NO_WARMINGUP=20006009
+S_MAX_T_WARMINGUP=3000 ;MAXIMUM SPINDLE RPM
+NBR_CYCLE=2 ;LOOP COUNTER
+OPT_COOLANT=0 ;COOLANT USE->1, NO USE->0
+
+;=============================
+; 1st TOOLCHANGE DURING LD/UNLD
+;=============================
+T_NO_1ST=20006001
+ANG_A_1ST=0
+
+
+;=============================
+; TOUCH PROBE
+;=============================
+OPT_PROBE=$MN_USER_DATA_HEX[4] B_AND 'h80'
+T_NO_PROBE=0
+
+;=============================
+; CONTINUOUS MACH'G COUNT WHILE SPC STA' HAS PART
+;=============================
+NTSPC_MACHINING_SETTING_VALUE=0
+
+;=============================
+; TABLE & FIX. SOL TYPE
+;=============================
+CASE MACH_TYPE OF 1 GOTOF _WH50
+CASE MACH_TYPE OF 2 GOTOF _WH63
+CASE MACH_TYPE OF 3 GOTOF _WH100 DEFAULT GOTOF ELSECASE
+
+_WH50:
+IF $MN_USER_DATA_HEX[0]  B_AND 'h10'
+  OPT_B=1
+ENDIF
+IF $MN_USER_DATA_HEX[0]  B_AND 'h20'
+  OPT_A=1
+ENDIF
+IF $MN_USER_DATA_HEX[0]  B_AND 'h40'
+  OPT_AB=1
+ENDIF
+FIX_SOL_TYPE=$MN_USER_DATA_INT[7]
+GOTOF FIN
+STOPRE
+
+_WH63:
+_WH100:
+OPT_A=0
+OPT_B=1
+FIX_SOL_TYPE = $MN_USER_DATA_INT[5]
+GOTOF FIN
+STOPRE
+
+ELSECASE:
+GOTOF ERROR1
+
+;----------------------------------------------------
+FIN:
+BRUSH_OV=0
+
+CALL "/_N_WKS_DIR/_N_APPLICATION_WPD/_N_BASE_WO_SPF"   ; MACH & FIX. COORDINATE
+RET
+
+ERROR1:
+SETAL(66750, "MACHINE TYPE ERROR")
+M30

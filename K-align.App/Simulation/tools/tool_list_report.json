@@ -1,0 +1,408 @@
+{
+ "changed": [
+  {
+   "op": "OP40",
+   "tool": "T56",
+   "from": 150.0,
+   "to": 193.0,
+   "delta": 43.0,
+   "section": [
+    53.1,
+    103.0
+   ]
+  },
+  {
+   "op": "OP40",
+   "tool": "T59",
+   "from": 104.0,
+   "to": 224.0,
+   "delta": 120.0,
+   "section": null,
+   "ncOnly": true
+  },
+  {
+   "op": "OP50",
+   "tool": "T62",
+   "from": 148.0,
+   "to": 163.0,
+   "delta": 15.0,
+   "section": [
+    81.2,
+    134.7
+   ]
+  },
+  {
+   "op": "OP50",
+   "tool": "T09",
+   "from": 270.0,
+   "to": 140.0,
+   "delta": -130.0,
+   "section": null,
+   "ncOnly": true
+  },
+  {
+   "op": "OP50",
+   "tool": "T53",
+   "from": 104.66,
+   "to": 105.46,
+   "delta": 0.8,
+   "section": null,
+   "ncOnly": true
+  },
+  {
+   "op": "OP50",
+   "tool": "T66",
+   "from": 135.0,
+   "to": 150.0,
+   "delta": 15.0,
+   "section": [
+    33.0,
+    70.0
+   ]
+  },
+  {
+   "op": "OP50",
+   "tool": "T58",
+   "from": 135.0,
+   "to": 150.0,
+   "delta": 15.0,
+   "section": [
+    0.0,
+    50.9
+   ]
+  },
+  {
+   "op": "OP50",
+   "tool": "T64",
+   "from": 150.0,
+   "to": 160.0,
+   "delta": 10.0,
+   "section": [
+    21.4,
+    80.0
+   ]
+  },
+  {
+   "op": "OP50",
+   "tool": "T17",
+   "from": 167.0,
+   "to": 158.0,
+   "delta": -9.0,
+   "section": [
+    72.4,
+    130.4
+   ]
+  },
+  {
+   "op": "OP50",
+   "tool": "T18",
+   "from": 120.0,
+   "to": 110.0,
+   "delta": -10.0,
+   "section": [
+    50.1,
+    64.9
+   ]
+  },
+  {
+   "op": "OP60",
+   "tool": "T54",
+   "from": 125.0,
+   "to": 160.0,
+   "delta": 35.0,
+   "section": [
+    33.8,
+    81.0
+   ]
+  },
+  {
+   "op": "OP60",
+   "tool": "T12",
+   "from": 149.0,
+   "to": 158.0,
+   "delta": 9.0,
+   "section": [
+    72.4,
+    130.4
+   ]
+  },
+  {
+   "op": "OP60",
+   "tool": "T14",
+   "from": 164.5,
+   "to": 178.0,
+   "delta": 13.5,
+   "section": [
+    81.2,
+    149.7
+   ]
+  },
+  {
+   "op": "OP60",
+   "tool": "T60",
+   "from": 531.0,
+   "to": 500.0,
+   "delta": -31.0,
+   "section": [
+    1.1,
+    409.0
+   ]
+  }
+ ],
+ "flagged": [
+  {
+   "op": "OP60",
+   "tool": "T07",
+   "why": "NC TL 또는 리스트 길이가 없음",
+   "list": 154.0,
+   "nc": null
+  },
+  {
+   "op": "OP60",
+   "tool": "T08",
+   "why": "NC TL 또는 리스트 길이가 없음",
+   "list": 154.0,
+   "nc": null
+  }
+ ],
+ "ok": [
+  {
+   "op": "OP40",
+   "tool": "T01",
+   "len": 123.0
+  },
+  {
+   "op": "OP40",
+   "tool": "T02",
+   "len": 193.0
+  },
+  {
+   "op": "OP40",
+   "tool": "T04",
+   "len": 188.0
+  },
+  {
+   "op": "OP40",
+   "tool": "T51",
+   "len": 140.0
+  },
+  {
+   "op": "OP40",
+   "tool": "T52",
+   "len": 140.0
+  },
+  {
+   "op": "OP40",
+   "tool": "T53",
+   "len": 160.0
+  },
+  {
+   "op": "OP40",
+   "tool": "T11",
+   "len": 158.0
+  },
+  {
+   "op": "OP40",
+   "tool": "T54",
+   "len": 150.0
+  },
+  {
+   "op": "OP40",
+   "tool": "T55",
+   "len": 130.0
+  },
+  {
+   "op": "OP40",
+   "tool": "T58",
+   "len": 164.0
+  },
+  {
+   "op": "OP40",
+   "tool": "T60",
+   "len": 180.0
+  },
+  {
+   "op": "OP40",
+   "tool": "T61",
+   "len": 115.0
+  },
+  {
+   "op": "OP40",
+   "tool": "T62",
+   "len": 145.0
+  },
+  {
+   "op": "OP50",
+   "tool": "T61",
+   "len": 150.0
+  },
+  {
+   "op": "OP50",
+   "tool": "T51",
+   "len": 201.0
+  },
+  {
+   "op": "OP50",
+   "tool": "T68",
+   "len": 263.0
+  },
+  {
+   "op": "OP50",
+   "tool": "T10",
+   "len": 120.0
+  },
+  {
+   "op": "OP50",
+   "tool": "T54",
+   "len": 115.0
+  },
+  {
+   "op": "OP50",
+   "tool": "T55",
+   "len": 125.0
+  },
+  {
+   "op": "OP50",
+   "tool": "T56",
+   "len": 135.0
+  },
+  {
+   "op": "OP50",
+   "tool": "T69",
+   "len": 150.0
+  },
+  {
+   "op": "OP50",
+   "tool": "T57",
+   "len": 150.0
+  },
+  {
+   "op": "OP50",
+   "tool": "T59",
+   "len": 225.0
+  },
+  {
+   "op": "OP50",
+   "tool": "T60",
+   "len": 170.0
+  },
+  {
+   "op": "OP50",
+   "tool": "T19",
+   "len": 160.0
+  },
+  {
+   "op": "OP50",
+   "tool": "T12",
+   "len": 148.0
+  },
+  {
+   "op": "OP60",
+   "tool": "T03",
+   "len": 110.0
+  },
+  {
+   "op": "OP60",
+   "tool": "T04",
+   "len": 70.0
+  },
+  {
+   "op": "OP60",
+   "tool": "T51",
+   "len": 160.0
+  },
+  {
+   "op": "OP60",
+   "tool": "T53",
+   "len": 125.0
+  },
+  {
+   "op": "OP60",
+   "tool": "T11",
+   "len": 158.0
+  },
+  {
+   "op": "OP60",
+   "tool": "T55",
+   "len": 160.0
+  },
+  {
+   "op": "OP60",
+   "tool": "T56",
+   "len": 160.0
+  },
+  {
+   "op": "OP60",
+   "tool": "T57",
+   "len": 150.0
+  },
+  {
+   "op": "OP60",
+   "tool": "T17",
+   "len": 113.0
+  },
+  {
+   "op": "OP60",
+   "tool": "T58",
+   "len": 340.0
+  },
+  {
+   "op": "OP60",
+   "tool": "T64",
+   "len": 125.0
+  },
+  {
+   "op": "OP60",
+   "tool": "T23",
+   "len": 148.0
+  }
+ ],
+ "list_only": [
+  {
+   "op": "OP50",
+   "tool": "T63",
+   "name": "BORING",
+   "dia": 38.4,
+   "len": 138.15
+  },
+  {
+   "op": "OP60",
+   "tool": "T28",
+   "name": "DRILL",
+   "dia": 15,
+   "len": 160.0
+  }
+ ],
+ "program_only": [
+  {
+   "op": "OP40",
+   "tool": "T75",
+   "type": "FACE OFFSET",
+   "nc_tl": ""
+  },
+  {
+   "op": "OP40",
+   "tool": "T95",
+   "type": "FACE OFFSET",
+   "nc_tl": ""
+  },
+  {
+   "op": "OP50",
+   "tool": "T52",
+   "type": "BORRING",
+   "nc_tl": "128.15"
+  },
+  {
+   "op": "OP60",
+   "tool": "T62",
+   "type": "DRILL",
+   "nc_tl": "160"
+  },
+  {
+   "op": "OP60",
+   "tool": "T63",
+   "type": "BRUSH",
+   "nc_tl": "236"
+  }
+ ]
+}

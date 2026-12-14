@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HDIA와 K-align 보정 결과 비교</title>
+<style>
+/* 레이아웃: 좌측 고정 목차 + 본문. 요약(결론) → 단계별 일치 → 정답 NC 대비 → 항목별 편차 그래프 → 현장 측정 파일 → 변경 내용 */
+:root {
+  --bg: #f3f5f8; --surface: #ffffff; --ink: #172033; --muted: #5d6b82; --line: #dde3ec;
+  --accent: #1f4e8c; --accent-soft: #e4edf9;
+  --hdia: #c26a12; --kal: #1f6fd1; --field: #6b7a8f;
+  --ok: #17803d; --ok-soft: #dff3e6; --warn: #a15c07; --warn-soft: #fbeccb; --bad: #b42323; --bad-soft: #f8dcdc;
+  --band: #e6f1ea;
+  --font: "Noto Sans KR", "Malgun Gothic", "Segoe UI", system-ui, sans-serif;
+  --mono: "JetBrains Mono", Consolas, "D2Coding", monospace;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0f1522; --surface: #172033; --ink: #e6ebf3; --muted: #9aa8bf; --line: #2a364d;
+  --accent: #7fb0f0; --accent-soft: #1d2d49; --hdia: #f0a050; --kal: #6aa8f5; --field: #8fa0b8;
+  --ok: #5ccf88; --ok-soft: #153324; --warn: #f0b45a; --warn-soft: #3a2b10; --bad: #f08080; --bad-soft: #3d1b1b; --band: #17301f;
+  color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #0f1522; --surface: #172033; --ink: #e6ebf3; --muted: #9aa8bf; --line: #2a364d;
+  --accent: #7fb0f0; --accent-soft: #1d2d49; --hdia: #f0a050; --kal: #6aa8f5; --field: #8fa0b8;
+  --ok: #5ccf88; --ok-soft: #153324; --warn: #f0b45a; --warn-soft: #3a2b10; --bad: #f08080; --bad-soft: #3d1b1b; --band: #17301f;
+  color-scheme: dark; }
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.65 var(--font); }
+.wrap { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 28px; max-width: 1360px; margin: 0 auto;
+  padding-block: 28px 80px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+nav { position: sticky; top: 20px; align-self: start; font-size: 13px; }
+nav .t { font-weight: 700; margin: 0 0 4px; font-size: 15px; }
+nav .s { color: var(--muted); margin: 0 0 14px; font-size: 12px; }
+nav a { display: block; padding: 5px 10px; border-left: 2px solid var(--line); color: var(--muted); text-decoration: none; }
+nav a:hover, nav a.on { color: var(--accent); border-left-color: var(--accent); background: var(--accent-soft); }
+main { min-width: 0; }
+h1 { font-size: 26px; line-height: 1.3; margin: 0 0 6px; text-wrap: balance; }
+.lead { color: var(--muted); margin: 0 0 22px; max-width: 760px; }
+h2 { font-size: 19px; margin: 44px 0 6px; padding-top: 6px; text-wrap: balance; }
+h2 + .sub { color: var(--muted); margin: 0 0 14px; max-width: 800px; }
+h3 { font-size: 15px; margin: 22px 0 8px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; }
+.verdict { display: grid; grid-template-columns: 1.15fr 1fr; gap: 16px; }
+.verdict .big { font-size: 34px; font-weight: 800; letter-spacing: -.5px; line-height: 1.15; }
+.verdict .big small { font-size: 15px; font-weight: 500; color: var(--muted); letter-spacing: 0; }
+.pill { display: inline-block; padding: 1px 9px; border-radius: 99px; font-size: 12px; font-weight: 700; }
+.pill.ok { background: var(--ok-soft); color: var(--ok); } .pill.warn { background: var(--warn-soft); color: var(--warn); } .pill.bad { background: var(--bad-soft); color: var(--bad); }
+.facts { margin: 12px 0 0; padding: 0; list-style: none; display: grid; gap: 7px; }
+.facts li { padding-left: 16px; position: relative; }
+.facts li::before { content: ""; position: absolute; left: 0; top: .72em; width: 7px; height: 7px; border-radius: 2px; background: var(--accent); }
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+th, td { padding: 7px 10px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
+th { text-align: right; color: var(--muted); font-weight: 600; font-size: 12px; background: var(--surface); position: sticky; top: 0; }
+th:first-child, td:first-child { text-align: left; }
+td.l, th.l { text-align: left; }
+td.num, td.n { font-variant-numeric: tabular-nums; font-family: var(--mono); font-size: 12.5px; }
+.scroll { overflow-x: auto; max-width: 100%; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+.scroll table { min-width: 560px; }
+tr.sum td { font-weight: 700; background: var(--band); }
+.cellok { color: var(--ok); font-weight: 700; } .cellbad { color: var(--bad); font-weight: 700; } .cellwarn { color: var(--warn); font-weight: 700; }
+.legend { display: flex; gap: 16px; flex-wrap: wrap; font-size: 12.5px; color: var(--muted); margin: 6px 0 10px; }
+.legend i { display: inline-block; width: 11px; height: 11px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+.ctl { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; margin: 10px 0; }
+.ctl label { font-size: 12.5px; color: var(--muted); display: flex; gap: 6px; align-items: center; }
+select, input[type=search], button.b { font: inherit; font-size: 13px; padding: 5px 9px; border: 1px solid var(--line); border-radius: 7px; background: var(--surface); color: var(--ink); }
+button.b { cursor: pointer; } button.b:hover { border-color: var(--accent); color: var(--accent); }
+button.b[aria-pressed="true"] { background: var(--accent); color: var(--surface); border-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.chartbox { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 8px 8px 4px; overflow-x: auto; }
+svg text { fill: var(--muted); font: 11px var(--font); }
+svg .tick { stroke: var(--line); } svg .zero { stroke: var(--muted); stroke-width: 1.2; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+code, .mono { font-family: var(--mono); font-size: 12.5px; background: var(--accent-soft); padding: 1px 6px; border-radius: 4px; }
+.note { border-left: 3px solid var(--accent); background: var(--accent-soft); padding: 10px 14px; border-radius: 0 8px 8px 0; margin: 12px 0; max-width: 860px; }
+.note.warn { border-left-color: var(--warn); background: var(--warn-soft); }
+details { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; margin: 10px 0; }
+summary { cursor: pointer; padding: 10px 16px; font-weight: 600; }
+details > div { padding: 2px 16px 14px; }
+.tip { position: fixed; pointer-events: none; z-index: 20; background: var(--ink); color: var(--surface); padding: 7px 10px; border-radius: 7px; font-size: 12px; line-height: 1.5; display: none; max-width: 340px; font-variant-numeric: tabular-nums; }
+.pager { display: flex; gap: 8px; align-items: center; margin: 8px 0; font-size: 12.5px; color: var(--muted); }
+footer { margin-top: 50px; color: var(--muted); font-size: 12px; }
+@media (max-width: 900px) { .wrap { grid-template-columns: 1fr; } nav { position: static; display: flex; flex-wrap: wrap; gap: 4px; }
+  nav .t, nav .s { width: 100%; } nav a { border-left: 0; border-radius: 6px; } .verdict, .two { grid-template-columns: 1fr; } }
+@media print { nav { display: none; } .wrap { display: block; } body { background: #fff; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav id="toc">
+  <p class="t">비교 리포트</p><p class="s" id="gen"></p>
+  <a href="#sum">결론</a><a href="#stage">단계별 일치</a><a href="#nc">정답 NC 대비</a><a href="#op50">OP50 부호 설정</a><a href="#items">항목별 편차</a><a href="#field">현장 측정 파일</a><a href="#chg">K-align 변경</a><a href="#how">비교 방법</a>
+</nav>
+<main>
+<h1>HDIA와 K-align의 보정 전·후 결과 비교</h1>
+<p class="lead">화성 세타3 GDI 헤드 OP40·OP50·OP60. 같은 측정 파일과 같은 NC를 현장 HDIA(Build 26)의 계산 엔진과 K-align에 넣고, 보정 값과 저장된 NC가 같은지 항목 단위로 확인했습니다.</p>
+
+<section id="sum">
+<div class="verdict">
+  <div class="card">
+    <div class="big" id="bigline"></div>
+    <ul class="facts" id="facts"></ul>
+  </div>
+  <div class="card">
+    <h3 style="margin-top:0">공정별 일치 (HDIA 엔진 ↔ K-align)</h3>
+    <table id="sumtab"></table>
+  </div>
+</div>
+</section>
+
+<h2 id="stage">단계별 일치</h2>
+<p class="sub">검증 데이터 34사례(OP40 13, OP50 11, OP60 10)에서 같은 입력으로 두 프로그램을 돌려 단계마다 값을 비교했습니다. 차이 건수가 0이면 모든 값이 소수 셋째 자리까지 같습니다.</p>
+<div class="scroll"><table id="stagetab"></table></div>
+
+<h2 id="nc">현장 정답 NC 대비</h2>
+<p class="sub">검증 데이터의 보정 후 파일(<code>_modify</code>)은 현장 HDIA가 실제로 만든 NC입니다. 두 프로그램이 만든 NC를 이 파일과 줄 단위로 비교했습니다. 보정한 날짜가 들어가는 SN 줄의 날짜만 제외했습니다.</p>
+<div class="scroll"><table id="nctab"></table></div>
+<div class="note" id="ncnote"></div>
+
+<h2 id="op50">OP50 340도 블록 부호 설정</h2>
+<p class="sub">OP50 정답 파일 22개 중 6줄이 다릅니다. 두 프로그램이 똑같이 다르므로 계산 규칙의 차이가 아니라 설정 차이입니다.</p>
+<div class="two">
+  <div class="card">
+    <h3 style="margin-top:0">원인</h3>
+    <p style="margin:0">340도 각도 블록 PH1007의 Z 보정 부호가 5개 호기 사이에서 갈립니다. 서버에 올라온 시각 순서로 보면 10월 23일 오전 이후(LOG 145·150·160)는 부호를 뒤집지 않았고, 그 이전(LOG 132·137·140)은 뒤집었습니다. 현장에서 PH1153·PH1154의 X 부호 반전 설정을 10월 23일 오전에 해제한 것으로 보입니다.</p>
+  </div>
+  <div class="card">
+    <h3 style="margin-top:0">확인</h3>
+    <p style="margin:0">정답이 만들어진 시점의 설정으로 두 프로그램을 다시 돌리면 OP50 22개 파일이 모두 같아집니다.</p>
+    <p style="margin:8px 0 0" id="scensum"></p>
+  </div>
+</div>
+<div class="scroll" style="margin-top:12px"><table id="op50tab"></table></div>
+
+<h2 id="items">항목별 보정 전·후 편차</h2>
+<p class="sub">호기 대표 사례 15건의 모든 측정 항목입니다. 보정 전 실측 편차를 기준으로, 엔진이 예측한 보정 후 편차(HDIA·K-align)와 현장 재측정 편차를 겹쳐 그렸습니다. 점 위에 마우스를 올리면 값이 나옵니다.</p>
+<div class="legend"><span><i style="background:var(--field)"></i>보정 전 실측</span><span><i style="background:var(--hdia)"></i>HDIA 예측 보정 후</span><span><i style="background:var(--kal)"></i>K-align 예측 보정 후</span><span><i style="background:transparent;border:2px solid var(--ok)"></i>현장 재측정</span><span><i style="background:var(--band);border-radius:2px"></i>공차 범위</span></div>
+<div class="ctl">
+  <label>호기 <select id="fUnit"></select></label>
+  <label>정렬 <select id="fSort"><option value="gain">개선량 큰 순</option><option value="before">보정 전 편차 큰 순</option><option value="after">보정 후 편차 큰 순</option><option value="diff">HDIA와 K-align 차이 큰 순</option></select></label>
+  <label><input type="checkbox" id="fNg"> 보정 전 NG만</label>
+  <label>검색 <input type="search" id="fQ" placeholder="형상 이름" style="width:130px"></label>
+  <span id="fCount" style="color:var(--muted)"></span>
+</div>
+<div class="chartbox"><svg id="chart" role="img" aria-label="항목별 보정 전후 편차"></svg></div>
+<div class="pager"><button class="b" id="pPrev">이전</button><span id="pInfo"></span><button class="b" id="pNext">다음</button></div>
+<div class="scroll"><table id="itemtab"></table></div>
+
+<h2 id="field">현장 측정 파일 85건</h2>
+<p class="sub">HDIA 프로그램 폴더의 <code>데이터</code>에 있는 측정 파일 173개 중 NC가 있는 호기의 85건을, 같은 호기의 보정 전 NC에 넣어 두 프로그램을 비교했습니다. 정답 NC는 없으므로 두 프로그램이 같은 결과를 내는지만 봅니다.</p>
+<div class="scroll"><table id="ftab"></table></div>
+<details><summary>파일별 결과 보기</summary><div class="scroll" style="max-height:420px;overflow:auto"><table id="flist"></table></div></details>
+
+<h2 id="chg">이번에 맞춘 K-align 규칙</h2>
+<p class="sub">HDIA Build 26의 계산 코드를 읽고 같은 입력으로 돌려 어긋난 곳을 찾아 K-align에 반영했습니다. 각 항목은 원인이 된 입력과 결과를 확인했습니다.</p>
+<div class="scroll"><table id="chgtab"><thead><tr><th class="l">번호</th><th class="l">규칙</th><th class="l">HDIA Build 26</th><th class="l">K-align 이전</th><th class="l">영향</th></tr></thead><tbody>
+<tr><td class="l">1</td><td class="l" style="white-space:normal">탭 규격 직경 허용</td><td class="l" style="white-space:normal">표에 없는 M8*1.25 같은 규격은 호칭 지름 − 피치(6.75)의 ±0.1 안이면 같은 직경으로 본다</td><td class="l" style="white-space:normal">표에 있는 규격만 인정. M8·M10 탭 형상이 측정과 연결되지 않음</td><td class="l" style="white-space:normal">OP60 PH1112·PH1114(F1~F6) → OP60 정답 일치 10/20 → 20/20</td></tr>
+<tr><td class="l">2</td><td class="l" style="white-space:normal">동등 공구 목록</td><td class="l" style="white-space:normal"><code>[EquivalentOperationList_050] Item1=T52,T63</code>: T52 형상의 측정 연결을 T63의 같은 이름 형상에 복사</td><td class="l" style="white-space:normal">기능 없음</td><td class="l" style="white-space:normal">OP50 PH1163(BT31~38) 매핑</td></tr>
+<tr><td class="l">3</td><td class="l" style="white-space:normal">형상 이름 찾기</td><td class="l" style="white-space:normal">이름의 공백을 모두 지우고 대소문자를 무시해 비교 (CUT IN FACE N0 = CutInFaceN0)</td><td class="l" style="white-space:normal">정확 일치만 쓰고 별도 옵션으로 흉내</td><td class="l" style="white-space:normal">OP50·OP60 면 형상 매핑, 옵션 없이 동일</td></tr>
+<tr><td class="l">4</td><td class="l" style="white-space:normal">매칭 제외 목록</td><td class="l" style="white-space:normal">측정이 있으면 제외 설정과 관계없이 매핑. 측정이 없을 때 경고 로그만 생략</td><td class="l" style="white-space:normal">제외 설정이면 매핑 자체를 막음</td><td class="l" style="white-space:normal">OP40 BT6·BT10 등 63~69건 어긋남의 원인</td></tr>
+<tr><td class="l">5</td><td class="l" style="white-space:normal">판정</td><td class="l" style="white-space:normal">기준과 절대값이 같으면 부호로 판단. 공차 0/0 항목은 항상 OK</td><td class="l" style="white-space:normal">같으면 0. 공차 0/0도 판정</td><td class="l" style="white-space:normal">OP50 PH1163 BT31~38이 NG·오류로 잡히던 문제</td></tr>
+<tr><td class="l">6</td><td class="l" style="white-space:normal">경계(LIMIT) 자동 체크</td><td class="l" style="white-space:normal">|보정 후 편차| ≥ |상한| × 비율, 설정이 없으면 80%</td><td class="l" style="white-space:normal">하한 기준 사용, 초과(&gt;)만, 설정이 없으면 끔</td><td class="l" style="white-space:normal">개별 보정 대상 형상 선정</td></tr>
+<tr><td class="l">7</td><td class="l" style="white-space:normal">공정 단계의 각도 값</td><td class="l" style="white-space:normal">각도 보정값이 없으면(NaN) 0으로 계산</td><td class="l" style="white-space:normal">NaN이 공정 값까지 번져 값이 사라짐</td><td class="l" style="white-space:normal">현장 OP40 260709 파일 1건</td></tr>
+<tr><td class="l">8</td><td class="l" style="white-space:normal">이름에 ';'가 있는 형상</td><td class="l" style="white-space:normal"><code>CUT LOT N0;0.762</code>의 마지막 ';' 뒤(0.762)를 이름으로 읽어 측정과 연결되지 않음</td><td class="l" style="white-space:normal">첫 ';' 앞을 이름으로 읽어 연결</td><td class="l" style="white-space:normal">PH1209 한 형상</td></tr>
+<tr><td class="l">9</td><td class="l" style="white-space:normal">공구 번호 비교</td><td class="l" style="white-space:normal">첫 토큰 전체로 비교 (T18_MILLING은 T18과 다르다)</td><td class="l" style="white-space:normal">T18로 줄여 비교</td><td class="l" style="white-space:normal">OP50 05002 PH1118</td></tr>
+<tr><td class="l">10</td><td class="l" style="white-space:normal">저장 제외 설정</td><td class="l" style="white-space:normal">기능 없음</td><td class="l" style="white-space:normal">PH1152~1155 등 8개 블록을 저장 제외</td><td class="l" style="white-space:normal">모두 해제. 현장 OP50 260820 파일의 저장 결과가 HDIA와 같아짐</td></tr>
+</tbody></table></div>
+<p class="sub" style="margin-top:10px">단위 시험은 252개가 모두 통과합니다. 기능은 바뀌었지만 이전 기대값이 Build 21 기준이었던 시험은 Build 26 엔진 결과로 다시 만들었습니다.</p>
+
+<h2 id="how">비교 방법</h2>
+<ol style="max-width:860px">
+<li>HDIA.exe(Build 26, 2026-10-02 패키지)를 디컴파일한 코드에서 계산 클래스(<code>clsNCData</code>, <code>clsCMMData</code>, <code>NCUpdater</code> 등)를 그대로 가져와 화면 없이 실행하는 도구를 만들었습니다. 경로·문구·창 호출만 바꾸었고 계산 코드는 수정하지 않았습니다. 이 도구가 만든 NC는 현장 정답과 OP40 26/26, OP60 20/20 파일에서 줄 단위로 같습니다.</li>
+<li>같은 입력(보정 전 측정 파일, 보정 전 7513·7013)과 같은 순서(열기 → 매칭 → 각도 → 공정 → 개별 → 저장)로 두 프로그램을 실행했습니다. 개별 단계는 정답이 7013을 바꾼 형상만 체크해 실행했고, 현장 측정 파일은 자동 체크된 형상으로 실행했습니다.</li>
+<li>각 단계의 값(형상 매핑 수, 각도·공정 보정값, 항목별 보정 후 값과 판정, 자동 체크, 합계)과 저장된 NC 파일을 비교했습니다. 숫자는 소수 셋째 자리 오차(0.0005) 안이면 같다고 봤습니다.</li>
+<li>현장 재측정 편차는 검증 데이터의 보정 후 폴더에 있는 재측정 파일(<code>HTH…GC00xx.txt</code>)에서 읽었습니다. 항목 번호와 측정값·기준값으로 보정 전 항목과 짝을 지었습니다.</li>
+</ol>
+<footer>생성 <span id="gen2"></span> · 근거 자료: 검증데이터 OP40/50/60(34사례), HDIA최종\261002 측정프로그램\데이터(173개 중 85건 사용)</footer>
+</main>
+</div>
+<div class="tip" id="tip"></div>
+<script>
+const D = __DATA__;
+const $ = id => document.getElementById(id);
+const f3 = v => v == null || isNaN(v) ? '-' : (Math.abs(v) < 5e-4 ? '0.000' : v.toFixed(3));
+const fd = v => v == null ? '-' : (v > 0 ? '+' : '') + f3(v);
+$('gen').textContent = D.generated; $('gen2').textContent = D.generated;
+
+// ---------- 요약 ----------
+const ops = ['40', '50', '60'];
+const stageDiff = {}, stageTot = {};
+ops.forEach(op => { stageDiff[op] = D.stage[op].reduce((a, r) => a + r[2], 0); stageTot[op] = D.stage[op].reduce((a, r) => a + r[1], 0); });
+const fOk = {}, fAll = {};
+ops.forEach(op => { const r = D.field.filter(x => x[0] === op); fAll[op] = r.length; fOk[op] = r.filter(x => x[4] === 0 && x[5] === 0).length; });
+const allDiff = ops.reduce((a, o) => a + stageDiff[o], 0), allTot = ops.reduce((a, o) => a + stageTot[o], 0);
+const fOkAll = ops.reduce((a, o) => a + fOk[o], 0), fAllAll = ops.reduce((a, o) => a + fAll[o], 0);
+$('bigline').innerHTML = `${allTot.toLocaleString()}개 값 중 차이 ${allDiff}개<br><small>검증 데이터 34사례 · 현장 측정 파일 ${fOkAll}/${fAllAll}건 일치</small>`;
+const nc = (who, op) => D.base[who][op];
+const scen = D.scen;
+$('facts').innerHTML = [
+  `HDIA 계산 엔진과 K-align이 매핑, 각도·공정 보정값, 항목별 보정 후 값, 판정, 저장 NC까지 모두 같은 결과를 냅니다.`,
+  `현장 정답 NC와 비교하면 OP40 ${nc('kalign','40')[0]}개 중 ${nc('kalign','40')[1]}개, OP60 ${nc('kalign','60')[0]}개 중 ${nc('kalign','60')[1]}개가 줄 단위로 같습니다. OP50은 설정 시점을 맞추면 ${scen.kalign[0]}개 중 ${scen.kalign[1]}개가 같습니다.`,
+  `OP50 340도 블록의 부호 차이는 정답을 만든 시점의 설정 차이로 설명됩니다(10월 23일 오전 전후). 프로그램 계산 차이가 아닙니다.`,
+  `이 일치를 만들려고 K-align의 계산 규칙 10곳을 HDIA Build 26에 맞췄습니다.`
+].map(t => `<li>${t}</li>`).join('');
+$('sumtab').innerHTML = '<tr><th class="l">공정</th><th>비교한 값</th><th>차이</th><th>현장 파일</th></tr>' + ops.map(op =>
+  `<tr><td class="l">OP${op}</td><td class="num">${stageTot[op].toLocaleString()}</td><td class="${stageDiff[op] ? 'cellbad' : 'cellok'}">${stageDiff[op]}</td><td class="num">${fOk[op]}/${fAll[op]}</td></tr>`).join('') +
+  `<tr class="sum"><td class="l">합계</td><td class="num">${allTot.toLocaleString()}</td><td>${allDiff}</td><td class="num">${fOkAll}/${fAllAll}</td></tr>`;
+
+// ---------- 단계별 ----------
+let h = '<thead><tr><th class="l">단계</th>' + ops.map(o => `<th>OP${o} 비교</th><th>OP${o} 차이</th>`).join('') + '</tr></thead><tbody>';
+D.stage['40'].forEach((r, i) => {
+  h += `<tr><td class="l">${r[0]}</td>` + ops.map(o => { const x = D.stage[o][i]; return `<td class="num">${x[1].toLocaleString()}</td><td class="${x[2] ? 'cellbad' : 'cellok'}">${x[2]}</td>`; }).join('') + '</tr>';
+});
+$('stagetab').innerHTML = h + '</tbody>';
+
+// ---------- 정답 NC 대비 ----------
+const rowNc = (name, get) => `<tr><td class="l">${name}</td>` + ops.map(o => { const x = get(o); return `<td class="num">${x[1]}/${x[0]}</td><td class="${x[2] ? 'cellwarn' : 'cellok'}">${x[2]}</td>`; }).join('') + '</tr>';
+$('nctab').innerHTML = '<thead><tr><th class="l">저장한 NC (7513·7013)</th>' + ops.map(o => `<th>OP${o} 파일 일치</th><th>다른 줄</th>`).join('') + '</tr></thead><tbody>' +
+  rowNc('HDIA 엔진 (공통 설정)', o => nc('hdia', o)) + rowNc('K-align (공통 설정)', o => nc('kalign', o)) +
+  `<tr><td class="l">OP50, 정답 시점의 설정 적용 · HDIA</td><td colspan="2" class="num">${scen.hdia[1]}/${scen.hdia[0]} 일치</td><td colspan="4"></td></tr>` +
+  `<tr><td class="l">OP50, 정답 시점의 설정 적용 · K-align</td><td colspan="2" class="num">${scen.kalign[1]}/${scen.kalign[0]} 일치</td><td colspan="4"></td></tr></tbody>`;
+$('ncnote').innerHTML = `OP50은 "공통 설정"에서 두 프로그램 모두 6줄(PH1007 Z)이 정답과 다릅니다. 아래 표처럼 정답을 만든 시점의 설정으로 바꾸면 두 프로그램 모두 ${scen.kalign[1]}/${scen.kalign[0]}이 일치합니다.`;
+$('scensum').innerHTML = `정답 시점 설정 적용 결과: HDIA <b>${scen.hdia[1]}/${scen.hdia[0]}</b>, K-align <b>${scen.kalign[1]}/${scen.kalign[0]}</b> 파일 일치`;
+const logid = { '05002': 132, '05002_LOG_132': 132, '05006': 137, '05006_LOG_137': 137, '05004_LOG_140': 140, '05004': 145, '05004_LOG_145': 145, '05008': 150, '05008_LOG_150': 150, '05010': 160, '05010_LOG_160': 160 };
+$('op50tab').innerHTML = '<thead><tr><th class="l">사례</th><th>LOG</th><th>정답 시점 설정</th><th>다른 줄: 설정 A(반전)</th><th>설정 B(해제)</th><th>HDIA 적용 후</th><th>K-align 적용 후</th></tr></thead><tbody>' +
+  D.op50.slice().sort((a, b) => logid[a.case] - logid[b.case]).map(r => `<tr><td class="l">${r.case}</td><td class="num">${logid[r.case]}</td><td>${r.scen === 'A' ? 'A 반전' : 'B 해제'}</td><td class="num">${r.kalign_A}</td><td class="num">${r.kalign_B}</td><td class="${r.hdia ? 'cellbad' : 'cellok'}">${r.hdia}</td><td class="${r.kalign ? 'cellbad' : 'cellok'}">${r.kalign}</td></tr>`).join('') + '</tbody>';
+
+// ---------- 항목별 차트 ----------
+const unitSel = $('fUnit');
+unitSel.innerHTML = D.units.map((u, i) => `<option value="${i}">OP${u.op} ${u.unit}호기${u.remeasure ? '' : ' (재측정 없음)'}</option>`).join('');
+let page = 0; const PER = 60;
+function rowsFor() {
+  const u = +unitSel.value, q = $('fQ').value.trim().toLowerCase(), ngOnly = $('fNg').checked;
+  let r = D.items.filter(x => x[0] === u).map(x => ({ blk: x[1], name: x[2], ax: x[3], nom: x[4], lo: x[5], up: x[6], meas: x[7], dev: x[8], h: x[9], k: x[10], fd: x[11], t: x[12] }));
+  const judged = x => !(x.up === 0 && x.lo === 0);
+  r.forEach(x => { x.ng = judged(x) && (x.dev > x.up || x.dev < x.lo); x.gain = Math.abs(x.dev) - Math.abs(x.h); x.diff = Math.abs((x.h ?? 0) - (x.k ?? 0)); });
+  if (ngOnly) r = r.filter(x => x.ng);
+  if (q) r = r.filter(x => (x.name + x.blk).toLowerCase().includes(q));
+  const s = $('fSort').value;
+  r.sort((a, b) => s === 'gain' ? b.gain - a.gain : s === 'before' ? Math.abs(b.dev) - Math.abs(a.dev) : s === 'after' ? Math.abs(b.h) - Math.abs(a.h) : b.diff - a.diff);
+  return r;
+}
+const NS = 'http://www.w3.org/2000/svg';
+function el(n, a, p) { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); if (p) p.appendChild(e); return e; }
+function draw() {
+  const all = rowsFor(); const pages = Math.max(1, Math.ceil(all.length / PER)); page = Math.min(page, pages - 1);
+  const rows = all.slice(page * PER, page * PER + PER);
+  $('fCount').textContent = `${all.length}개 항목`; $('pInfo').textContent = `${page + 1} / ${pages} 쪽 (쪽당 ${PER}개)`;
+  $('pPrev').disabled = page === 0; $('pNext').disabled = page >= pages - 1;
+  const svg = $('chart'); svg.innerHTML = '';
+  const LW = 230, RW = 20, TOP = 34, RH = 22, W = 1000, H = TOP + rows.length * RH + 12;
+  svg.setAttribute('viewBox', `0 0 ${W} ${H}`); svg.setAttribute('width', '100%'); svg.style.minWidth = '760px';
+  const vals = []; rows.forEach(r => { vals.push(r.dev, r.h, r.k ?? r.h); if (r.fd != null) vals.push(r.fd); if (!(r.up === 0 && r.lo === 0)) vals.push(r.lo, r.up); });
+  vals.sort((a, b) => a - b);
+  let lo = Math.min(0, vals[Math.floor(vals.length * .02)] ?? 0), hi = Math.max(0.1, vals[Math.ceil(vals.length * .98) - 1] ?? .1);
+  const sp = hi - lo; lo = lo < 0 ? lo - sp * .06 : 0; hi += sp * .06;
+  const raw = (hi - lo) / 8, mag = Math.pow(10, Math.floor(Math.log10(raw))), m = raw / mag, step = (m <= 1 ? 1 : m <= 2 ? 2 : m <= 5 ? 5 : 10) * mag;
+  lo = lo < 0 ? Math.floor(lo / step) * step : 0; hi = Math.ceil(hi / step) * step;
+  const X = v => LW + (Math.max(lo, Math.min(hi, v)) - lo) / (hi - lo) * (W - LW - RW);
+  for (let t = Math.ceil(lo / step) * step; t <= hi + step * .001; t += step) {
+    el('line', { x1: X(t), x2: X(t), y1: TOP - 4, y2: H - 6, class: Math.abs(t) < step * .001 ? 'zero' : 'tick' }, svg);
+    const tx = el('text', { x: X(t), y: TOP - 12, 'text-anchor': 'middle' }, svg); tx.textContent = Math.abs(t) < step * .001 ? '0' : (+t.toFixed(4)).toString();
+  }
+  const ht = el('text', { x: 6, y: TOP - 12 }, svg); ht.textContent = '공정 블록 · 형상 · 축  (편차 mm)';
+  rows.forEach((r, i) => {
+    const y = TOP + i * RH + RH / 2;
+    if (i % 2) el('rect', { x: 0, y: y - RH / 2, width: W, height: RH, fill: 'var(--accent-soft)', opacity: .35 }, svg);
+    if (!(r.up === 0 && r.lo === 0)) el('rect', { x: X(r.lo), y: y - 8, width: Math.max(2, X(r.up) - X(r.lo)), height: 16, fill: 'var(--band)', rx: 2 }, svg);
+    const lab = el('text', { x: 6, y: y + 4, style: 'fill:var(--ink)' }, svg); lab.textContent = `${r.blk} · ${r.name} ${r.ax}`.slice(0, 36);
+    el('line', { x1: X(r.dev), x2: X(r.h), y1: y, y2: y, stroke: Math.abs(r.h) <= Math.abs(r.dev) ? 'var(--ok)' : 'var(--bad)', 'stroke-width': 1.6 }, svg);
+    el('circle', { cx: X(r.dev), cy: y, r: 4.2, fill: 'var(--field)' }, svg);
+    el('circle', { cx: X(r.h), cy: y, r: 4.6, fill: 'var(--hdia)' }, svg);
+    if (r.k != null) el('circle', { cx: X(r.k), cy: y, r: 2.6, fill: 'var(--kal)' }, svg);
+    if (r.fd != null) el('circle', { cx: X(r.fd), cy: y, r: 6.2, fill: 'none', stroke: 'var(--ok)', 'stroke-width': 1.6 }, svg);
+    const hit = el('rect', { x: 0, y: y - RH / 2, width: W, height: RH, fill: 'transparent' }, svg);
+    hit.addEventListener('mousemove', e => tip(e, r)); hit.addEventListener('mouseleave', () => $('tip').style.display = 'none');
+  });
+  // 표
+  $('itemtab').innerHTML = '<thead><tr><th class="l">공정 블록</th><th class="l">형상</th><th class="l">축</th><th>기준</th><th>공차</th><th>측정</th><th>보정 전 편차</th><th>HDIA 보정 후</th><th>K-align 보정 후</th><th>현장 재측정</th><th>보정량</th></tr></thead><tbody>' +
+    rows.map(r => `<tr><td class="l">${r.blk}</td><td class="l">${r.name}</td><td class="l">${r.ax}</td><td class="num">${f3(r.nom)}</td><td class="num">${r.up === 0 && r.lo === 0 ? '판정 안 함' : f3(r.lo) + ' ~ ' + f3(r.up)}</td><td class="num">${f3(r.meas)}</td><td class="num ${r.ng ? 'cellbad' : ''}">${fd(r.dev)}</td><td class="num">${fd(r.h)}</td><td class="num ${Math.abs((r.k ?? r.h) - r.h) > .0006 ? 'cellbad' : ''}">${fd(r.k)}</td><td class="num">${fd(r.fd)}</td><td class="num">${fd(r.t)}</td></tr>`).join('') + '</tbody>';
+}
+function tip(e, r) {
+  const t = $('tip'); t.style.display = 'block';
+  t.innerHTML = `<b>${r.blk} · ${r.name} ${r.ax}</b><br>기준 ${f3(r.nom)} · 공차 ${r.up === 0 && r.lo === 0 ? '판정 안 함' : f3(r.lo) + ' ~ ' + f3(r.up)}<br>보정 전 편차 ${fd(r.dev)}<br>HDIA 예측 ${fd(r.h)}<br>K-align 예측 ${fd(r.k)}<br>현장 재측정 ${fd(r.fd)}<br>합산 보정량 ${fd(r.t)}`;
+  t.style.left = Math.min(innerWidth - 350, e.clientX + 14) + 'px'; t.style.top = (e.clientY + 14) + 'px';
+}
+['fUnit', 'fSort', 'fNg', 'fQ'].forEach(i => $(i).addEventListener('input', () => { page = 0; draw(); }));
+$('pPrev').onclick = () => { page--; draw(); }; $('pNext').onclick = () => { page++; draw(); };
+unitSel.value = '0'; draw();
+
+// ---------- 현장 파일 ----------
+$('ftab').innerHTML = '<thead><tr><th class="l">공정</th><th>측정 파일</th><th>내부값·저장 NC 모두 동일</th><th>차이</th><th>자동 체크 형상(평균)</th></tr></thead><tbody>' + ops.map(o => {
+  const r = D.field.filter(x => x[0] === o); const ok = r.filter(x => x[4] === 0 && x[5] === 0).length; const ck = r.reduce((a, x) => a + x[3], 0) / r.length;
+  return `<tr><td class="l">OP${o}</td><td class="num">${r.length}</td><td class="num">${ok}</td><td class="${r.length - ok ? 'cellbad' : 'cellok'}">${r.length - ok}</td><td class="num">${ck.toFixed(1)}</td></tr>`;
+}).join('') + '</tbody>';
+$('flist').innerHTML = '<thead><tr><th class="l">공정</th><th>호기</th><th class="l">측정 파일</th><th>자동 체크</th><th>비교 항목</th><th>값 차이</th><th>저장 NC 차이 줄</th></tr></thead><tbody>' +
+  D.field.map(x => `<tr><td class="l">OP${x[0]}</td><td>${x[1]}</td><td class="l">${x[2]}</td><td class="num">${x[3]}</td><td class="num">${x[6]}</td><td class="${x[4] ? 'cellbad' : 'cellok'}">${x[4]}</td><td class="${x[5] ? 'cellbad' : 'cellok'}">${x[5]}</td></tr>`).join('') + '</tbody>';
+
+// 목차 강조
+const secs = ['sum', 'stage', 'nc', 'op50', 'items', 'field', 'chg', 'how'].map(i => $(i));
+const links = [...document.querySelectorAll('nav a')];
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id)); } }), { rootMargin: '-20% 0px -70% 0px' });
+secs.forEach(s => io.observe(s));
+</script>
+</body>
+</html>

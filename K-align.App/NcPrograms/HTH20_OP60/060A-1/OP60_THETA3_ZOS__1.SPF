@@ -1,0 +1,45 @@
+;---------------------------------------------------
+;== PROJECT NAME : CYLINDER HEAD LINE in KMC FACTORY
+;== THETA2 CYLINDER HEAD ==
+;== Date / Name : 2018.05.01
+;== HYUNDAI-WIA-FA MANUFACTURING MANAGEMENT TEAM ==
+;== Operation No. : OP50   ==
+;== WORK OFFSET V1.1 ==
+;------------------------------------------------------
+
+DEF INT IDX=0,IDX2=0
+DEF REAL WO_TOL=0.3
+
+;------------------------------------------------------
+; Table rotate order for comparing actual table angle and work offset
+; Do not modify below block
+;------------------------------------------------------
+WO_ANG1[1]=SET(0,90,180,270)
+;------------------------------------------------------
+;------------------------------------------------------
+; setting specific FIX coordinate.
+;------------------------------------------------------
+
+ ;== G54 / B=0 
+$P_UIFR[1]=DEF_MACH_AX1:DEF_POS[1]:CFINE(X,0,Y,0,Z,0)
+
+; == G55 / B=90
+$P_UIFR[2]=DEF_MACH_AX1:CROT(Y,-90):DEF_POS[1]:CROT(Y,90) :CFINE(X,0-0.07+0.07,Y,0.03-0.04-0.05,Z,0.1-0.2+0.14)
+
+; == G56 / B=180
+$P_UIFR[3]=DEF_MACH_AX1:CROT(Y,-180):DEF_POS[1]:CROT(Y,180) :CFINE(X,0,Y,0-0.07,Z,0)
+
+; == G57 / B=270
+$P_UIFR[4]=DEF_MACH_AX1:CROT(Y,-270):DEF_POS[1]:CROT(Y,270) :CFINE(X,0.02,Y,0-0.08,Z,0-0.19+0.25)
+
+;------------------------------------------------------
+FOR IDX=1 TO ANG_NUM-1
+    IF (ABS($P_UIFR[IDX,X,FI]) > WO_TOL) OR (ABS($P_UIFR[IDX,Y,FI]) > WO_TOL) OR (ABS($P_UIFR[IDX,Z,FI]) > WO_TOL) GOTOF ERROR1
+ENDFOR
+RET
+
+ERROR1:
+SETAL(66725, "W/O LIMIT OVER " << IDX)
+M30
+
+

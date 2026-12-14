@@ -1,0 +1,90 @@
+;----------------------------------------------------
+;== PROJECT NAME : BHMC GAMMA+KAPPA CYLINDER HEAD 100K/YEAR
+;== GAMMA+KAPPA CYLINDER BLOCK  ==
+;== Date / Name : 2014.01.28
+;== HYUNDAI-WIA-FA MANUFACTURING MANAGING TEAM ==
+;== GANTRY LOADING/UNLOADING POSITION ==
+;----------------------------------------------------
+
+CODE_PIECE=$A_DBB[6] ;WORKPIECE TYPE
+LOAD_POS_X=$MA_FIX_POINT_POS[1,AX1]
+LOAD_POS_Y=$MA_FIX_POINT_POS[1,AX2]
+LOAD_POS_Z=$MA_FIX_POINT_POS[0,AX3]
+
+;======================================
+CASE CODE_PIECE OF 0 GOTOF PIECE1
+case CODE_PIECE of 1 gotof PIECE1 2 gotof PIECE1 3 gotof PIECE1
+case CODE_PIECE of 4 gotof PIECE1 5 gotof PIECE1 6 gotof PIECE1
+case CODE_PIECE of 7 gotof PIECE1 8 gotof PIECE1 9 gotof PIECE1
+case CODE_PIECE of 10 gotof PIECE1 11 gotof PIECE1 12 gotof PIECE1
+case CODE_PIECE of 13 gotof PIECE1 14 gotof PIECE1 15 gotof PIECE1 default gotof ELSECASE
+
+
+case CODE_PIECE of default gotof ELSECASE
+
+PIECE1:
+LOAD_POS_A=0
+LOAD_POS_B=0
+LOAD_POS_Z=0
+
+UN_LOAD_POS_A=0
+UN_LOAD_POS_B=0
+UN_LOAD_POS_Z=0
+gotof ENDCASE
+
+PIECE2:
+LOAD_POS_A=0
+LOAD_POS_B=0
+LOAD_POS_Z=0
+
+UN_LOAD_POS_A=0
+UN_LOAD_POS_B=0
+UN_LOAD_POS_Z=0
+gotof ENDCASE
+
+ELSECASE:
+setal (66811,"LD/UNLD POS. NOT FOUND")
+
+ENDCASE:
+STOPRE
+
+;=====CAMMES SOFTWARE AXE Z & B===================================
+
+;----------------------------------------------------
+; Z_AXIS
+;----------------------------------------------------
+;UNLOADING_Z
+ $SN_SW_CAM_MINUS_POS_TAB_1[2] =UN_LOAD_POS_Z+0.1
+ $SN_SW_CAM_PLUS_POS_TAB_1[2]  =UN_LOAD_POS_Z-0.1
+
+;LOADING_Z
+ $SN_SW_CAM_MINUS_POS_TAB_1[3] =LOAD_POS_Z+0.1
+ $SN_SW_CAM_PLUS_POS_TAB_1[3]  =LOAD_POS_Z-0.1
+
+;----------------------------------------------------
+; A_AXIS
+;----------------------------------------------------
+;UNLOADING_A
+ $SN_SW_CAM_MINUS_POS_TAB_1[4] =UN_LOAD_POS_A+0.1
+ $SN_SW_CAM_PLUS_POS_TAB_1[4]  =UN_LOAD_POS_A-0.1
+
+;LOADING_A
+ $SN_SW_CAM_MINUS_POS_TAB_1[5] =LOAD_POS_A+0.1
+ $SN_SW_CAM_PLUS_POS_TAB_1[5]  =LOAD_POS_A-0.1
+
+;----------------------------------------------------
+; B_AXIS
+;----------------------------------------------------
+;UNLOADING_B
+ $SN_SW_CAM_MINUS_POS_TAB_1[6] =UN_LOAD_POS_B+0.1
+ $SN_SW_CAM_PLUS_POS_TAB_1[6]  =UN_LOAD_POS_B-0.1
+
+;LOADING_B
+ $SN_SW_CAM_MINUS_POS_TAB_1[7] =LOAD_POS_B+0.1
+ $SN_SW_CAM_PLUS_POS_TAB_1[7]  =LOAD_POS_B-0.1
+
+STOPRE
+
+RET
+
+M17

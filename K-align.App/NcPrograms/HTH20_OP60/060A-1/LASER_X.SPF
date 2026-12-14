@@ -1,0 +1,27 @@
+;VERSION 3.0
+;LAST CHNAGE 2013.03.15
+;WH50TFC 840D SL
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+R1=0 R2=0 
+G17 G53 G90 G0 
+X-301
+G4F1
+X-300
+M00
+ANF:
+G4F4
+G91 G0  X40
+R1=R1+1
+IF R1<15 GOTOB ANF
+G4 F4
+G91 G0 
+X1
+G4F1
+X-1
+ANF1:
+G4F4
+G91 G0  X-40
+R2=R2+1
+IF R2<15 GOTOB ANF1
+G4F4
+M17

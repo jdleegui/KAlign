@@ -1,0 +1,2860 @@
+{
+ "generated": "2026-12-08 12:15",
+ "dpi": 400,
+ "faces": {
+  "TOP": {
+   "image": "TOP_base.png",
+   "size": [
+    1707,
+    2308
+   ],
+   "alignment_max_error_px_in_3d_image": 0.3,
+   "chart_holes_without_position": [
+    "T77"
+   ],
+   "holes_not_in_chart": [],
+   "holes": {
+    "T1": {
+     "x": 648.5,
+     "y": 2049.4,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "HEAD BOLT",
+     "spec": "Φ24, 관통(좌면) Φ11.6 ±0.1, 관통 위치도 Φ0.3"
+    },
+    "T2": {
+     "x": 648.5,
+     "y": 1594.5,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "HEAD BOLT",
+     "spec": "Φ24, 관통(좌면) Φ11.6 ±0.1, 관통 위치도 Φ0.3"
+    },
+    "T3": {
+     "x": 648.5,
+     "y": 1139.6,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "HEAD BOLT",
+     "spec": "Φ24, 관통(좌면) Φ11.6 ±0.1, 관통 위치도 Φ0.3"
+    },
+    "T4": {
+     "x": 648.5,
+     "y": 684.8,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "HEAD BOLT",
+     "spec": "Φ24, 관통(좌면) Φ11.6 ±0.1, 관통 위치도 Φ0.3"
+    },
+    "T5": {
+     "x": 648.5,
+     "y": 230.2,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "HEAD BOLT",
+     "spec": "Φ24, 관통(좌면) Φ11.6 ±0.1, 관통 위치도 Φ0.3"
+    },
+    "T6": {
+     "x": 1122.2,
+     "y": 230.2,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "HEAD BOLT",
+     "spec": "Φ24, 관통(좌면) Φ11.6 ±0.1, 관통 위치도 Φ0.3"
+    },
+    "T7": {
+     "x": 1122.2,
+     "y": 685.1,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "HEAD BOLT",
+     "spec": "Φ24, 관통(좌면) Φ11.6 ±0.1, 관통 위치도 Φ0.3"
+    },
+    "T8": {
+     "x": 1122.2,
+     "y": 1139.6,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "HEAD BOLT",
+     "spec": "Φ24, 관통(좌면) Φ11.6 ±0.1, 관통 위치도 Φ0.3"
+    },
+    "T9": {
+     "x": 1122.2,
+     "y": 1594.5,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "HEAD BOLT",
+     "spec": "Φ24, 관통(좌면) Φ11.6 ±0.1, 관통 위치도 Φ0.3"
+    },
+    "T10": {
+     "x": 1122.2,
+     "y": 2049.4,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "HEAD BOLT",
+     "spec": "Φ24, 관통(좌면) Φ11.6 ±0.1, 관통 위치도 Φ0.3"
+    },
+    "T11": {
+     "x": 876.9,
+     "y": 1822.0,
+     "position": "cad",
+     "confidence": "B",
+     "source": "cad drawing",
+     "ops": [
+      100
+     ],
+     "name": "SPARK PLUG HOLE",
+     "spec": "Φ27 -0.076~0.056 Φ23, 관통 Φ18.5, 관통 M12x1.25, 관통 위치도 : Φ0.3"
+    },
+    "T12": {
+     "x": 876.9,
+     "y": 1367.1,
+     "position": "cad",
+     "confidence": "B",
+     "source": "cad drawing",
+     "ops": [
+      100
+     ],
+     "name": "SPARK PLUG HOLE",
+     "spec": "Φ27 -0.076~0.056 Φ23, 관통 Φ18.5, 관통 M12x1.25, 관통 위치도 : Φ0.3"
+    },
+    "T13": {
+     "x": 876.9,
+     "y": 912.2,
+     "position": "cad",
+     "confidence": "B",
+     "source": "cad drawing",
+     "ops": [
+      100
+     ],
+     "name": "SPARK PLUG HOLE",
+     "spec": "Φ27 -0.076~0.056 Φ23, 관통 Φ18.5, 관통 M12x1.25, 관통 위치도 : Φ0.3"
+    },
+    "T14": {
+     "x": 876.9,
+     "y": 457.7,
+     "position": "cad",
+     "confidence": "B",
+     "source": "cad drawing",
+     "ops": [
+      100
+     ],
+     "name": "SPARK PLUG HOLE",
+     "spec": "Φ27 -0.076~0.056 Φ23, 관통 Φ18.5, 관통 M12x1.25, 관통 위치도 : Φ0.3"
+    },
+    "T15": {
+     "x": 692.7,
+     "y": 1920.1,
+     "position": "cad",
+     "confidence": "A",
+     "source": "cad 밸브열(기계 Z 일치)",
+     "ops": [
+      50
+     ],
+     "name": "IN/EX VALVE GUIDE HOLE",
+     "spec": "Φ27.6 0~0.5 (좌면) Φ11 0~0.018, 관통 위치도:Φ0.2"
+    },
+    "T16": {
+     "x": 692.7,
+     "y": 1723.5,
+     "position": "cad",
+     "confidence": "A",
+     "source": "cad 밸브열(기계 Z 일치)",
+     "ops": [
+      50
+     ],
+     "name": "IN/EX VALVE GUIDE HOLE",
+     "spec": "Φ27.6 0~0.5 (좌면) Φ11 0~0.018, 관통 위치도:Φ0.2"
+    },
+    "T17": {
+     "x": 692.7,
+     "y": 1465.5,
+     "position": "cad",
+     "confidence": "A",
+     "source": "cad 밸브열(기계 Z 일치)",
+     "ops": [
+      50
+     ],
+     "name": "IN/EX VALVE GUIDE HOLE",
+     "spec": "Φ27.6 0~0.5 (좌면) Φ11 0~0.018, 관통 위치도:Φ0.2"
+    },
+    "T18": {
+     "x": 692.7,
+     "y": 1269.0,
+     "position": "cad",
+     "confidence": "A",
+     "source": "cad 밸브열(기계 Z 일치)",
+     "ops": [
+      50
+     ],
+     "name": "IN/EX VALVE GUIDE HOLE",
+     "spec": "Φ27.6 0~0.5 (좌면) Φ11 0~0.018, 관통 위치도:Φ0.2"
+    },
+    "T19": {
+     "x": 692.7,
+     "y": 1010.7,
+     "position": "cad",
+     "confidence": "A",
+     "source": "cad 밸브열(기계 Z 일치)",
+     "ops": [
+      50
+     ],
+     "name": "IN/EX VALVE GUIDE HOLE",
+     "spec": "Φ27.6 0~0.5 (좌면) Φ11 0~0.018, 관통 위치도:Φ0.2"
+    },
+    "T20": {
+     "x": 692.7,
+     "y": 814.1,
+     "position": "cad",
+     "confidence": "A",
+     "source": "cad 밸브열(기계 Z 일치)",
+     "ops": [
+      50
+     ],
+     "name": "IN/EX VALVE GUIDE HOLE",
+     "spec": "Φ27.6 0~0.5 (좌면) Φ11 0~0.018, 관통 위치도:Φ0.2"
+    },
+    "T21": {
+     "x": 692.7,
+     "y": 555.8,
+     "position": "cad",
+     "confidence": "A",
+     "source": "cad 밸브열(기계 Z 일치)",
+     "ops": [
+      50
+     ],
+     "name": "IN/EX VALVE GUIDE HOLE",
+     "spec": "Φ27.6 0~0.5 (좌면) Φ11 0~0.018, 관통 위치도:Φ0.2"
+    },
+    "T22": {
+     "x": 692.7,
+     "y": 359.2,
+     "position": "cad",
+     "confidence": "A",
+     "source": "cad 밸브열(기계 Z 일치)",
+     "ops": [
+      50
+     ],
+     "name": "IN/EX VALVE GUIDE HOLE",
+     "spec": "Φ27.6 0~0.5 (좌면) Φ11 0~0.018, 관통 위치도:Φ0.2"
+    },
+    "T23": {
+     "x": 1054.3,
+     "y": 359.2,
+     "position": "cad",
+     "confidence": "A",
+     "source": "cad 밸브열(기계 Z 일치)",
+     "ops": [
+      50
+     ],
+     "name": "IN/EX VALVE GUIDE HOLE",
+     "spec": "Φ27.6 0~0.5 (좌면) Φ11 0~0.018, 관통 위치도:Φ0.2"
+    },
+    "T24": {
+     "x": 1054.3,
+     "y": 555.8,
+     "position": "cad",
+     "confidence": "A",
+     "source": "cad 밸브열(기계 Z 일치)",
+     "ops": [
+      50
+     ],
+     "name": "IN/EX VALVE GUIDE HOLE",
+     "spec": "Φ27.6 0~0.5 (좌면) Φ11 0~0.018, 관통 위치도:Φ0.2"
+    },
+    "T25": {
+     "x": 1054.3,
+     "y": 814.1,
+     "position": "cad",
+     "confidence": "A",
+     "source": "cad 밸브열(기계 Z 일치)",
+     "ops": [
+      50
+     ],
+     "name": "IN/EX VALVE GUIDE HOLE",
+     "spec": "Φ27.6 0~0.5 (좌면) Φ11 0~0.018, 관통 위치도:Φ0.2"
+    },
+    "T26": {
+     "x": 1054.3,
+     "y": 1010.7,
+     "position": "cad",
+     "confidence": "A",
+     "source": "cad 밸브열(기계 Z 일치)",
+     "ops": [
+      50
+     ],
+     "name": "IN/EX VALVE GUIDE HOLE",
+     "spec": "Φ27.6 0~0.5 (좌면) Φ11 0~0.018, 관통 위치도:Φ0.2"
+    },
+    "T27": {
+     "x": 1054.3,
+     "y": 1269.0,
+     "position": "cad",
+     "confidence": "A",
+     "source": "cad 밸브열(기계 Z 일치)",
+     "ops": [
+      50
+     ],
+     "name": "IN/EX VALVE GUIDE HOLE",
+     "spec": "Φ27.6 0~0.5 (좌면) Φ11 0~0.018, 관통 위치도:Φ0.2"
+    },
+    "T28": {
+     "x": 1054.3,
+     "y": 1465.5,
+     "position": "cad",
+     "confidence": "A",
+     "source": "cad 밸브열(기계 Z 일치)",
+     "ops": [
+      50
+     ],
+     "name": "IN/EX VALVE GUIDE HOLE",
+     "spec": "Φ27.6 0~0.5 (좌면) Φ11 0~0.018, 관통 위치도:Φ0.2"
+    },
+    "T29": {
+     "x": 1054.3,
+     "y": 1723.5,
+     "position": "cad",
+     "confidence": "A",
+     "source": "cad 밸브열(기계 Z 일치)",
+     "ops": [
+      50
+     ],
+     "name": "IN/EX VALVE GUIDE HOLE",
+     "spec": "Φ27.6 0~0.5 (좌면) Φ11 0~0.018, 관통 위치도:Φ0.2"
+    },
+    "T30": {
+     "x": 1054.3,
+     "y": 1920.1,
+     "position": "cad",
+     "confidence": "A",
+     "source": "cad 밸브열(기계 Z 일치)",
+     "ops": [
+      50
+     ],
+     "name": "IN/EX VALVE GUIDE HOLE",
+     "spec": "Φ27.6 0~0.5 (좌면) Φ11 0~0.018, 관통 위치도:Φ0.2"
+    },
+    "T31": {
+     "x": 476.3,
+     "y": 1920.4,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      100
+     ],
+     "name": "IN/EX HLA HOLE",
+     "spec": "Φ12 0.006~0.018 DP22.8 위치도 : Φ0.2"
+    },
+    "T32": {
+     "x": 476.3,
+     "y": 1723.5,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      100
+     ],
+     "name": "IN/EX HLA HOLE",
+     "spec": "Φ12 0.006~0.018 DP22.8 위치도 : Φ0.2"
+    },
+    "T33": {
+     "x": 477.6,
+     "y": 1464.9,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      100
+     ],
+     "name": "IN/EX HLA HOLE",
+     "spec": "Φ12 0.006~0.018 DP22.8 위치도 : Φ0.2"
+    },
+    "T34": {
+     "x": 478.5,
+     "y": 1268.0,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      100
+     ],
+     "name": "IN/EX HLA HOLE",
+     "spec": "Φ12 0.006~0.018 DP22.8 위치도 : Φ0.2"
+    },
+    "T35": {
+     "x": 476.6,
+     "y": 1009.7,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      100
+     ],
+     "name": "IN/EX HLA HOLE",
+     "spec": "Φ12 0.006~0.018 DP22.8 위치도 : Φ0.2"
+    },
+    "T36": {
+     "x": 476.6,
+     "y": 812.8,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      100
+     ],
+     "name": "IN/EX HLA HOLE",
+     "spec": "Φ12 0.006~0.018 DP22.8 위치도 : Φ0.2"
+    },
+    "T37": {
+     "x": 476.6,
+     "y": 557.7,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      100
+     ],
+     "name": "IN/EX HLA HOLE",
+     "spec": "Φ12 0.006~0.018 DP22.8 위치도 : Φ0.2"
+    },
+    "T38": {
+     "x": 476.6,
+     "y": 357.6,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      100
+     ],
+     "name": "IN/EX HLA HOLE",
+     "spec": "Φ12 0.006~0.018 DP22.8 위치도 : Φ0.2"
+    },
+    "T39": {
+     "x": 974.7,
+     "y": 358.6,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      100
+     ],
+     "name": "IN/EX HLA HOLE",
+     "spec": "Φ12 0.006~0.018 DP22.8 위치도 : Φ0.2"
+    },
+    "T40": {
+     "x": 974.7,
+     "y": 558.7,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      100
+     ],
+     "name": "IN/EX HLA HOLE",
+     "spec": "Φ12 0.006~0.018 DP22.8 위치도 : Φ0.2"
+    },
+    "T41": {
+     "x": 974.7,
+     "y": 813.8,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      100
+     ],
+     "name": "IN/EX HLA HOLE",
+     "spec": "Φ12 0.006~0.018 DP22.8 위치도 : Φ0.2"
+    },
+    "T42": {
+     "x": 974.7,
+     "y": 1010.7,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      100
+     ],
+     "name": "IN/EX HLA HOLE",
+     "spec": "Φ12 0.006~0.018 DP22.8 위치도 : Φ0.2"
+    },
+    "T43": {
+     "x": 974.7,
+     "y": 1269.3,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      100
+     ],
+     "name": "IN/EX HLA HOLE",
+     "spec": "Φ12 0.006~0.018 DP22.8 위치도 : Φ0.2"
+    },
+    "T44": {
+     "x": 974.7,
+     "y": 1466.2,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      100
+     ],
+     "name": "IN/EX HLA HOLE",
+     "spec": "Φ12 0.006~0.018 DP22.8 위치도 : Φ0.2"
+    },
+    "T45": {
+     "x": 974.7,
+     "y": 1724.5,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      100
+     ],
+     "name": "IN/EX HLA HOLE",
+     "spec": "Φ12 0.006~0.018 DP22.8 위치도 : Φ0.2"
+    },
+    "T46": {
+     "x": 974.7,
+     "y": 1921.4,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      100
+     ],
+     "name": "IN/EX HLA HOLE",
+     "spec": "Φ12 0.006~0.018 DP22.8 위치도 : Φ0.2"
+    },
+    "T47": {
+     "x": 335.9,
+     "y": 2068.3,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "CAM CARRIER MT'G HOLE",
+     "spec": "Φ6.8, DP23 M8x1.25, DP20 위치도 : Φ0.3"
+    },
+    "T48": {
+     "x": 371.3,
+     "y": 1594.5,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "CAM CARRIER MT'G HOLE",
+     "spec": "Φ6.8, DP23 M8x1.25, DP20 위치도 : Φ0.3"
+    },
+    "T49": {
+     "x": 371.3,
+     "y": 1139.6,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "CAM CARRIER MT'G HOLE",
+     "spec": "Φ6.8, DP23 M8x1.25, DP20 위치도 : Φ0.3"
+    },
+    "T50": {
+     "x": 371.3,
+     "y": 684.8,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "CAM CARRIER MT'G HOLE",
+     "spec": "Φ6.8, DP23 M8x1.25, DP20 위치도 : Φ0.3"
+    },
+    "T63": {
+     "x": 371.3,
+     "y": 230.2,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "CAM CARRIER DOWEL PIN HOLE",
+     "spec": "Φ11 0~0.015, DP6 위치도 : Φ0.3"
+    },
+    "T52": {
+     "x": 795.3,
+     "y": 305.9,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "CAM CARRIER MT'G HOLE",
+     "spec": "Φ6.8, DP23 M8x1.25, DP20 위치도 : Φ0.3"
+    },
+    "T53": {
+     "x": 800.2,
+     "y": 760.8,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "CAM CARRIER MT'G HOLE",
+     "spec": "Φ6.8, DP23 M8x1.25, DP20 위치도 : Φ0.3"
+    },
+    "T54": {
+     "x": 800.2,
+     "y": 1215.7,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "CAM CARRIER MT'G HOLE",
+     "spec": "Φ6.8, DP23 M8x1.25, DP20 위치도 : Φ0.3"
+    },
+    "T55": {
+     "x": 800.2,
+     "y": 1670.2,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "CAM CARRIER MT'G HOLE",
+     "spec": "Φ6.8, DP23 M8x1.25, DP20 위치도 : Φ0.3"
+    },
+    "T56": {
+     "x": 776.5,
+     "y": 2158.3,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "CAM CARRIER MT'G HOLE",
+     "spec": "Φ6.8, DP23 M8x1.25, DP20 위치도 : Φ0.3"
+    },
+    "T62": {
+     "x": 1259.6,
+     "y": 2051.7,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "CAM CARRIER DOWEL PIN HOLE",
+     "spec": "Φ11 0~0.015, DP6 위치도 : Φ0.3"
+    },
+    "T58": {
+     "x": 1239.2,
+     "y": 1621.2,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "CAM CARRIER MT'G HOLE",
+     "spec": "Φ6.8, DP23 M8x1.25, DP20 위치도 : Φ0.3"
+    },
+    "T59": {
+     "x": 1239.2,
+     "y": 1166.3,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "CAM CARRIER MT'G HOLE",
+     "spec": "Φ6.8, DP23 M8x1.25, DP20 위치도 : Φ0.3"
+    },
+    "T60": {
+     "x": 1239.2,
+     "y": 711.4,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "CAM CARRIER MT'G HOLE",
+     "spec": "Φ6.8, DP23 M8x1.25, DP20 위치도 : Φ0.3"
+    },
+    "T61": {
+     "x": 1231.4,
+     "y": 230.2,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "CAM CARRIER MT'G HOLE",
+     "spec": "Φ6.8, DP23 M8x1.25, DP20 위치도 : Φ0.3"
+    },
+    "T64": {
+     "x": 840.5,
+     "y": 1061.7,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "M18 PLUG HOLE",
+     "spec": "Φ16.5, 관통 M18x1.5 (챔퍼 Φ19)"
+    },
+    "T72": {
+     "x": 919.8,
+     "y": 167.2,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      100
+     ],
+     "name": "CONTROL GALLERY OIL FEED HOLE",
+     "spec": "Φ5 0~0.3 위치도 : Φ0.3"
+    },
+    "T73": {
+     "x": 822.0,
+     "y": 166.2,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      100
+     ],
+     "name": "HLA OIL FEED HOLE",
+     "spec": "Φ6 0~0.3 위치도 : Φ0.3"
+    },
+    "T75": {
+     "x": 737.8,
+     "y": 169.5,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      40
+     ],
+     "name": "HLA GALLERY OIL FEED HOLE-EX",
+     "spec": "Φ5 0~0.3 위치도 : Φ0.3"
+    },
+    "T76": {
+     "x": 364.2,
+     "y": 456.0,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      100
+     ],
+     "name": "FUEL PUMP OIL FEED HOLE (ONLY GDI)",
+     "spec": "Φ4 0~0.3 위치도 : Φ0.3"
+    },
+    "T69": {
+     "x": 1207.7,
+     "y": 2020.8,
+     "position": "cad",
+     "confidence": "B",
+     "source": "cad chart",
+     "ops": [
+      100
+     ],
+     "name": "CAM SHAFT OIL FEED HOLE",
+     "spec": "Φ6 0~0.3 위치도 : Φ0.3"
+    },
+    "T80": {
+     "x": 432.7,
+     "y": 685.4,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      100
+     ],
+     "name": "#4 CAM SHAFT OIL FEED HOLE",
+     "spec": "Φ4 0~0.3 위치도 : Φ0.3"
+    },
+    "T81": {
+     "x": 582.5,
+     "y": 743.3,
+     "position": "cad",
+     "confidence": "B",
+     "source": "cad chart",
+     "ops": [],
+     "name": "OIL DRAIN",
+     "spec": "Φ11.6, 관통 위치도 : Φ0.3"
+    },
+    "T83": {
+     "x": 582.5,
+     "y": 1536.4,
+     "position": "cad",
+     "confidence": "B",
+     "source": "cad chart",
+     "ops": [],
+     "name": "OIL DRAIN",
+     "spec": "Φ11.6, 관통 위치도 : Φ0.3"
+    },
+    "T82": {
+     "x": 566.9,
+     "y": 1139.6,
+     "position": "cad",
+     "confidence": "B",
+     "source": "cad chart",
+     "ops": [],
+     "name": "OIL DRAIN",
+     "spec": "Φ11.6, 관통 위치도 : Φ0.3"
+    },
+    "T86": {
+     "x": 1260.9,
+     "y": 329.6,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "PRV HOLE",
+     "spec": "Φ11.4±0.1, DP30 위치도 : Φ0.4 Φ11 0~0.015, DP6 위치도 : Φ0.25"
+    },
+    "T57": {
+     "x": 883.1,
+     "y": 1954.5,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "CAM CARRIER MT'G HOLE",
+     "spec": "Φ6.8, DP23 M8x1.25, DP20 위치도 : Φ0.3"
+    },
+    "T89": {
+     "x": 840.5,
+     "y": 1516.2,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "M18 PLUG HOLE",
+     "spec": "Φ16.5, 관통 M18x1.5 (챔퍼 Φ19)"
+    },
+    "T90": {
+     "x": 840.5,
+     "y": 606.8,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "M18 PLUG HOLE",
+     "spec": "Φ16.5, 관통 M18x1.5 (챔퍼 Φ19)"
+    },
+    "T67": {
+     "x": 407.7,
+     "y": 2054.0,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      40,
+      120
+     ],
+     "name": "EX CVVT ADVANCE OIL FEED HOLE",
+     "spec": "Φ6 0~0.3 위치도 : Φ0.3"
+    },
+    "T91": {
+     "x": 937.3,
+     "y": 1546.8,
+     "position": "tip",
+     "confidence": "C",
+     "source": "drawing",
+     "ops": [
+      10
+     ],
+     "name": "SIDE OIL HOLE",
+     "spec": "Φ18 (T91~T93) Φ11.6 (T94) 위치도 : Φ0.3"
+    },
+    "T92": {
+     "x": 933.8,
+     "y": 1095.1,
+     "position": "tip",
+     "confidence": "C",
+     "source": "drawing",
+     "ops": [
+      10
+     ],
+     "name": "SIDE OIL HOLE",
+     "spec": "Φ18 (T91~T93) Φ11.6 (T94) 위치도 : Φ0.3"
+    },
+    "T93": {
+     "x": 937.3,
+     "y": 636.7,
+     "position": "tip",
+     "confidence": "C",
+     "source": "drawing",
+     "ops": [
+      10
+     ],
+     "name": "SIDE OIL HOLE",
+     "spec": "Φ18 (T91~T93) Φ11.6 (T94) 위치도 : Φ0.3"
+    },
+    "T95": {
+     "x": 1210.9,
+     "y": 1523.0,
+     "position": "tip",
+     "confidence": "C",
+     "source": "drawing",
+     "ops": [
+      10
+     ],
+     "name": "BLOW BY HOLE",
+     "spec": "Φ16, 관통 위치도 : Φ0.3"
+    },
+    "T96": {
+     "x": 1242.1,
+     "y": 1092.5,
+     "position": "cad",
+     "confidence": "B",
+     "source": "cad chart",
+     "ops": [
+      10
+     ],
+     "name": "BLOW BY HOLE",
+     "spec": "Φ16, 관통 위치도 : Φ0.3"
+    },
+    "T97": {
+     "x": 1224.2,
+     "y": 634.4,
+     "position": "cad",
+     "confidence": "B",
+     "source": "cad chart",
+     "ops": [
+      10
+     ],
+     "name": "BLOW BY HOLE",
+     "spec": "Φ16, 관통 위치도 : Φ0.3"
+    },
+    "T100": {
+     "x": 551.3,
+     "y": 1919.1,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      50
+     ],
+     "name": "EX HLA OIL DRAIN",
+     "spec": "Φ6"
+    },
+    "T101": {
+     "x": 551.3,
+     "y": 1719.0,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      50
+     ],
+     "name": "EX HLA OIL DRAIN",
+     "spec": "Φ6"
+    },
+    "T102": {
+     "x": 551.7,
+     "y": 1463.9,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      50
+     ],
+     "name": "EX HLA OIL DRAIN",
+     "spec": "Φ6"
+    },
+    "T103": {
+     "x": 551.7,
+     "y": 1269.9,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      50
+     ],
+     "name": "EX HLA OIL DRAIN",
+     "spec": "Φ6"
+    },
+    "T104": {
+     "x": 551.7,
+     "y": 1008.7,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      50
+     ],
+     "name": "EX HLA OIL DRAIN",
+     "spec": "Φ6"
+    },
+    "T105": {
+     "x": 551.7,
+     "y": 811.5,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      50
+     ],
+     "name": "EX HLA OIL DRAIN",
+     "spec": "Φ6"
+    },
+    "T106": {
+     "x": 554.9,
+     "y": 556.4,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      50
+     ],
+     "name": "EX HLA OIL DRAIN",
+     "spec": "Φ6"
+    },
+    "T107": {
+     "x": 551.7,
+     "y": 362.8,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      50
+     ],
+     "name": "EX HLA OIL DRAIN",
+     "spec": "Φ6"
+    },
+    "T110": {
+     "x": 362.6,
+     "y": 1213.4,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP50 이동",
+     "ops": [
+      50
+     ],
+     "name": "TOP CORE",
+     "spec": "PT3/8, DP27.5 (좌면 : Φ22 DP22) 위치도 : Φ0.3"
+    },
+    "T94": {
+     "x": 950.3,
+     "y": 232.8,
+     "position": "tip",
+     "confidence": "C",
+     "source": "drawing",
+     "ops": [
+      10
+     ],
+     "name": "SIDE OIL HOLE",
+     "spec": "Φ18 (T91~T93) Φ11.6 (T94) 위치도 : Φ0.3"
+    },
+    "T51": {
+     "x": 639.1,
+     "y": 133.1,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "CAM CARRIER MT'G HOLE",
+     "spec": "Φ6.8, DP23 M8x1.25, DP20 위치도 : Φ0.3"
+    }
+   }
+  },
+  "BOTTOM": {
+   "image": "BOTTOM_base.png",
+   "size": [
+    1707,
+    2308
+   ],
+   "alignment_max_error_px_in_3d_image": 0.48,
+   "chart_holes_without_position": [
+    "BT59"
+   ],
+   "holes_not_in_chart": [
+    "BT60",
+    "BT62",
+    "BT64",
+    "BT65",
+    "BT66",
+    "BT67",
+    "BT69",
+    "BT70",
+    "BT72",
+    "BT73",
+    "BT74",
+    "BT75",
+    "BT77",
+    "BT79"
+   ],
+   "holes": {
+    "BT1": {
+     "x": 1122.2,
+     "y": 259.5,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "HEAD BLOT HOLE",
+     "spec": "Φ11.6±0.1, 관통 Φ12.4 0~0.018, DP12.5 (REAMER : BT1,5,6,10) 위치"
+    },
+    "BT2": {
+     "x": 1122.2,
+     "y": 714.3,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "HEAD BLOT HOLE",
+     "spec": "Φ11.6±0.1, 관통 Φ12.4 0~0.018, DP12.5 (REAMER : BT1,5,6,10) 위치"
+    },
+    "BT3": {
+     "x": 1122.2,
+     "y": 1169.2,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "HEAD BLOT HOLE",
+     "spec": "Φ11.6±0.1, 관통 Φ12.4 0~0.018, DP12.5 (REAMER : BT1,5,6,10) 위치"
+    },
+    "BT4": {
+     "x": 1122.2,
+     "y": 1624.1,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "HEAD BLOT HOLE",
+     "spec": "Φ11.6±0.1, 관통 Φ12.4 0~0.018, DP12.5 (REAMER : BT1,5,6,10) 위치"
+    },
+    "BT5": {
+     "x": 1122.2,
+     "y": 2079.0,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "HEAD BLOT HOLE",
+     "spec": "Φ11.6±0.1, 관통 Φ12.4 0~0.018, DP12.5 (REAMER : BT1,5,6,10) 위치"
+    },
+    "BT6": {
+     "x": 648.2,
+     "y": 2079.0,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "HEAD BLOT HOLE",
+     "spec": "Φ11.6±0.1, 관통 Φ12.4 0~0.018, DP12.5 (REAMER : BT1,5,6,10) 위치"
+    },
+    "BT7": {
+     "x": 648.2,
+     "y": 1624.1,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "HEAD BLOT HOLE",
+     "spec": "Φ11.6±0.1, 관통 Φ12.4 0~0.018, DP12.5 (REAMER : BT1,5,6,10) 위치"
+    },
+    "BT8": {
+     "x": 648.2,
+     "y": 1169.2,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "HEAD BLOT HOLE",
+     "spec": "Φ11.6±0.1, 관통 Φ12.4 0~0.018, DP12.5 (REAMER : BT1,5,6,10) 위치"
+    },
+    "BT9": {
+     "x": 648.2,
+     "y": 714.3,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "HEAD BLOT HOLE",
+     "spec": "Φ11.6±0.1, 관통 Φ12.4 0~0.018, DP12.5 (REAMER : BT1,5,6,10) 위치"
+    },
+    "BT10": {
+     "x": 648.2,
+     "y": 259.5,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "HEAD BLOT HOLE",
+     "spec": "Φ11.6±0.1, 관통 Φ12.4 0~0.018, DP12.5 (REAMER : BT1,5,6,10) 위치"
+    },
+    "BT11": {
+     "x": 875.6,
+     "y": 486.9,
+     "position": "tip",
+     "confidence": "C",
+     "source": "drawing",
+     "ops": [
+      100
+     ],
+     "name": "SPARK PLUG MTG HOLE",
+     "spec": "M12x1.25, 관통 위치도 : Φ0.3"
+    },
+    "BT12": {
+     "x": 875.6,
+     "y": 941.8,
+     "position": "tip",
+     "confidence": "C",
+     "source": "drawing",
+     "ops": [
+      100
+     ],
+     "name": "SPARK PLUG MTG HOLE",
+     "spec": "M12x1.25, 관통 위치도 : Φ0.3"
+    },
+    "BT13": {
+     "x": 875.6,
+     "y": 1396.7,
+     "position": "tip",
+     "confidence": "C",
+     "source": "drawing",
+     "ops": [
+      100
+     ],
+     "name": "SPARK PLUG MTG HOLE",
+     "spec": "M12x1.25, 관통 위치도 : Φ0.3"
+    },
+    "BT14": {
+     "x": 875.6,
+     "y": 1851.5,
+     "position": "tip",
+     "confidence": "C",
+     "source": "drawing",
+     "ops": [
+      100
+     ],
+     "name": "SPARK PLUG MTG HOLE",
+     "spec": "M12x1.25, 관통 위치도 : Φ0.3"
+    },
+    "BT15": {
+     "x": 1003.6,
+     "y": 407.3,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      50
+     ],
+     "name": "IN/EX VALVE GUIDE HOLE",
+     "spec": "Φ11 0~0.018, 관통(압전) 위치도:Φ0.2"
+    },
+    "BT16": {
+     "x": 1003.9,
+     "y": 602.6,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      50
+     ],
+     "name": "IN/EX VALVE GUIDE HOLE",
+     "spec": "Φ11 0~0.018, 관통(압전) 위치도:Φ0.2"
+    },
+    "BT17": {
+     "x": 1004.3,
+     "y": 857.9,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      50
+     ],
+     "name": "IN/EX VALVE GUIDE HOLE",
+     "spec": "Φ11 0~0.018, 관통(압전) 위치도:Φ0.2"
+    },
+    "BT18": {
+     "x": 1004.6,
+     "y": 1063.3,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      50
+     ],
+     "name": "IN/EX VALVE GUIDE HOLE",
+     "spec": "Φ11 0~0.018, 관통(압전) 위치도:Φ0.2"
+    },
+    "BT19": {
+     "x": 1004.9,
+     "y": 1315.1,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      50
+     ],
+     "name": "IN/EX VALVE GUIDE HOLE",
+     "spec": "Φ11 0~0.018, 관통(압전) 위치도:Φ0.2"
+    },
+    "BT20": {
+     "x": 1005.2,
+     "y": 1510.7,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      50
+     ],
+     "name": "IN/EX VALVE GUIDE HOLE",
+     "spec": "Φ11 0~0.018, 관통(압전) 위치도:Φ0.2"
+    },
+    "BT21": {
+     "x": 1005.6,
+     "y": 1772.3,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      50
+     ],
+     "name": "IN/EX VALVE GUIDE HOLE",
+     "spec": "Φ11 0~0.018, 관통(압전) 위치도:Φ0.2"
+    },
+    "BT22": {
+     "x": 1005.9,
+     "y": 1974.4,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      50
+     ],
+     "name": "IN/EX VALVE GUIDE HOLE",
+     "spec": "Φ11 0~0.018, 관통(압전) 위치도:Φ0.2"
+    },
+    "BT23": {
+     "x": 738.2,
+     "y": 412.2,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      50
+     ],
+     "name": "IN/EX VALVE GUIDE HOLE",
+     "spec": "Φ11 0~0.018, 관통(압전) 위치도:Φ0.2"
+    },
+    "BT24": {
+     "x": 738.2,
+     "y": 607.8,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      50
+     ],
+     "name": "IN/EX VALVE GUIDE HOLE",
+     "spec": "Φ11 0~0.018, 관통(압전) 위치도:Φ0.2"
+    },
+    "BT25": {
+     "x": 738.5,
+     "y": 862.8,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      50
+     ],
+     "name": "IN/EX VALVE GUIDE HOLE",
+     "spec": "Φ11 0~0.018, 관통(압전) 위치도:Φ0.2"
+    },
+    "BT26": {
+     "x": 738.8,
+     "y": 1068.2,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      50
+     ],
+     "name": "IN/EX VALVE GUIDE HOLE",
+     "spec": "Φ11 0~0.018, 관통(압전) 위치도:Φ0.2"
+    },
+    "BT27": {
+     "x": 739.1,
+     "y": 1320.0,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      50
+     ],
+     "name": "IN/EX VALVE GUIDE HOLE",
+     "spec": "Φ11 0~0.018, 관통(압전) 위치도:Φ0.2"
+    },
+    "BT28": {
+     "x": 739.5,
+     "y": 1515.6,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      50
+     ],
+     "name": "IN/EX VALVE GUIDE HOLE",
+     "spec": "Φ11 0~0.018, 관통(압전) 위치도:Φ0.2"
+    },
+    "BT29": {
+     "x": 739.8,
+     "y": 1773.9,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      50
+     ],
+     "name": "IN/EX VALVE GUIDE HOLE",
+     "spec": "Φ11 0~0.018, 관통(압전) 위치도:Φ0.2"
+    },
+    "BT30": {
+     "x": 740.1,
+     "y": 1972.7,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      50
+     ],
+     "name": "IN/EX VALVE GUIDE HOLE",
+     "spec": "Φ11 0~0.018, 관통(압전) 위치도:Φ0.2"
+    },
+    "BT31": {
+     "x": 975.3,
+     "y": 388.4,
+     "position": "cad",
+     "confidence": "A",
+     "source": "cad 밸브열(기계 Z 일치)",
+     "ops": [
+      50
+     ],
+     "name": "IN VALVE SEAT",
+     "spec": "Φ37.4 0.019~0.043 DP13.25"
+    },
+    "BT32": {
+     "x": 975.3,
+     "y": 585.3,
+     "position": "cad",
+     "confidence": "A",
+     "source": "cad 밸브열(기계 Z 일치)",
+     "ops": [
+      50
+     ],
+     "name": "IN VALVE SEAT",
+     "spec": "Φ37.4 0.019~0.043 DP13.25"
+    },
+    "BT33": {
+     "x": 975.3,
+     "y": 843.3,
+     "position": "cad",
+     "confidence": "A",
+     "source": "cad 밸브열(기계 Z 일치)",
+     "ops": [
+      50
+     ],
+     "name": "IN VALVE SEAT",
+     "spec": "Φ37.4 0.019~0.043 DP13.25"
+    },
+    "BT34": {
+     "x": 975.3,
+     "y": 1040.2,
+     "position": "cad",
+     "confidence": "A",
+     "source": "cad 밸브열(기계 Z 일치)",
+     "ops": [
+      50
+     ],
+     "name": "IN VALVE SEAT",
+     "spec": "Φ37.4 0.019~0.043 DP13.25"
+    },
+    "BT35": {
+     "x": 975.3,
+     "y": 1298.2,
+     "position": "cad",
+     "confidence": "A",
+     "source": "cad 밸브열(기계 Z 일치)",
+     "ops": [
+      50
+     ],
+     "name": "IN VALVE SEAT",
+     "spec": "Φ37.4 0.019~0.043 DP13.25"
+    },
+    "BT36": {
+     "x": 975.3,
+     "y": 1495.1,
+     "position": "cad",
+     "confidence": "A",
+     "source": "cad 밸브열(기계 Z 일치)",
+     "ops": [
+      50
+     ],
+     "name": "IN VALVE SEAT",
+     "spec": "Φ37.4 0.019~0.043 DP13.25"
+    },
+    "BT37": {
+     "x": 975.3,
+     "y": 1753.1,
+     "position": "cad",
+     "confidence": "A",
+     "source": "cad 밸브열(기계 Z 일치)",
+     "ops": [
+      50
+     ],
+     "name": "IN VALVE SEAT",
+     "spec": "Φ37.4 0.019~0.043 DP13.25"
+    },
+    "BT38": {
+     "x": 975.3,
+     "y": 1950.0,
+     "position": "cad",
+     "confidence": "A",
+     "source": "cad 밸브열(기계 Z 일치)",
+     "ops": [
+      50
+     ],
+     "name": "IN VALVE SEAT",
+     "spec": "Φ37.4 0.019~0.043 DP13.25"
+    },
+    "BT39": {
+     "x": 773.9,
+     "y": 388.4,
+     "position": "cad",
+     "confidence": "A",
+     "source": "cad 밸브열(기계 Z 일치)",
+     "ops": [
+      50
+     ],
+     "name": "EX VALVE SEAT",
+     "spec": "Φ30.9 0.015~0.04 DP13"
+    },
+    "BT40": {
+     "x": 773.9,
+     "y": 585.3,
+     "position": "cad",
+     "confidence": "A",
+     "source": "cad 밸브열(기계 Z 일치)",
+     "ops": [
+      50
+     ],
+     "name": "EX VALVE SEAT",
+     "spec": "Φ30.9 0.015~0.04 DP13"
+    },
+    "BT41": {
+     "x": 773.9,
+     "y": 843.3,
+     "position": "cad",
+     "confidence": "A",
+     "source": "cad 밸브열(기계 Z 일치)",
+     "ops": [
+      50
+     ],
+     "name": "EX VALVE SEAT",
+     "spec": "Φ30.9 0.015~0.04 DP13"
+    },
+    "BT42": {
+     "x": 773.9,
+     "y": 1040.2,
+     "position": "cad",
+     "confidence": "A",
+     "source": "cad 밸브열(기계 Z 일치)",
+     "ops": [
+      50
+     ],
+     "name": "EX VALVE SEAT",
+     "spec": "Φ30.9 0.015~0.04 DP13"
+    },
+    "BT43": {
+     "x": 773.9,
+     "y": 1298.2,
+     "position": "cad",
+     "confidence": "A",
+     "source": "cad 밸브열(기계 Z 일치)",
+     "ops": [
+      50
+     ],
+     "name": "EX VALVE SEAT",
+     "spec": "Φ30.9 0.015~0.04 DP13"
+    },
+    "BT44": {
+     "x": 773.9,
+     "y": 1495.1,
+     "position": "cad",
+     "confidence": "A",
+     "source": "cad 밸브열(기계 Z 일치)",
+     "ops": [
+      50
+     ],
+     "name": "EX VALVE SEAT",
+     "spec": "Φ30.9 0.015~0.04 DP13"
+    },
+    "BT45": {
+     "x": 773.9,
+     "y": 1753.1,
+     "position": "cad",
+     "confidence": "A",
+     "source": "cad 밸브열(기계 Z 일치)",
+     "ops": [
+      50
+     ],
+     "name": "EX VALVE SEAT",
+     "spec": "Φ30.9 0.015~0.04 DP13"
+    },
+    "BT46": {
+     "x": 773.9,
+     "y": 1950.0,
+     "position": "cad",
+     "confidence": "A",
+     "source": "cad 밸브열(기계 Z 일치)",
+     "ops": [
+      50
+     ],
+     "name": "EX VALVE SEAT",
+     "spec": "Φ30.9 0.015~0.04 DP13"
+    },
+    "BT47": {
+     "x": 1063.7,
+     "y": 484.3,
+     "position": "tip",
+     "confidence": "C",
+     "source": "drawing",
+     "ops": [],
+     "name": "GDI INJECTOR HOLE",
+     "spec": "Φ7.75 0~0.021(H7) 위치도 : Φ0.3"
+    },
+    "BT48": {
+     "x": 1063.1,
+     "y": 948.9,
+     "position": "tip",
+     "confidence": "C",
+     "source": "drawing",
+     "ops": [],
+     "name": "GDI INJECTOR HOLE",
+     "spec": "Φ7.75 0~0.021(H7) 위치도 : Φ0.3"
+    },
+    "BT49": {
+     "x": 1063.7,
+     "y": 1398.9,
+     "position": "tip",
+     "confidence": "C",
+     "source": "drawing",
+     "ops": [],
+     "name": "GDI INJECTOR HOLE",
+     "spec": "Φ7.75 0~0.021(H7) 위치도 : Φ0.3"
+    },
+    "BT50": {
+     "x": 1063.7,
+     "y": 1851.5,
+     "position": "tip",
+     "confidence": "C",
+     "source": "drawing",
+     "ops": [],
+     "name": "GDI INJECTOR HOLE",
+     "spec": "Φ7.75 0~0.021(H7) 위치도 : Φ0.3"
+    },
+    "BT51": {
+     "x": 444.4,
+     "y": 496.3,
+     "position": "cad",
+     "confidence": "B",
+     "source": "cad chart",
+     "ops": [
+      180
+     ],
+     "name": "DOWEL PIN HOLE",
+     "spec": "Φ10.1 -0.005~0.027 DP10 위치도 : Φ0.14"
+    },
+    "BT52": {
+     "x": 1278.5,
+     "y": 2102.7,
+     "position": "cad",
+     "confidence": "B",
+     "source": "cad chart",
+     "ops": [
+      180
+     ],
+     "name": "DOWEL PIN HOLE",
+     "spec": "Φ10.1 -0.005~0.027 DP10 위치도 : Φ0.14"
+    },
+    "BT53": {
+     "x": 1150.1,
+     "y": 193.2,
+     "position": "cad",
+     "confidence": "B",
+     "source": "cad chart",
+     "ops": [],
+     "name": "VVD OCV OIL FEED HOLE",
+     "spec": "Φ6 (SPEC 미표기)"
+    },
+    "BT54": {
+     "x": 1207.3,
+     "y": 287.7,
+     "position": "cad",
+     "confidence": "B",
+     "source": "cad chart",
+     "ops": [],
+     "name": "CAM SHAFT OIL FEED HOLE",
+     "spec": "Φ6 0~0.3, 관통 위치도 : Φ0.3"
+    },
+    "BT55": {
+     "x": 1151.4,
+     "y": 2149.5,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [],
+     "name": "HLA OCV OIL FEED HOLE",
+     "spec": "Φ6 0~0.3, 관통 위치도 : Φ0.3"
+    },
+    "BT56": {
+     "x": 582.5,
+     "y": 772.5,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "OIL DRAIN HOLE",
+     "spec": "Φ11.6, 관통 위치도 : Φ0.3"
+    },
+    "BT57": {
+     "x": 566.6,
+     "y": 1169.2,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "OIL DRAIN HOLE",
+     "spec": "Φ11.6, 관통 위치도 : Φ0.3"
+    },
+    "BT58": {
+     "x": 582.5,
+     "y": 1565.9,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "OIL DRAIN HOLE",
+     "spec": "Φ11.6, 관통 위치도 : Φ0.3"
+    },
+    "BT60": {
+     "x": 1144.3,
+     "y": 433.0,
+     "position": "tip",
+     "confidence": "C",
+     "source": "drawing",
+     "ops": [],
+     "name": "",
+     "spec": ""
+    },
+    "BT62": {
+     "x": 478.2,
+     "y": 757.6,
+     "position": "tip",
+     "confidence": "C",
+     "source": "drawing",
+     "ops": [],
+     "name": "",
+     "spec": ""
+    },
+    "BT64": {
+     "x": 1127.1,
+     "y": 618.5,
+     "position": "tip",
+     "confidence": "C",
+     "source": "drawing",
+     "ops": [],
+     "name": "",
+     "spec": ""
+    },
+    "BT65": {
+     "x": 1144.3,
+     "y": 887.8,
+     "position": "tip",
+     "confidence": "C",
+     "source": "drawing",
+     "ops": [],
+     "name": "",
+     "spec": ""
+    },
+    "BT66": {
+     "x": 537.7,
+     "y": 594.1,
+     "position": "tip",
+     "confidence": "C",
+     "source": "drawing",
+     "ops": [],
+     "name": "",
+     "spec": ""
+    },
+    "BT67": {
+     "x": 543.2,
+     "y": 1046.1,
+     "position": "tip",
+     "confidence": "C",
+     "source": "drawing",
+     "ops": [],
+     "name": "",
+     "spec": ""
+    },
+    "BT69": {
+     "x": 1124.5,
+     "y": 1074.3,
+     "position": "tip",
+     "confidence": "C",
+     "source": "drawing",
+     "ops": [],
+     "name": "",
+     "spec": ""
+    },
+    "BT70": {
+     "x": 1141.7,
+     "y": 1344.0,
+     "position": "tip",
+     "confidence": "C",
+     "source": "drawing",
+     "ops": [],
+     "name": "",
+     "spec": ""
+    },
+    "BT72": {
+     "x": 558.5,
+     "y": 1472.4,
+     "position": "tip",
+     "confidence": "C",
+     "source": "drawing",
+     "ops": [],
+     "name": "",
+     "spec": ""
+    },
+    "BT73": {
+     "x": 478.9,
+     "y": 1633.8,
+     "position": "tip",
+     "confidence": "C",
+     "source": "drawing",
+     "ops": [],
+     "name": "",
+     "spec": ""
+    },
+    "BT74": {
+     "x": 1124.5,
+     "y": 1529.2,
+     "position": "tip",
+     "confidence": "C",
+     "source": "drawing",
+     "ops": [],
+     "name": "",
+     "spec": ""
+    },
+    "BT75": {
+     "x": 1145.3,
+     "y": 1797.0,
+     "position": "tip",
+     "confidence": "C",
+     "source": "drawing",
+     "ops": [],
+     "name": "",
+     "spec": ""
+    },
+    "BT77": {
+     "x": 563.4,
+     "y": 1904.8,
+     "position": "tip",
+     "confidence": "C",
+     "source": "drawing",
+     "ops": [],
+     "name": "",
+     "spec": ""
+    },
+    "BT79": {
+     "x": 1124.5,
+     "y": 1984.1,
+     "position": "tip",
+     "confidence": "C",
+     "source": "drawing",
+     "ops": [],
+     "name": "",
+     "spec": ""
+    },
+    "BT80": {
+     "x": 973.7,
+     "y": 2119.3,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [],
+     "name": "WATER HOLE",
+     "spec": "Φ10, DP37 위치도 : 0.3"
+    },
+    "BT83": {
+     "x": 1226.5,
+     "y": 714.3,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "BLOW-BY HOLE",
+     "spec": "Φ16, 관통 위치도 : Φ0.3"
+    },
+    "BT84": {
+     "x": 1226.2,
+     "y": 1175.4,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "BLOW-BY HOLE",
+     "spec": "Φ16, 관통 위치도 : Φ0.3"
+    },
+    "BT85": {
+     "x": 1223.9,
+     "y": 1624.1,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "BLOW-BY HOLE",
+     "spec": "Φ16, 관통 위치도 : Φ0.3"
+    },
+    "BT90": {
+     "x": 1344.8,
+     "y": 1624.1,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "INPORT DRAIN HOLE",
+     "spec": "Φ11.6, 관통 위치도 : Φ0.3"
+    },
+    "BT91": {
+     "x": 1344.8,
+     "y": 714.3,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "INPORT DRAIN HOLE",
+     "spec": "Φ11.6, 관통 위치도 : Φ0.3"
+    },
+    "BT100": {
+     "x": 1042.6,
+     "y": 714.3,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "WATER THROUGH HOLE",
+     "spec": "Φ10, 관통 위치도 : Φ0.3"
+    },
+    "BT101": {
+     "x": 1042.6,
+     "y": 1169.2,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "WATER THROUGH HOLE",
+     "spec": "Φ10, 관통 위치도 : Φ0.3"
+    },
+    "BT102": {
+     "x": 1042.6,
+     "y": 1624.1,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP40",
+     "ops": [
+      40
+     ],
+     "name": "WATER THROUGH HOLE",
+     "spec": "Φ10, 관통 위치도 : Φ0.3"
+    }
+   }
+  },
+  "FRONT": {
+   "image": "FRONT_base.png",
+   "size": [
+    1440,
+    504
+   ],
+   "alignment_max_error_px_in_3d_image": 0.59,
+   "chart_holes_without_position": [],
+   "holes_not_in_chart": [
+    "F10"
+   ],
+   "holes": {
+    "F1": {
+     "x": 219.9,
+     "y": 390.0,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP60",
+     "ops": [
+      60
+     ],
+     "name": "T/CHAIN COVER MTG  HOLE",
+     "spec": "M8x1.25, 관통 위치도 : 0.3"
+    },
+    "F2": {
+     "x": 108.5,
+     "y": 90.3,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP60",
+     "ops": [
+      60
+     ],
+     "name": "T/CHAIN COVER MTG  HOLE",
+     "spec": "M8x1.25, 관통 위치도 : 0.3"
+    },
+    "F3": {
+     "x": 1255.5,
+     "y": 70.3,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP60",
+     "ops": [
+      60
+     ],
+     "name": "T/CHAIN COVER MTG  HOLE",
+     "spec": "M8x1.25, 관통 위치도 : 0.3"
+    },
+    "F5": {
+     "x": 1337.5,
+     "y": 359.4,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP60",
+     "ops": [
+      60
+     ],
+     "name": "SUPPORT BRKT MTG",
+     "spec": "M10x1.25 DP22 위치도 : Φ0.3"
+    },
+    "F4": {
+     "x": 1229.2,
+     "y": 427.7,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP60",
+     "ops": [
+      60
+     ],
+     "name": "T/CHAIN COVER MTG  HOLE",
+     "spec": "M8x1.25, 관통 위치도 : 0.3"
+    },
+    "F7": {
+     "x": 264.3,
+     "y": 241.5,
+     "position": "cad",
+     "confidence": "B",
+     "source": "cad drawing",
+     "ops": [
+      60
+     ],
+     "name": "T/CHAIN GUIDE MTG  HOLE",
+     "spec": "Φ5, DP18 M6x1.0, DP15 위치도 : 0.3"
+    },
+    "F8": {
+     "x": 1103.4,
+     "y": 401.6,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP60",
+     "ops": [
+      60
+     ],
+     "name": "T/CHAIN GUIDE MTG  HOLE",
+     "spec": "Φ5, DP18 M6x1.0, DP15 위치도 : 0.3"
+    },
+    "F6": {
+     "x": 923.5,
+     "y": 309.2,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP60",
+     "ops": [
+      60
+     ],
+     "name": "SUPPORT BRKT MTG",
+     "spec": "M10x1.25 DP22 위치도 : Φ0.3"
+    },
+    "F9": {
+     "x": 703.8,
+     "y": 327.8,
+     "position": "cad",
+     "confidence": "B",
+     "source": "cad drawing",
+     "ops": [
+      60,
+      120
+     ],
+     "name": "W/J CORE PRINTER",
+     "spec": "Φ30 0~0.052, DP17 위치도 : 0.3"
+    },
+    "F10": {
+     "x": 524.0,
+     "y": 57.3,
+     "position": "tip",
+     "confidence": "C",
+     "source": "drawing",
+     "ops": [],
+     "name": "",
+     "spec": ""
+    },
+    "F13": {
+     "x": 836.1,
+     "y": 129.9,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP60",
+     "ops": [
+      60
+     ],
+     "name": "HLA OIL DRAIN",
+     "spec": "Φ7.5, 관통 위치도 : Φ0.25"
+    },
+    "F14": {
+     "x": 835.5,
+     "y": 80.5,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP60",
+     "ops": [
+      60
+     ],
+     "name": "VVD OIL FEED HOLE",
+     "spec": "Φ7.5, 관통 Φ7.8 -0.02~0.05, DP7 위치도 : Φ0.3"
+    },
+    "F19": {
+     "x": 655.9,
+     "y": 179.9,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP60",
+     "ops": [
+      60
+     ],
+     "name": "OIL DRAIN",
+     "spec": "Φ12, 관통 위치도 : Φ0.25"
+    },
+    "F16": {
+     "x": 569.1,
+     "y": 255.5,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP60",
+     "ops": [
+      60
+     ],
+     "name": "SUPPORT BRKT MTG",
+     "spec": "M10x1.25 DP22 위치도 : Φ0.3"
+    },
+    "F18": {
+     "x": 399.4,
+     "y": 121.2,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP60",
+     "ops": [
+      60
+     ],
+     "name": "VVD OIL FEED HOLE",
+     "spec": "Φ7.5, 관통 Φ7.8 -0.02~0.05, DP7 위치도 : Φ0.3"
+    },
+    "F17": {
+     "x": 863.6,
+     "y": 208.0,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP60",
+     "ops": [
+      60
+     ],
+     "name": "OIL DRAIN",
+     "spec": "Φ10, 관통 위치도 : Φ0.25"
+    }
+   }
+  },
+  "BACK": {
+   "image": "BACK_base.png",
+   "size": [
+    1440,
+    504
+   ],
+   "alignment_max_error_px_in_3d_image": 0.04,
+   "chart_holes_without_position": [],
+   "holes_not_in_chart": [],
+   "holes": {
+    "B2": {
+     "x": 1040.8,
+     "y": 121.4,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP60",
+     "ops": [
+      60
+     ],
+     "name": "HLA GALLERY STELL BALL",
+     "spec": "Φ7.5, 관통 Φ7.8 -0.02~0.05, DP7 위치도 : Φ0.3"
+    },
+    "B3": {
+     "x": 424.8,
+     "y": 422.7,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP60",
+     "ops": [
+      60
+     ],
+     "name": "TMM MTG HOLE",
+     "spec": "Φ5, DP21 M6x1.0, DP17 위치도 : Φ0.3"
+    },
+    "B4": {
+     "x": 417.4,
+     "y": 72.0,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP60",
+     "ops": [
+      60
+     ],
+     "name": "TMM MTG HOLE",
+     "spec": "Φ5, DP21 M6x1.0, DP17 위치도 : Φ0.3"
+    },
+    "B5": {
+     "x": 780.6,
+     "y": 53.9,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP60",
+     "ops": [
+      60
+     ],
+     "name": "TMM MTG HOLE",
+     "spec": "Φ5, DP21 M6x1.0, DP17 위치도 : Φ0.3"
+    },
+    "B6": {
+     "x": 866.5,
+     "y": 349.1,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP60",
+     "ops": [
+      60
+     ],
+     "name": "TMM MTG HOLE",
+     "spec": "Φ5, DP21 M6x1.0, DP17 위치도 : Φ0.3"
+    },
+    "B7": {
+     "x": 643.1,
+     "y": 408.4,
+     "position": "circle",
+     "confidence": "C",
+     "source": "drawing",
+     "ops": [
+      60
+     ],
+     "name": "TMM WATER HOLE",
+     "spec": "Φ8, 관통 Φ15, DP13 위치도 : Φ0.3"
+    },
+    "B1": {
+     "x": 605.0,
+     "y": 80.2,
+     "position": "machine",
+     "confidence": "A",
+     "source": "machine OP60",
+     "ops": [
+      60
+     ],
+     "name": "VVD OIL FEED HOLE",
+     "spec": "Φ7.5, 관통 Φ7.8 -0.02~0.05, DP7 위치도 : Φ0.3"
+    },
+    "B13": {
+     "x": 811.4,
+     "y": 256.2,
+     "position": "tip",
+     "confidence": "C",
+     "source": "drawing",
+     "ops": [
+      60
+     ],
+     "name": "WATER OUTLET PARTING REMOVE",
+     "spec": "Φ15"
+    }
+   }
+  },
+  "LEFT": {
+   "image": "LEFT_base.png",
+   "size": [
+    1440,
+    373
+   ],
+   "alignment_max_error_px_in_3d_image": 7.68,
+   "chart_holes_without_position": [
+    "E14",
+    "E15"
+   ],
+   "holes_not_in_chart": [],
+   "holes": {
+    "E2": {
+     "x": 845.2,
+     "y": 56.6,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      10
+     ],
+     "name": "EX MANI MT'G HOLE",
+     "spec": "Φ8.8 DP21 0~1 M10x1.25, DP18 0~1 위치도 : Φ0.3"
+    },
+    "E3": {
+     "x": 837.4,
+     "y": 261.6,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      10
+     ],
+     "name": "EX MANI MT'G HOLE",
+     "spec": "Φ8.8 DP21 0~1 M10x1.25, DP18 0~1 위치도 : Φ0.3"
+    },
+    "E4": {
+     "x": 546.1,
+     "y": 263.0,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      10
+     ],
+     "name": "EX MANI MT'G HOLE",
+     "spec": "Φ8.8 DP21 0~1 M10x1.25, DP18 0~1 위치도 : Φ0.3"
+    },
+    "E5": {
+     "x": 579.6,
+     "y": 48.7,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      10
+     ],
+     "name": "EX MANI MT'G HOLE",
+     "spec": "Φ8.8 DP21 0~1 M10x1.25, DP18 0~1 위치도 : Φ0.3"
+    },
+    "E7": {
+     "x": 228.2,
+     "y": 36.0,
+     "position": "circle",
+     "confidence": "C",
+     "source": "drawing",
+     "ops": [
+      10
+     ],
+     "name": "ENGINE HANGER MT'G",
+     "spec": "Φ6.8, DP19 M8x1.25, DP16 위치도 : Φ0.3"
+    },
+    "E8": {
+     "x": 95.2,
+     "y": 89.5,
+     "position": "circle",
+     "confidence": "C",
+     "source": "drawing",
+     "ops": [
+      10
+     ],
+     "name": "EX OIL FEED HOLE",
+     "spec": "Φ6 0~0.3 Φ7.8 -0.02~+0.05, DP7 위치도 : Φ0.25"
+    },
+    "E9": {
+     "x": 439.7,
+     "y": 176.5,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      10
+     ],
+     "name": "M22 TAPER PLUG",
+     "spec": "Φ24.75, DP25.5 M26x1.25 DP22 위치도 : Φ0.3"
+    },
+    "E10": {
+     "x": 966.4,
+     "y": 177.3,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      10
+     ],
+     "name": "M22 TAPER PLUG",
+     "spec": "Φ24.75, DP25.5 M26x1.25 DP22 위치도 : Φ0.3"
+    },
+    "E11": {
+     "x": 1313.7,
+     "y": 315.4,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      10
+     ],
+     "name": "EX OIL FEED HOLE",
+     "spec": "Φ6 0~0.3 Φ7.8 -0.02~+0.05, DP7 위치도 : Φ0.25"
+    },
+    "E16": {
+     "x": 1186.7,
+     "y": 140.1,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      10
+     ],
+     "name": "ADAPTOR PLATE MTG HOLE",
+     "spec": "Φ8.8 DP21 0~1 M10x1.25, DP18 0~1 (CHAPER : Φ12) 위치도 : Φ0.3"
+    },
+    "E17": {
+     "x": 1191.7,
+     "y": 297.6,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      10
+     ],
+     "name": "ADAPTOR PLATE MTG HOLE",
+     "spec": "Φ8.8 DP21 0~1 M10x1.25, DP18 0~1 (CHAPER : Φ12) 위치도 : Φ0.3"
+    },
+    "E18": {
+     "x": 178.6,
+     "y": 140.5,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      10
+     ],
+     "name": "ADAPTOR PLATE MTG HOLE",
+     "spec": "Φ8.8 DP21 0~1 M10x1.25, DP18 0~1 (CHAPER : Φ12) 위치도 : Φ0.3"
+    },
+    "E19": {
+     "x": 179.3,
+     "y": 296.1,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      10
+     ],
+     "name": "ADAPTOR PLATE MTG HOLE",
+     "spec": "Φ8.8 DP21 0~1 M10x1.25, DP18 0~1 (CHAPER : Φ12) 위치도 : Φ0.3"
+    },
+    "E20": {
+     "x": 1220.6,
+     "y": 234.2,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      10
+     ],
+     "name": "ADAPTOR PLATE  PIN HOLE",
+     "spec": "Φ13.5, DP15 Φ14 0~0.018, DP12.5 위치도 : Φ0.3"
+    },
+    "E21": {
+     "x": 154.3,
+     "y": 232.7,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      10
+     ],
+     "name": "ADAPTOR PLATE  PIN HOLE",
+     "spec": "Φ13.5, DP15 Φ14 0~0.018, DP12.5 위치도 : Φ0.3"
+    }
+   }
+  },
+  "RIGHT": {
+   "image": "RIGHT_base.png",
+   "size": [
+    1440,
+    373
+   ],
+   "alignment_max_error_px_in_3d_image": 0.54,
+   "chart_holes_without_position": [],
+   "holes_not_in_chart": [
+    "N21"
+   ],
+   "holes": {
+    "N1": {
+     "x": 180.2,
+     "y": 239.0,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      50
+     ],
+     "name": "IN MANI MT'G HOLE",
+     "spec": "Φ6.8 DP19 0~1 M8x1.25, DP17 위치도 : Φ0.3"
+    },
+    "N2": {
+     "x": 448.3,
+     "y": 91.3,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      50
+     ],
+     "name": "IN MANI MT'G HOLE",
+     "spec": "Φ6.8 DP19 0~1 M8x1.25, DP17 위치도 : Φ0.3"
+    },
+    "N3": {
+     "x": 730.2,
+     "y": 238.3,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      50
+     ],
+     "name": "IN MANI MT'G HOLE",
+     "spec": "Φ6.8 DP19 0~1 M8x1.25, DP17 위치도 : Φ0.3"
+    },
+    "N4": {
+     "x": 1009.3,
+     "y": 90.8,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      50
+     ],
+     "name": "IN MANI MT'G HOLE",
+     "spec": "Φ6.8 DP19 0~1 M8x1.25, DP17 위치도 : Φ0.3"
+    },
+    "N5": {
+     "x": 1296.5,
+     "y": 229.7,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      50
+     ],
+     "name": "IN MANI MT'G HOLE",
+     "spec": "Φ6.8 DP19 0~1 M8x1.25, DP17 위치도 : Φ0.3"
+    },
+    "N6": {
+     "x": 327.1,
+     "y": 310.5,
+     "position": "tip",
+     "confidence": "C",
+     "source": "drawing",
+     "ops": [
+      110
+     ],
+     "name": "GDI INJECTOR HOLE",
+     "spec": "Φ15.5±0.1 Φ22±0.1 Φ7.75 0~0.021 (20˚±0.2˚) 위치도 : Φ0.15"
+    },
+    "N7": {
+     "x": 606.8,
+     "y": 293.5,
+     "position": "tip",
+     "confidence": "C",
+     "source": "drawing",
+     "ops": [
+      110
+     ],
+     "name": "GDI INJECTOR HOLE",
+     "spec": "Φ15.5±0.1 Φ22±0.1 Φ7.75 0~0.021 (20˚±0.2˚) 위치도 : Φ0.15"
+    },
+    "N8": {
+     "x": 895.0,
+     "y": 305.0,
+     "position": "tip",
+     "confidence": "C",
+     "source": "drawing",
+     "ops": [
+      110
+     ],
+     "name": "GDI INJECTOR HOLE",
+     "spec": "Φ15.5±0.1 Φ22±0.1 Φ7.75 0~0.021 (20˚±0.2˚) 위치도 : Φ0.15"
+    },
+    "N9": {
+     "x": 1177.8,
+     "y": 284.5,
+     "position": "tip",
+     "confidence": "C",
+     "source": "drawing",
+     "ops": [
+      110
+     ],
+     "name": "GDI INJECTOR HOLE",
+     "spec": "Φ15.5±0.1 Φ22±0.1 Φ7.75 0~0.021 (20˚±0.2˚) 위치도 : Φ0.15"
+    },
+    "N10": {
+     "x": 1179.3,
+     "y": 68.7,
+     "position": "tip",
+     "confidence": "C",
+     "source": "drawing",
+     "ops": [
+      110
+     ],
+     "name": "MPI INJECTOR HOLE",
+     "spec": "Φ14±0.1 Φ9.7±0.1 (47˚) 위치도 : Φ0.3"
+    },
+    "N11": {
+     "x": 895.7,
+     "y": 69.3,
+     "position": "tip",
+     "confidence": "C",
+     "source": "drawing",
+     "ops": [
+      110
+     ],
+     "name": "MPI INJECTOR HOLE",
+     "spec": "Φ14±0.1 Φ9.7±0.1 (47˚) 위치도 : Φ0.3"
+    },
+    "N12": {
+     "x": 611.8,
+     "y": 70.7,
+     "position": "tip",
+     "confidence": "C",
+     "source": "drawing",
+     "ops": [
+      110
+     ],
+     "name": "MPI INJECTOR HOLE",
+     "spec": "Φ14±0.1 Φ9.7±0.1 (47˚) 위치도 : Φ0.3"
+    },
+    "N13": {
+     "x": 325.6,
+     "y": 79.1,
+     "position": "tip",
+     "confidence": "C",
+     "source": "drawing",
+     "ops": [
+      110
+     ],
+     "name": "MPI INJECTOR HOLE",
+     "spec": "Φ14±0.1 Φ9.7±0.1 (47˚) 위치도 : Φ0.3"
+    },
+    "N14": {
+     "x": 371.3,
+     "y": 280.8,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      110
+     ],
+     "name": "GDI INJECTOR MT'G",
+     "spec": "Φ6.8 DP21 0~1 M8x1.25, DP17 0~1 위치도 : Φ0.3 (20˚±0.25˚)"
+    },
+    "N15": {
+     "x": 656.7,
+     "y": 280.5,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      110
+     ],
+     "name": "GDI INJECTOR MT'G",
+     "spec": "Φ6.8 DP21 0~1 M8x1.25, DP17 0~1 위치도 : Φ0.3 (20˚±0.25˚)"
+    },
+    "N16": {
+     "x": 940.2,
+     "y": 280.2,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      110
+     ],
+     "name": "GDI INJECTOR MT'G",
+     "spec": "Φ6.8 DP21 0~1 M8x1.25, DP17 0~1 위치도 : Φ0.3 (20˚±0.25˚)"
+    },
+    "N17": {
+     "x": 1087.2,
+     "y": 280.1,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      110
+     ],
+     "name": "GDI INJECTOR MT'G",
+     "spec": "Φ6.8 DP21 0~1 M8x1.25, DP17 0~1 위치도 : Φ0.3 (20˚±0.25˚)"
+    },
+    "N18": {
+     "x": 1368.8,
+     "y": 78.6,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      50
+     ],
+     "name": "FUEL PUMP PIPE BRKT MT'G HOLE",
+     "spec": "Φ5 DP13.5 M6x1.0, DP11 위치도 : Φ0.3"
+    },
+    "N19": {
+     "x": 98.4,
+     "y": 107.5,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      50
+     ],
+     "name": "ENGINE HANGER MT'G, FRONT",
+     "spec": "Φ6.8 DP19 0~1 M8x1.25, DP16 0~1 위치도 : Φ0.3"
+    },
+    "N20": {
+     "x": 1234.3,
+     "y": 77.2,
+     "position": "chart",
+     "confidence": "C",
+     "source": "chart",
+     "ops": [
+      50
+     ],
+     "name": "PRV HOLE",
+     "spec": "Φ10. DP19 위치도 : Φ0.25"
+    },
+    "N21": {
+     "x": 1286.6,
+     "y": 71.5,
+     "position": "tip",
+     "confidence": "C",
+     "source": "drawing",
+     "ops": [],
+     "name": "",
+     "spec": ""
+    }
+   }
+  }
+ }
+}

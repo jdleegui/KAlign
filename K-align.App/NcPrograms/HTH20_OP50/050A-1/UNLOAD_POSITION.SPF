@@ -1,0 +1,32 @@
+;----------------------------------------------------
+;== HYUNDAI-WIA-FA MANUFACTURING MANAGEMENT TEAM ==
+;== MOVE TO UNLOADING POSITION ==
+;== V1.2 ==
+;----------------------------------------------------
+
+M181   ; INTERLOCK(when top door open, axis moving not avaiable) OFF
+
+;M85 ; top door open request
+
+GAN_LOAD_POS  ; LD/UNLD POS.
+
+G0 G90 G53 Z=UN_LOAD_POS_Z D0
+G0 G90 G53 X=LOAD_POS_X Y=LOAD_POS_Y M9
+
+IF OPT_AB
+  G0 G90 G53 A=DC(UN_LOAD_POS_A)
+  G0 G90 G53 B=DC(UN_LOAD_POS_B)
+ENDIF
+
+IF OPT_A
+  G0 G90 G53 A=DC(UN_LOAD_POS_A)
+ENDIF
+
+IF OPT_B
+  G0 G90 G53 B=DC(UN_LOAD_POS_B)
+ENDIF
+
+M182    ; INTERLOCK(when top door open, axis moving not avaiable) ON
+
+RET
+

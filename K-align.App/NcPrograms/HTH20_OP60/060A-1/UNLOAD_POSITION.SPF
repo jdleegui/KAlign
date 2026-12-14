@@ -1,0 +1,25 @@
+;N_UNLOAD_POSITION_SPF V3.00.00
+;=========================================================
+;01/04/2011   INITIAL FOR WH50TFC(SIEMENS)
+;=========================================================
+ CALL "/_N_WKS_DIR/_N_APPLICATION_WPD/_N_GAN_LOAD_POS_SPF"
+;=========================================================
+
+G0 G90 G53 Z=UN_LOAD_POS_Z D0
+G0 G90 G53 X=LOAD_POS_X Y=LOAD_POS_Y M9
+
+IF OPT_AB
+  G0 G90 G53 A=DC(UN_LOAD_POS_A)
+  G0 G90 G53 B=DC(UN_LOAD_POS_B)
+ENDIF
+
+IF OPT_A
+  G0 G90 G53 A=DC(UN_LOAD_POS_A)
+ENDIF
+
+IF OPT_B
+  G0 G90 G53 B=DC(UN_LOAD_POS_B)
+ENDIF
+
+M17
+

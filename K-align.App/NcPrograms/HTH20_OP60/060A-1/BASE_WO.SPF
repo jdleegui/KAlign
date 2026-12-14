@@ -1,0 +1,28 @@
+;----------------------------------------------------
+;== HYUNDAI-WIA-FA MANUFACTURING MANAGEMENT TEAM ==
+;== BASE WORK OFFSET ==
+;== V1.1 ==
+;----------------------------------------------------
+
+;=== DISTANCE TO TABLE CENTER ===
+DE_MACH_AX1:
+DEF_MACH_AX1_X=0.3-0.4
+DEF_MACH_AX1_Y=-375+2-0.1
+DEF_MACH_AX1_Z=-760+50-20.9
+
+;=== DISTANCE FROM TABLE CENTER TO A/P. ===
+DE_POS_1:
+DEF_POS_X[1]=-130
+DEF_POS_Y[1]=-189.5-0.07
+DEF_POS_Z[1]=40
+
+DEF_MACH_AX1=CTRANS(X,DEF_MACH_AX1_X,Y,DEF_MACH_AX1_Y,Z,DEF_MACH_AX1_Z,AX4,0)
+
+DEF_POS[1]=CTRANS(X,DEF_POS_X[1],Y,DEF_POS_Y[1],Z,DEF_POS_Z[1])
+
+; base work offsets limit check (DEF_MACH, DEF_POS[1 ... 3]
+BASE_WO_CHK ; DO NOT DELETE
+
+
+RET
+

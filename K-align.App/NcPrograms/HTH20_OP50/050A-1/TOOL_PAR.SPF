@@ -1,0 +1,487 @@
+;OP10 MCC
+;TOOL OEM WIRTE PROGRAM
+;2018,09,05
+DEF STRING[15] T_NO[70]=""
+STOPRE
+;================================================
+;T01
+;================================================
+T_NO[1]="20005001"
+STOPRE
+STOPRE
+$TC_TPC1[GETT(T_NO[1])]=0   ;TBD[1/0]
+$TC_TPC2[GETT(T_NO[1])]=3   ;ARM_SPEED[LEVEL]
+$TC_TPC3[GETT(T_NO[1])]=0    ;LENGTH COMP[MM]
+$TC_TPC5[GETT(T_NO[1])]=0    ;TBD tolerance 0-30MM
+$TC_TP9[GETT(T_NO[1])]=2      ;TOOL LIFE CHECK
+STOPRE
+;================================================
+;T02
+;================================================
+T_NO[2]="20005002"
+STOPRE
+STOPRE
+$TC_TPC1[GETT(T_NO[2])]=0   ;TBD[1/0]
+$TC_TPC2[GETT(T_NO[2])]=3   ;ARM_SPEED[LEVEL]
+$TC_TPC3[GETT(T_NO[2])]=0    ;LENGTH COMP[MM]
+$TC_TPC5[GETT(T_NO[2])]=0    ;TBD tolerance 0-30MM
+$TC_TP9[GETT(T_NO[2])]=2      ;TOOL LIFE CHECK
+STOPRE
+;================================================
+;T03
+;================================================
+T_NO[3]="20005003"
+STOPRE
+STOPRE
+$TC_TPC1[GETT(T_NO[3])]=1   ;TBD[1/0]
+$TC_TPC2[GETT(T_NO[3])]=3   ;ARM_SPEED[LEVEL]
+$TC_TPC3[GETT(T_NO[3])]=0    ;LENGTH COMP[MM]
+$TC_TPC5[GETT(T_NO[3])]=0    ;TBD tolerance 0-30MM
+$TC_TP9[GETT(T_NO[3])]=2      ;TOOL LIFE CHECK
+STOPRE
+;================================================
+;T04
+;================================================
+T_NO[4]="20005004"
+STOPRE
+STOPRE
+$TC_TPC1[GETT(T_NO[4])]=1   ;TBD[1/0]
+$TC_TPC2[GETT(T_NO[4])]=3   ;ARM_SPEED[LEVEL]
+$TC_TPC3[GETT(T_NO[4])]=0    ;LENGTH COMP[MM]
+$TC_TPC5[GETT(T_NO[4])]=0    ;TBD tolerance 0-30MM
+$TC_TP9[GETT(T_NO[4])]=2      ;TOOL LIFE CHECK
+STOPRE
+;================================================
+;T05
+;================================================
+T_NO[5]="20005005"
+STOPRE
+STOPRE
+$TC_TPC1[GETT(T_NO[5])]=1   ;TBD[1/0]
+$TC_TPC2[GETT(T_NO[5])]=3   ;ARM_SPEED[LEVEL]
+$TC_TPC3[GETT(T_NO[5])]=0    ;LENGTH COMP[MM]
+$TC_TPC5[GETT(T_NO[5])]=0    ;TBD tolerance 0-30MM
+$TC_TP9[GETT(T_NO[5])]=2      ;TOOL LIFE CHECK
+STOPRE
+;================================================
+;T06
+;================================================
+T_NO[6]="20005006"
+STOPRE
+STOPRE
+$TC_TPC1[GETT(T_NO[6])]=1   ;TBD[1/0]
+$TC_TPC2[GETT(T_NO[6])]=3   ;ARM_SPEED[LEVEL]
+$TC_TPC3[GETT(T_NO[6])]=0    ;LENGTH COMP[MM]
+$TC_TPC5[GETT(T_NO[6])]=0    ;TBD tolerance 0-30MM
+$TC_TP9[GETT(T_NO[6])]=2      ;TOOL LIFE CHECK
+STOPRE
+;================================================
+;T07
+;================================================
+T_NO[7]="20005007"
+STOPRE
+STOPRE
+$TC_TPC1[GETT(T_NO[7])]=1   ;TBD[1/0]
+$TC_TPC2[GETT(T_NO[7])]=3   ;ARM_SPEED[LEVEL]
+$TC_TPC3[GETT(T_NO[7])]=0    ;LENGTH COMP[MM]
+$TC_TPC5[GETT(T_NO[7])]=0    ;TBD tolerance 0-30MM
+$TC_TP9[GETT(T_NO[7])]=2      ;TOOL LIFE CHECK
+STOPRE
+;================================================
+;T08
+;================================================
+;T_NO[8]="20005008"
+;STOPRE
+;STOPRE
+;$TC_TPC1[GETT(T_NO[8])]=1   ;TBD[1/0]
+;$TC_TPC2[GETT(T_NO[8])]=3   ;ARM_SPEED[LEVEL]
+;$TC_TPC3[GETT(T_NO[8])]=0    ;LENGTH COMP[MM]
+;$TC_TPC5[GETT(T_NO[8])]=0    ;TBD tolerance 0-30MM
+;$TC_TP9[GETT(T_NO[8])]=2      ;TOOL LIFE CHECK
+;STOPRE
+;================================================
+;T09
+;================================================
+T_NO[9]="20005009"
+STOPRE
+STOPRE
+$TC_TPC1[GETT(T_NO[9])]=0   ;TBD[1/0]
+$TC_TPC2[GETT(T_NO[9])]=3   ;ARM_SPEED[LEVEL]
+$TC_TPC3[GETT(T_NO[9])]=0    ;LENGTH COMP[MM]
+$TC_TPC5[GETT(T_NO[9])]=0    ;TBD tolerance 0-30MM
+$TC_TP9[GETT(T_NO[9])]=2      ;TOOL LIFE CHECK
+STOPRE
+;================================================
+;T10
+;================================================
+T_NO[10]="20005010"
+STOPRE
+STOPRE
+$TC_TPC1[GETT(T_NO[10])]=0   ;TBD[1/0]
+$TC_TPC2[GETT(T_NO[10])]=3   ;ARM_SPEED[LEVEL]
+$TC_TPC3[GETT(T_NO[10])]=0    ;LENGTH COMP[MM]
+$TC_TPC5[GETT(T_NO[10])]=0    ;TBD tolerance 0-30MM
+$TC_TP9[GETT(T_NO[10])]=2      ;TOOL LIFE CHECK
+STOPRE
+;================================================
+;T11
+;================================================
+T_NO[11]="20005011"
+STOPRE
+STOPRE
+$TC_TPC1[GETT(T_NO[11])]=1   ;TBD[1/0]
+$TC_TPC2[GETT(T_NO[11])]=3   ;ARM_SPEED[LEVEL]
+$TC_TPC3[GETT(T_NO[11])]=0    ;LENGTH COMP[MM]
+$TC_TPC5[GETT(T_NO[11])]=0    ;TBD tolerance 0-30MM
+$TC_TP9[GETT(T_NO[11])]=2      ;TOOL LIFE CHECK
+STOPRE
+;================================================
+;T12
+;================================================
+T_NO[12]="20005012"
+STOPRE
+STOPRE
+$TC_TPC1[GETT(T_NO[12])]=1   ;TBD[1/0]
+$TC_TPC2[GETT(T_NO[12])]=3   ;ARM_SPEED[LEVEL]
+$TC_TPC3[GETT(T_NO[12])]=0    ;LENGTH COMP[MM]
+$TC_TPC5[GETT(T_NO[12])]=0    ;TBD tolerance 0-30MM
+$TC_TP9[GETT(T_NO[12])]=2      ;TOOL LIFE CHECK
+STOPRE
+;================================================
+;T13
+;================================================
+T_NO[13]="20005013"
+STOPRE
+STOPRE
+$TC_TPC1[GETT(T_NO[13])]=1   ;TBD[1/0]
+$TC_TPC2[GETT(T_NO[13])]=3   ;ARM_SPEED[LEVEL]
+$TC_TPC3[GETT(T_NO[13])]=0    ;LENGTH COMP[MM]
+$TC_TPC5[GETT(T_NO[13])]=0    ;TBD tolerance 0-30MM
+$TC_TP9[GETT(T_NO[13])]=2      ;TOOL LIFE CHECK
+STOPRE
+;================================================
+;T14
+;================================================
+T_NO[14]="20005014"
+STOPRE
+STOPRE
+$TC_TPC1[GETT(T_NO[14])]=1   ;TBD[1/0]
+$TC_TPC2[GETT(T_NO[14])]=3   ;ARM_SPEED[LEVEL]
+$TC_TPC3[GETT(T_NO[14])]=0    ;LENGTH COMP[MM]
+$TC_TPC5[GETT(T_NO[14])]=0    ;TBD tolerance 0-30MM
+$TC_TP9[GETT(T_NO[14])]=2      ;TOOL LIFE CHECK
+STOPRE
+;================================================
+;T15
+;================================================
+T_NO[15]="20005015"
+STOPRE
+STOPRE
+$TC_TPC1[GETT(T_NO[15])]=1   ;TBD[1/0]
+$TC_TPC2[GETT(T_NO[15])]=3   ;ARM_SPEED[LEVEL]
+$TC_TPC3[GETT(T_NO[15])]=0    ;LENGTH COMP[MM]
+$TC_TPC5[GETT(T_NO[15])]=0    ;TBD tolerance 0-30MM
+$TC_TP9[GETT(T_NO[15])]=2      ;TOOL LIFE CHECK
+STOPRE
+;================================================
+;T16
+;================================================
+T_NO[16]="20005016"
+STOPRE
+STOPRE
+$TC_TPC1[GETT(T_NO[16])]=1   ;TBD[1/0]
+$TC_TPC2[GETT(T_NO[16])]=3   ;ARM_SPEED[LEVEL]
+$TC_TPC3[GETT(T_NO[16])]=0    ;LENGTH COMP[MM]
+$TC_TPC5[GETT(T_NO[16])]=0    ;TBD tolerance 0-30MM
+$TC_TP9[GETT(T_NO[16])]=2      ;TOOL LIFE CHECK
+STOPRE
+;================================================
+;T17
+;================================================
+T_NO[17]="20005017"
+STOPRE
+STOPRE
+$TC_TPC1[GETT(T_NO[17])]=1   ;TBD[1/0]
+$TC_TPC2[GETT(T_NO[17])]=3   ;ARM_SPEED[LEVEL]
+$TC_TPC3[GETT(T_NO[17])]=0    ;LENGTH COMP[MM]
+$TC_TPC5[GETT(T_NO[17])]=0    ;TBD tolerance 0-30MM
+$TC_TP9[GETT(T_NO[17])]=2      ;TOOL LIFE CHECK
+STOPRE
+;================================================
+;T18
+;================================================
+T_NO[18]="20005018"
+STOPRE
+STOPRE
+$TC_TPC1[GETT(T_NO[18])]=0   ;TBD[1/0]
+$TC_TPC2[GETT(T_NO[18])]=3   ;ARM_SPEED[LEVEL]
+$TC_TPC3[GETT(T_NO[18])]=0    ;LENGTH COMP[MM]
+$TC_TPC5[GETT(T_NO[18])]=0    ;TBD tolerance 0-30MM
+$TC_TP9[GETT(T_NO[18])]=2      ;TOOL LIFE CHECK
+STOPRE
+;================================================
+;T19
+;================================================
+T_NO[19]="20005019"
+STOPRE
+STOPRE
+$TC_TPC1[GETT(T_NO[19])]=0   ;TBD[1/0]
+$TC_TPC2[GETT(T_NO[19])]=3   ;ARM_SPEED[LEVEL]
+$TC_TPC3[GETT(T_NO[19])]=0    ;LENGTH COMP[MM]
+$TC_TPC5[GETT(T_NO[19])]=0    ;TBD tolerance 0-30MM
+$TC_TP9[GETT(T_NO[19])]=2      ;TOOL LIFE CHECK
+STOPRE
+;================================================
+;T20
+;================================================
+T_NO[20]="20005020"
+STOPRE
+STOPRE
+$TC_TPC1[GETT(T_NO[20])]=1   ;TBD[1/0]
+$TC_TPC2[GETT(T_NO[20])]=3   ;ARM_SPEED[LEVEL]
+$TC_TPC3[GETT(T_NO[20])]=0    ;LENGTH COMP[MM]
+$TC_TPC5[GETT(T_NO[20])]=0    ;TBD tolerance 0-30MM
+$TC_TP9[GETT(T_NO[20])]=2      ;TOOL LIFE CHECK
+STOPRE
+;================================================
+;T21
+;================================================
+T_NO[21]="20005021"
+STOPRE
+STOPRE
+$TC_TPC1[GETT(T_NO[21])]=1   ;TBD[1/0]
+$TC_TPC2[GETT(T_NO[21])]=3   ;ARM_SPEED[LEVEL]
+$TC_TPC3[GETT(T_NO[21])]=0    ;LENGTH COMP[MM]
+$TC_TPC5[GETT(T_NO[21])]=0    ;TBD tolerance 0-30MM
+$TC_TP9[GETT(T_NO[21])]=2      ;TOOL LIFE CHECK
+STOPRE
+;================================================
+;T22
+;================================================
+T_NO[22]="20005022"
+STOPRE
+STOPRE
+$TC_TPC1[GETT(T_NO[22])]=0   ;TBD[1/0]
+$TC_TPC2[GETT(T_NO[22])]=3   ;ARM_SPEED[LEVEL]
+$TC_TPC3[GETT(T_NO[22])]=0    ;LENGTH COMP[MM]
+$TC_TPC5[GETT(T_NO[22])]=0    ;TBD tolerance 0-30MM
+$TC_TP9[GETT(T_NO[22])]=2      ;TOOL LIFE CHECK
+STOPRE
+;================================================
+;T23
+;================================================
+;T_NO[23]="20005023"
+;STOPRE
+;STOPRE
+;$TC_TPC1[GETT(T_NO[23])]=1   ;TBD[1/0]
+;$TC_TPC2[GETT(T_NO[23])]=3   ;ARM_SPEED[LEVEL]
+;$TC_TPC3[GETT(T_NO[23])]=0    ;LENGTH COMP[MM]
+;$TC_TPC5[GETT(T_NO[23])]=0    ;TBD tolerance 0-30MM
+;$TC_TP9[GETT(T_NO[23])]=2      ;TOOL LIFE CHECK
+;STOPRE
+;================================================
+;T51
+;================================================
+T_NO[51]="20005051"
+STOPRE
+STOPRE
+$TC_TPC1[GETT(T_NO[51])]=0   ;TBD[1/0]
+$TC_TPC2[GETT(T_NO[51])]=3   ;ARM_SPEED[LEVEL]
+$TC_TPC3[GETT(T_NO[51])]=0    ;LENGTH COMP[MM]
+$TC_TPC5[GETT(T_NO[51])]=0    ;TBD tolerance 0-30MM
+$TC_TP9[GETT(T_NO[51])]=2      ;TOOL LIFE CHECK
+STOPRE
+;================================================
+;T52
+;================================================
+T_NO[52]="20005052"
+STOPRE
+STOPRE
+$TC_TPC1[GETT(T_NO[52])]=1   ;TBD[1/0]
+$TC_TPC2[GETT(T_NO[52])]=3   ;ARM_SPEED[LEVEL]
+$TC_TPC3[GETT(T_NO[52])]=0    ;LENGTH COMP[MM]
+$TC_TPC5[GETT(T_NO[52])]=0    ;TBD tolerance 0-30MM
+$TC_TP9[GETT(T_NO[52])]=2      ;TOOL LIFE CHECK
+STOPRE
+;================================================
+;T53
+;================================================
+T_NO[53]="20005053"
+STOPRE
+STOPRE
+$TC_TPC1[GETT(T_NO[53])]=1   ;TBD[1/0]
+$TC_TPC2[GETT(T_NO[53])]=3   ;ARM_SPEED[LEVEL]
+$TC_TPC3[GETT(T_NO[53])]=0    ;LENGTH COMP[MM]
+$TC_TPC5[GETT(T_NO[53])]=0    ;TBD tolerance 0-30MM
+$TC_TP9[GETT(T_NO[53])]=2      ;TOOL LIFE CHECK
+STOPRE
+;================================================
+;T54
+;================================================
+T_NO[54]="20005054"
+STOPRE
+STOPRE
+$TC_TPC1[GETT(T_NO[54])]=1   ;TBD[1/0]
+$TC_TPC2[GETT(T_NO[54])]=3   ;ARM_SPEED[LEVEL]
+$TC_TPC3[GETT(T_NO[54])]=0    ;LENGTH COMP[MM]
+$TC_TPC5[GETT(T_NO[54])]=0    ;TBD tolerance 0-30MM
+$TC_TP9[GETT(T_NO[54])]=2      ;TOOL LIFE CHECK
+STOPRE
+;================================================
+;T55
+;================================================
+T_NO[55]="20005055"
+STOPRE
+STOPRE
+$TC_TPC1[GETT(T_NO[55])]=1   ;TBD[1/0]
+$TC_TPC2[GETT(T_NO[55])]=3   ;ARM_SPEED[LEVEL]
+$TC_TPC3[GETT(T_NO[55])]=0    ;LENGTH COMP[MM]
+$TC_TPC5[GETT(T_NO[55])]=0    ;TBD tolerance 0-30MM
+$TC_TP9[GETT(T_NO[55])]=2      ;TOOL LIFE CHECK
+STOPRE
+;================================================
+;T56
+;================================================
+T_NO[56]="20005056"
+STOPRE
+STOPRE
+$TC_TPC1[GETT(T_NO[56])]=1   ;TBD[1/0]
+$TC_TPC2[GETT(T_NO[56])]=3   ;ARM_SPEED[LEVEL]
+$TC_TPC3[GETT(T_NO[56])]=0    ;LENGTH COMP[MM]
+$TC_TPC5[GETT(T_NO[56])]=0    ;TBD tolerance 0-30MM
+$TC_TP9[GETT(T_NO[56])]=2      ;TOOL LIFE CHECK
+STOPRE
+;================================================
+;T57
+;================================================
+T_NO[57]="20005057"
+STOPRE
+STOPRE
+$TC_TPC1[GETT(T_NO[57])]=1   ;TBD[1/0]
+$TC_TPC2[GETT(T_NO[57])]=3   ;ARM_SPEED[LEVEL]
+$TC_TPC3[GETT(T_NO[57])]=0    ;LENGTH COMP[MM]
+$TC_TPC5[GETT(T_NO[57])]=0    ;TBD tolerance 0-30MM
+$TC_TP9[GETT(T_NO[57])]=2      ;TOOL LIFE CHECK
+STOPRE
+;================================================
+;T58
+;================================================
+T_NO[58]="20005058"
+STOPRE
+STOPRE
+$TC_TPC1[GETT(T_NO[58])]=1   ;TBD[1/0]
+$TC_TPC2[GETT(T_NO[58])]=3   ;ARM_SPEED[LEVEL]
+$TC_TPC3[GETT(T_NO[58])]=0    ;LENGTH COMP[MM]
+$TC_TPC5[GETT(T_NO[58])]=0    ;TBD tolerance 0-30MM
+$TC_TP9[GETT(T_NO[58])]=2      ;TOOL LIFE CHECK
+STOPRE
+;================================================
+;T59
+;================================================
+T_NO[59]="20005059"
+STOPRE
+STOPRE
+$TC_TPC1[GETT(T_NO[59])]=1   ;TBD[1/0]
+$TC_TPC2[GETT(T_NO[59])]=3   ;ARM_SPEED[LEVEL]
+$TC_TPC3[GETT(T_NO[59])]=0    ;LENGTH COMP[MM]
+$TC_TPC5[GETT(T_NO[59])]=0    ;TBD tolerance 0-30MM
+$TC_TP9[GETT(T_NO[59])]=2      ;TOOL LIFE CHECK
+STOPRE
+;================================================
+;T60
+;================================================
+T_NO[60]="20005060"
+STOPRE
+STOPRE
+$TC_TPC1[GETT(T_NO[60])]=1   ;TBD[1/0]
+$TC_TPC2[GETT(T_NO[60])]=3   ;ARM_SPEED[LEVEL]
+$TC_TPC3[GETT(T_NO[60])]=0    ;LENGTH COMP[MM]
+$TC_TPC5[GETT(T_NO[60])]=0    ;TBD tolerance 0-30MM
+$TC_TP9[GETT(T_NO[60])]=2      ;TOOL LIFE CHECK
+STOPRE
+;================================================
+;T61
+;================================================
+T_NO[61]="20005061"
+STOPRE
+STOPRE
+$TC_TPC1[GETT(T_NO[61])]=1   ;TBD[1/0]
+$TC_TPC2[GETT(T_NO[61])]=3   ;ARM_SPEED[LEVEL]
+$TC_TPC3[GETT(T_NO[61])]=0    ;LENGTH COMP[MM]
+$TC_TPC5[GETT(T_NO[61])]=0    ;TBD tolerance 0-30MM
+$TC_TP9[GETT(T_NO[61])]=2      ;TOOL LIFE CHECK
+STOPRE
+;================================================
+;T62
+;================================================
+T_NO[62]="20005062"
+STOPRE
+STOPRE
+$TC_TPC1[GETT(T_NO[62])]=1   ;TBD[1/0]
+$TC_TPC2[GETT(T_NO[62])]=3   ;ARM_SPEED[LEVEL]
+$TC_TPC3[GETT(T_NO[62])]=0    ;LENGTH COMP[MM]
+$TC_TPC5[GETT(T_NO[62])]=0    ;TBD tolerance 0-30MM
+$TC_TP9[GETT(T_NO[62])]=2      ;TOOL LIFE CHECK
+STOPRE
+;================================================
+;T63
+;================================================
+T_NO[63]="20005063"
+STOPRE
+STOPRE
+$TC_TPC1[GETT(T_NO[63])]=1   ;TBD[1/0]
+$TC_TPC2[GETT(T_NO[63])]=3   ;ARM_SPEED[LEVEL]
+$TC_TPC3[GETT(T_NO[63])]=0    ;LENGTH COMP[MM]
+$TC_TPC5[GETT(T_NO[63])]=0    ;TBD tolerance 0-30MM
+$TC_TP9[GETT(T_NO[63])]=2      ;TOOL LIFE CHECK
+STOPRE
+;================================================
+;T64
+;================================================
+T_NO[64]="20005064"
+STOPRE
+STOPRE
+$TC_TPC1[GETT(T_NO[64])]=1   ;TBD[1/0]
+$TC_TPC2[GETT(T_NO[64])]=3   ;ARM_SPEED[LEVEL]
+$TC_TPC3[GETT(T_NO[64])]=0    ;LENGTH COMP[MM]
+$TC_TPC5[GETT(T_NO[64])]=0    ;TBD tolerance 0-30MM
+$TC_TP9[GETT(T_NO[64])]=2      ;TOOL LIFE CHECK
+STOPRE
+;================================================
+;T66
+;================================================
+T_NO[66]="20005066"
+STOPRE
+STOPRE
+$TC_TPC1[GETT(T_NO[66])]=1   ;TBD[1/0]
+$TC_TPC2[GETT(T_NO[66])]=3   ;ARM_SPEED[LEVEL]
+$TC_TPC3[GETT(T_NO[66])]=0    ;LENGTH COMP[MM]
+$TC_TPC5[GETT(T_NO[66])]=0    ;TBD tolerance 0-30MM
+$TC_TP9[GETT(T_NO[66])]=2      ;TOOL LIFE CHECK
+STOPRE
+;================================================
+;T68
+;================================================
+T_NO[68]="20005068"
+STOPRE
+STOPRE
+$TC_TPC1[GETT(T_NO[68])]=1   ;TBD[1/0]
+$TC_TPC2[GETT(T_NO[68])]=3   ;ARM_SPEED[LEVEL]
+$TC_TPC3[GETT(T_NO[68])]=0    ;LENGTH COMP[MM]
+$TC_TPC5[GETT(T_NO[68])]=0    ;TBD tolerance 0-30MM
+$TC_TP9[GETT(T_NO[68])]=2      ;TOOL LIFE CHECK
+STOPRE
+;================================================
+;T69
+;================================================
+T_NO[69]="20005069"
+STOPRE
+STOPRE
+$TC_TPC1[GETT(T_NO[69])]=1   ;TBD[1/0]
+$TC_TPC2[GETT(T_NO[69])]=3   ;ARM_SPEED[LEVEL]
+$TC_TPC3[GETT(T_NO[69])]=0    ;LENGTH COMP[MM]
+$TC_TPC5[GETT(T_NO[69])]=0    ;TBD tolerance 0-30MM
+$TC_TP9[GETT(T_NO[69])]=2      ;TOOL LIFE CHECK
+STOPRE
+;================================================
+M17

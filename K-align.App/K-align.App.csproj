@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProjectGuid>{A1B2C3D4-0002-4000-8000-000000000002}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>KAlign.App</RootNamespace>
+    <AssemblyName>K-align</AssemblyName>
+    <TargetFrameworkVersion>v4.6.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <LangVersion>7.3</LangVersion>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Net.Http" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Common\AppEnv.cs" />
+    <Compile Include="Common\ComboBoxItem.cs" />
+    <Compile Include="Common\Enums.cs" />
+    <Compile Include="Common\GlobalEvents.cs" />
+    <Compile Include="Common\HoleMapData.cs" />
+    <Compile Include="Common\HoleStatus.cs" />
+    <Compile Include="Common\OutputLog.cs" />
+    <Compile Include="Common\ThemeColors.cs" />
+    <Compile Include="Common\UiKit.cs" />
+    <Compile Include="Common\SimulationLauncher.cs" />
+    <Compile Include="Controls\CardHeader.cs" />
+    <Compile Include="Controls\ColorSplitContainer.cs" />
+    <Compile Include="Controls\DevChart.cs" />
+    <Compile Include="Controls\HoleMapView.cs" />
+    <Compile Include="Controls\HeaderBar.cs" />
+    <Compile Include="Controls\SectionBox.cs" />
+    <Compile Include="Controls\StatCard.cs" />
+    <Compile Include="Controls\ImagePanel.cs" />
+    <Compile Include="Controls\MachineControl.cs" />
+    <Compile Include="Controls\MenuRadioButton.cs" />
+    <Compile Include="Controls\NCDiffBox.cs" />
+    <Compile Include="Controls\RoundButton.cs" />
+    <Compile Include="Dev\DevRunner.cs" />
+    <Compile Include="Forms\FrmAxisSetting.cs" />
+    <Compile Include="Forms\FrmDevChart.cs" />
+    <Compile Include="Forms\FrmHoleMap.cs" />
+    <Compile Include="Forms\FrmMain.cs" />
+    <Compile Include="Forms\FrmOpen.cs" />
+    <Compile Include="Forms\FrmPartTrace.cs" />
+    <Compile Include="Forms\FrmSaveReport.cs" />
+    <Compile Include="Menus\WorkMenu_Main.cs" />
+    <Compile Include="Menus\WorkMenu_NC.cs" />
+    <Compile Include="Menus\WorkMenu_Report.cs" />
+    <Compile Include="Menus\WorkMenu_Send.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Views\GridStyle.cs" />
+    <Compile Include="Views\WorkView_MainCMMData.cs" />
+    <Compile Include="Views\WorkView_MainNCData.cs" />
+    <Compile Include="Views\WorkView_MainResult.cs" />
+    <Compile Include="Views\WorkView_NC.cs" />
+    <Compile Include="Views\WorkView_Report.cs" />
+    <Compile Include="Views\WorkView_Send.cs" />
+    <Compile Include="Views\WorkView_Title.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+    <Content Include="Config.ini"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
+    <Content Include="HoleChart.xml"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
+    <Content Include="HoleMap\hole_map.json"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
+    <Content Include="HoleMap\TOP_base.png"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
+    <Content Include="HoleMap\BOTTOM_base.png"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
+    <Content Include="HoleMap\FRONT_base.png"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
+    <Content Include="HoleMap\BACK_base.png"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
+    <Content Include="HoleMap\LEFT_base.png"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
+    <Content Include="HoleMap\RIGHT_base.png"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
+    <Content Include="Simulation\ksim.html"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
+    <!-- 시뮬레이션 검증이 기본으로 쓰는 가공 NC 프로그램(OP40 호기별 폴더, OP50·OP60 의 HTH20_OP## 폴더). 새 파일을 넣으면 자동으로 출력 폴더에 복사된다. -->
+    <Content Include="NcPrograms\**\*.*"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
+    <Content Include="Version.ini"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\K-align.Core\K-align.Core.csproj">
+      <Project>{A1B2C3D4-0001-4000-8000-000000000001}</Project>
+      <Name>K-align.Core</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

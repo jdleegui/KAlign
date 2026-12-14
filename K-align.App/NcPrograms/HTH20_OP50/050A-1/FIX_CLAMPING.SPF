@@ -1,0 +1,56 @@
+;====================================================
+;2013/05/01   FIXTURE CLAMP
+;====================================================
+
+CASE FIX_SOL_TYPE OF 1 GOTOF SOL1
+CASE FIX_SOL_TYPE OF 2 GOTOF SOL2
+CASE FIX_SOL_TYPE OF 3 GOTOF SOL3
+CASE FIX_SOL_TYPE OF 4 GOTOF SOL4
+CASE FIX_SOL_TYPE OF 5 GOTOF SOL5 DEFAULT GOTOF ERROR
+
+  SOL1:
+     M66 ;MAIN CLAMP
+     GOTOF CLAMP_END
+  SOL2:
+     M66 ;PUSHER
+     G4F0.5
+     M68 ;SUPPORT
+     G4F1.0
+     GOTOF CLAMP_END
+  SOL3:
+     M66 ;MAIN CLAMP
+     G4F0.1
+     M68 ;SUPPORT
+     G4F0.1
+     M71 ;SUB CLAMP
+     GOTOF CLAMP_END
+  SOL4:
+     M66 ; PUSER
+     G4F0.1
+     M68  ;MAIN CLAMP
+     G4F0.1
+     M71  ;SUPPORT
+     G4F0.1
+     M166 ;SUB CLAMP
+     GOTOF CLAMP_END
+  SOL5:
+     M66 ; PUSHER
+     G4F0.1
+     M68  ;SIDE
+     G4F0.1
+     M71  ;THETA3
+     G4F0.1
+     M166 ;THETA1,2
+     G4F0.1
+     M168 ;SUPPORT
+CLAMP_END:
+STOPRE
+M17
+
+ERROR:
+setal (66811,"FIX_SOL_TYPE MISS")
+
+FIN:
+RET
+M17
+

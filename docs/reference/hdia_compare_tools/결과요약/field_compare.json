@@ -1,0 +1,4113 @@
+[
+ {
+  "key": "40_02_000",
+  "op": "40",
+  "unit": 2,
+  "file": "260609_OP40-2_세타3T-GDI_#1_NO1.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP40\\2호기\\260609_OP40-2_세타3T-GDI_#1_NO1.txt",
+  "autochk": 22,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 555,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "66",
+    "5",
+    "0"
+   ],
+   "OPER": [
+    "66",
+    "1",
+    "19"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "66",
+    "5",
+    "0"
+   ],
+   "OPER": [
+    "66",
+    "1",
+    "19"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "40_02_001",
+  "op": "40",
+  "unit": 2,
+  "file": "260612-1_OP40-2_세타3 T-GDI.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP40\\2호기\\260612-1_OP40-2_세타3 T-GDI.txt",
+  "autochk": 10,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 555,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "66",
+    "6",
+    "0"
+   ],
+   "OPER": [
+    "66",
+    "2",
+    "6"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "66",
+    "6",
+    "0"
+   ],
+   "OPER": [
+    "66",
+    "2",
+    "6"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "40_02_002",
+  "op": "40",
+  "unit": 2,
+  "file": "260617_OP40-2_세타3 T-GDI   #2.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP40\\2호기\\260617_OP40-2_세타3 T-GDI   #2.txt",
+  "autochk": 7,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 555,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "66",
+    "5",
+    "0"
+   ],
+   "OPER": [
+    "66",
+    "0",
+    "6"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "66",
+    "5",
+    "0"
+   ],
+   "OPER": [
+    "66",
+    "0",
+    "6"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "40_02_003",
+  "op": "40",
+  "unit": 2,
+  "file": "260623_OP40-2_세타3 T-GDI   #2.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP40\\2호기\\260623_OP40-2_세타3 T-GDI   #2.txt",
+  "autochk": 7,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 555,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "66",
+    "5",
+    "0"
+   ],
+   "OPER": [
+    "66",
+    "0",
+    "5"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "66",
+    "5",
+    "0"
+   ],
+   "OPER": [
+    "66",
+    "0",
+    "5"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "40_02_004",
+  "op": "40",
+  "unit": 2,
+  "file": "260623_OP40-2_세타3 T-GDI   #3.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP40\\2호기\\260623_OP40-2_세타3 T-GDI   #3.txt",
+  "autochk": 7,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 555,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "66",
+    "3",
+    "0"
+   ],
+   "OPER": [
+    "66",
+    "1",
+    "2"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "66",
+    "3",
+    "0"
+   ],
+   "OPER": [
+    "66",
+    "1",
+    "2"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "40_02_005",
+  "op": "40",
+  "unit": 2,
+  "file": "260827_OP40-2_세타3 GDI   #1.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP40\\2호기\\260827_OP40-2_세타3 GDI   #1.txt",
+  "autochk": 4,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 555,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "66",
+    "4",
+    "0"
+   ],
+   "OPER": [
+    "66",
+    "0",
+    "2"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "66",
+    "4",
+    "0"
+   ],
+   "OPER": [
+    "66",
+    "0",
+    "2"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "40_02_006",
+  "op": "40",
+  "unit": 2,
+  "file": "260921_OP40-2 세타3 GDI.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP40\\2호기\\260921_OP40-2 세타3 GDI.txt",
+  "autochk": 11,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 555,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "66",
+    "2",
+    "2"
+   ],
+   "OPER": [
+    "66",
+    "0",
+    "5"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "66",
+    "2",
+    "2"
+   ],
+   "OPER": [
+    "66",
+    "0",
+    "5"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "40_02_007",
+  "op": "40",
+  "unit": 2,
+  "file": "261002_OP40-2_세타3 GDI   #1.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP40\\2호기\\261002_OP40-2_세타3 GDI   #1.txt",
+  "autochk": 12,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 555,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "66",
+    "5",
+    "0"
+   ],
+   "OPER": [
+    "66",
+    "0",
+    "6"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "66",
+    "5",
+    "0"
+   ],
+   "OPER": [
+    "66",
+    "0",
+    "6"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "40_04_008",
+  "op": "40",
+  "unit": 4,
+  "file": "260320-1-40-4_데이터 전송여부 확인용2.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP40\\260320-1-40-4_데이터 전송여부 확인용2.txt",
+  "autochk": 6,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 555,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "66",
+    "4",
+    "2"
+   ],
+   "OPER": [
+    "66",
+    "0",
+    "6"
+   ],
+   "FEAT": [
+    "66",
+    "1",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "66",
+    "4",
+    "2"
+   ],
+   "OPER": [
+    "66",
+    "0",
+    "6"
+   ],
+   "FEAT": [
+    "66",
+    "1",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "40_04_009",
+  "op": "40",
+  "unit": 4,
+  "file": "260320-1_데이터 전송여부 확인용2.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP40\\260320-1_데이터 전송여부 확인용2.txt",
+  "autochk": 6,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 555,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "66",
+    "4",
+    "2"
+   ],
+   "OPER": [
+    "66",
+    "0",
+    "6"
+   ],
+   "FEAT": [
+    "66",
+    "1",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "66",
+    "4",
+    "2"
+   ],
+   "OPER": [
+    "66",
+    "0",
+    "6"
+   ],
+   "FEAT": [
+    "66",
+    "1",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "40_04_010",
+  "op": "40",
+  "unit": 4,
+  "file": "260320-1_데이터 전송여부 확인용3.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP40\\260320-1_데이터 전송여부 확인용3.txt",
+  "autochk": 6,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 555,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "66",
+    "4",
+    "2"
+   ],
+   "OPER": [
+    "66",
+    "0",
+    "6"
+   ],
+   "FEAT": [
+    "66",
+    "1",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "66",
+    "4",
+    "2"
+   ],
+   "OPER": [
+    "66",
+    "0",
+    "6"
+   ],
+   "FEAT": [
+    "66",
+    "1",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "40_04_011",
+  "op": "40",
+  "unit": 4,
+  "file": "260320-1_데이터 전송여부 확인용4.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP40\\260320-1_데이터 전송여부 확인용4.txt",
+  "autochk": 6,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 555,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "66",
+    "4",
+    "2"
+   ],
+   "OPER": [
+    "66",
+    "0",
+    "6"
+   ],
+   "FEAT": [
+    "66",
+    "1",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "66",
+    "4",
+    "2"
+   ],
+   "OPER": [
+    "66",
+    "0",
+    "6"
+   ],
+   "FEAT": [
+    "66",
+    "1",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "40_04_012",
+  "op": "40",
+  "unit": 4,
+  "file": "260618_OP40-4_세타3 T-GDI  시삭.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP40\\4호기\\260618_OP40-4_세타3 T-GDI  시삭.txt",
+  "autochk": 12,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 555,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "66",
+    "7",
+    "0"
+   ],
+   "OPER": [
+    "66",
+    "3",
+    "6"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "66",
+    "7",
+    "0"
+   ],
+   "OPER": [
+    "66",
+    "3",
+    "6"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "40_04_013",
+  "op": "40",
+  "unit": 4,
+  "file": "260708_OP40-4_세타3 T-GDI  시삭 #1.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP40\\4호기\\260708_OP40-4_세타3 T-GDI  시삭 #1.txt",
+  "autochk": 8,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 555,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "66",
+    "9",
+    "0"
+   ],
+   "OPER": [
+    "66",
+    "1",
+    "7"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "66",
+    "9",
+    "0"
+   ],
+   "OPER": [
+    "66",
+    "1",
+    "7"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "40_04_014",
+  "op": "40",
+  "unit": 4,
+  "file": "260827_OP40-4_세타3 GDI  #1.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP40\\4호기\\260827_OP40-4_세타3 GDI  #1.txt",
+  "autochk": 55,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 555,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "66",
+    "6",
+    "92"
+   ],
+   "OPER": [
+    "66",
+    "0",
+    "116"
+   ],
+   "FEAT": [
+    "66",
+    "49",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "66",
+    "6",
+    "92"
+   ],
+   "OPER": [
+    "66",
+    "0",
+    "116"
+   ],
+   "FEAT": [
+    "66",
+    "49",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "40_04_015",
+  "op": "40",
+  "unit": 4,
+  "file": "260827_OP40-4_세타3 GDI  #2.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP40\\4호기\\260827_OP40-4_세타3 GDI  #2.txt",
+  "autochk": 13,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 555,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "66",
+    "6",
+    "0"
+   ],
+   "OPER": [
+    "66",
+    "1",
+    "5"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "66",
+    "6",
+    "0"
+   ],
+   "OPER": [
+    "66",
+    "1",
+    "5"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "40_04_016",
+  "op": "40",
+  "unit": 4,
+  "file": "260923 OP40-4 세타 T-HEV.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP40\\4호기\\260923 OP40-4 세타 T-HEV.txt",
+  "autochk": 11,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 555,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "66",
+    "5",
+    "0"
+   ],
+   "OPER": [
+    "66",
+    "0",
+    "6"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "66",
+    "5",
+    "0"
+   ],
+   "OPER": [
+    "66",
+    "0",
+    "6"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "40_06_017",
+  "op": "40",
+  "unit": 6,
+  "file": "260623_OP40-6_세타3 T-GDI  #시삭.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP40\\6호기\\260623_OP40-6_세타3 T-GDI  #시삭.txt",
+  "autochk": 9,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 555,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "66",
+    "4",
+    "2"
+   ],
+   "OPER": [
+    "66",
+    "0",
+    "9"
+   ],
+   "FEAT": [
+    "66",
+    "2",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "66",
+    "4",
+    "2"
+   ],
+   "OPER": [
+    "66",
+    "0",
+    "9"
+   ],
+   "FEAT": [
+    "66",
+    "2",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "40_06_018",
+  "op": "40",
+  "unit": 6,
+  "file": "260708_OP40-6_세타3 T-GDI   #1.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP40\\6호기\\260708_OP40-6_세타3 T-GDI   #1.txt",
+  "autochk": 9,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 555,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "66",
+    "6",
+    "0"
+   ],
+   "OPER": [
+    "66",
+    "1",
+    "7"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "66",
+    "6",
+    "0"
+   ],
+   "OPER": [
+    "66",
+    "1",
+    "7"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "40_06_019",
+  "op": "40",
+  "unit": 6,
+  "file": "260709_OP40-6_세타3 T-GDI   #2.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP40\\6호기\\260709_OP40-6_세타3 T-GDI   #2.txt",
+  "autochk": 8,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 555,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "66",
+    "6",
+    "0"
+   ],
+   "OPER": [
+    "66",
+    "0",
+    "6"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "66",
+    "6",
+    "0"
+   ],
+   "OPER": [
+    "66",
+    "0",
+    "6"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "40_06_020",
+  "op": "40",
+  "unit": 6,
+  "file": "260821_OP40-6_세타3 GDI   #1.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP40\\6호기\\260821_OP40-6_세타3 GDI   #1.txt",
+  "autochk": 0,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 170,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "0",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "0",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "0",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "0",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "40_06_021",
+  "op": "40",
+  "unit": 6,
+  "file": "260826-1 OP40-6 세타3 T-HEV #1.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP40\\6호기\\260826-1 OP40-6 세타3 T-HEV #1.txt",
+  "autochk": 9,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 555,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "66",
+    "6",
+    "1"
+   ],
+   "OPER": [
+    "66",
+    "1",
+    "6"
+   ],
+   "FEAT": [
+    "66",
+    "1",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "66",
+    "6",
+    "1"
+   ],
+   "OPER": [
+    "66",
+    "1",
+    "6"
+   ],
+   "FEAT": [
+    "66",
+    "1",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "40_07_022",
+  "op": "40",
+  "unit": 7,
+  "file": "260721_OP40-7_세타3 T-GDI   #관리시삭.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP40\\7호기\\260721_OP40-7_세타3 T-GDI   #관리시삭.txt",
+  "autochk": 12,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 555,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "66",
+    "10",
+    "1"
+   ],
+   "OPER": [
+    "66",
+    "2",
+    "9"
+   ],
+   "FEAT": [
+    "66",
+    "1",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "66",
+    "10",
+    "1"
+   ],
+   "OPER": [
+    "66",
+    "2",
+    "9"
+   ],
+   "FEAT": [
+    "66",
+    "1",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "40_07_023",
+  "op": "40",
+  "unit": 7,
+  "file": "260723_OP40-7_세타3 T-GDI   #1.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP40\\7호기\\260723_OP40-7_세타3 T-GDI   #1.txt",
+  "autochk": 6,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 555,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "66",
+    "4",
+    "0"
+   ],
+   "OPER": [
+    "66",
+    "1",
+    "2"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "66",
+    "4",
+    "0"
+   ],
+   "OPER": [
+    "66",
+    "1",
+    "2"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "40_07_024",
+  "op": "40",
+  "unit": 7,
+  "file": "260811_OP40-7_세타3  GDI  시삭.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP40\\7호기\\260811_OP40-7_세타3  GDI  시삭.txt",
+  "autochk": 7,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 555,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "66",
+    "3",
+    "0"
+   ],
+   "OPER": [
+    "66",
+    "1",
+    "1"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "66",
+    "3",
+    "0"
+   ],
+   "OPER": [
+    "66",
+    "1",
+    "1"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "40_07_025",
+  "op": "40",
+  "unit": 7,
+  "file": "260812_OP40-7_ 개선세타2 GDI   #1.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP40\\7호기\\260812_OP40-7_ 개선세타2 GDI   #1.txt",
+  "autochk": 0,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 170,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "0",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "0",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "0",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "0",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "40_07_026",
+  "op": "40",
+  "unit": 7,
+  "file": "260827 OP40-7 세타3 T-HEV.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP40\\7호기\\260827 OP40-7 세타3 T-HEV.txt",
+  "autochk": 8,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 555,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "66",
+    "6",
+    "0"
+   ],
+   "OPER": [
+    "66",
+    "1",
+    "4"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "66",
+    "6",
+    "0"
+   ],
+   "OPER": [
+    "66",
+    "1",
+    "4"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "40_07_027",
+  "op": "40",
+  "unit": 7,
+  "file": "290921 OP40-7 세타3 GDI.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP40\\7호기\\290921 OP40-7 세타3 GDI.txt",
+  "autochk": 10,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 555,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "66",
+    "5",
+    "0"
+   ],
+   "OPER": [
+    "66",
+    "2",
+    "3"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "66",
+    "5",
+    "0"
+   ],
+   "OPER": [
+    "66",
+    "2",
+    "3"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "40_10_028",
+  "op": "40",
+  "unit": 10,
+  "file": "20260827 OP40-10 세타3 T-HEV.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP40\\10호기\\20260827 OP40-10 세타3 T-HEV.txt",
+  "autochk": 13,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 555,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "66",
+    "8",
+    "1"
+   ],
+   "OPER": [
+    "66",
+    "1",
+    "12"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "66",
+    "8",
+    "1"
+   ],
+   "OPER": [
+    "66",
+    "1",
+    "12"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "40_10_029",
+  "op": "40",
+  "unit": 10,
+  "file": "260623_OP40-10_세타3 T-GDI  #1.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP40\\10호기\\260623_OP40-10_세타3 T-GDI  #1.txt",
+  "autochk": 9,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 555,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "66",
+    "9",
+    "0"
+   ],
+   "OPER": [
+    "66",
+    "2",
+    "6"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "66",
+    "9",
+    "0"
+   ],
+   "OPER": [
+    "66",
+    "2",
+    "6"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "40_10_030",
+  "op": "40",
+  "unit": 10,
+  "file": "260623_OP40-10_세타3 T-GDI  #시삭.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP40\\10호기\\260623_OP40-10_세타3 T-GDI  #시삭.txt",
+  "autochk": 11,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 555,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "66",
+    "12",
+    "0"
+   ],
+   "OPER": [
+    "66",
+    "1",
+    "10"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "66",
+    "12",
+    "0"
+   ],
+   "OPER": [
+    "66",
+    "1",
+    "10"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "40_10_031",
+  "op": "40",
+  "unit": 10,
+  "file": "260708_OP40-10_세타3 T-GDI  #2.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP40\\10호기\\260708_OP40-10_세타3 T-GDI  #2.txt",
+  "autochk": 6,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 555,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "66",
+    "5",
+    "0"
+   ],
+   "OPER": [
+    "66",
+    "0",
+    "4"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "66",
+    "5",
+    "0"
+   ],
+   "OPER": [
+    "66",
+    "0",
+    "4"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "40_10_032",
+  "op": "40",
+  "unit": 10,
+  "file": "260812_OP40-10_세타2 GDI    1차수정.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP40\\10호기\\260812_OP40-10_세타2 GDI    1차수정.txt",
+  "autochk": 0,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 170,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "0",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "0",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "0",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "0",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "40_10_033",
+  "op": "40",
+  "unit": 10,
+  "file": "260812_OP40-10_세타2 GDI    2차수정.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP40\\10호기\\260812_OP40-10_세타2 GDI    2차수정.txt",
+  "autochk": 0,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 170,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "0",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "0",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "0",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "0",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "40_10_034",
+  "op": "40",
+  "unit": 10,
+  "file": "260812_OP40-10_세타2 GDI.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP40\\10호기\\260812_OP40-10_세타2 GDI.txt",
+  "autochk": 0,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 170,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "0",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "0",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "0",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "0",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "40_10_035",
+  "op": "40",
+  "unit": 10,
+  "file": "260827_OP40-10_세타2 GDI #2.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP40\\10호기\\260827_OP40-10_세타2 GDI #2.txt",
+  "autochk": 12,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 555,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "66",
+    "6",
+    "0"
+   ],
+   "OPER": [
+    "66",
+    "0",
+    "13"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "66",
+    "6",
+    "0"
+   ],
+   "OPER": [
+    "66",
+    "0",
+    "13"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "40_10_036",
+  "op": "40",
+  "unit": 10,
+  "file": "260827_OP40-10_세타3 GDI #2.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP40\\10호기\\260827_OP40-10_세타3 GDI #2.txt",
+  "autochk": 12,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 555,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "66",
+    "6",
+    "0"
+   ],
+   "OPER": [
+    "66",
+    "0",
+    "13"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "66",
+    "6",
+    "0"
+   ],
+   "OPER": [
+    "66",
+    "0",
+    "13"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "40_10_037",
+  "op": "40",
+  "unit": 10,
+  "file": "260929_OP40-10_세타3 GDI.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP40\\10호기\\260929_OP40-10_세타3 GDI.txt",
+  "autochk": 9,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 555,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "66",
+    "6",
+    "1"
+   ],
+   "OPER": [
+    "66",
+    "2",
+    "8"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "66",
+    "6",
+    "1"
+   ],
+   "OPER": [
+    "66",
+    "2",
+    "8"
+   ],
+   "FEAT": [
+    "66",
+    "0",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "50_02_038",
+  "op": "50",
+  "unit": 2,
+  "file": "260619_OP50-2_세타3 T-GDI _ 시삭.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP50\\2호기\\260619_OP50-2_세타3 T-GDI _ 시삭.txt",
+  "autochk": 40,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 1565,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "246",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "246",
+    "0",
+    "0"
+   ],
+   "FEAT": [
+    "246",
+    "0",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "246",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "246",
+    "0",
+    "0"
+   ],
+   "FEAT": [
+    "246",
+    "0",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "50_02_039",
+  "op": "50",
+  "unit": 2,
+  "file": "260707_OP50-2_세타3 T-GDI #2.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP50\\2호기\\260707_OP50-2_세타3 T-GDI #2.txt",
+  "autochk": 44,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 1565,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "246",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "246",
+    "0",
+    "0"
+   ],
+   "FEAT": [
+    "246",
+    "0",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "246",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "246",
+    "0",
+    "0"
+   ],
+   "FEAT": [
+    "246",
+    "0",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "50_02_040",
+  "op": "50",
+  "unit": 2,
+  "file": "260811-1 OP50-2 세타3 GDI 시삭.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP50\\2호기\\260811-1 OP50-2 세타3 GDI 시삭.txt",
+  "autochk": 44,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 1556,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "244",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "244",
+    "0",
+    "0"
+   ],
+   "FEAT": [
+    "244",
+    "0",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "244",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "244",
+    "0",
+    "0"
+   ],
+   "FEAT": [
+    "244",
+    "0",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "50_02_041",
+  "op": "50",
+  "unit": 2,
+  "file": "260819-OP50-2 세타3 GDI.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP50\\2호기\\260819-OP50-2 세타3 GDI.txt",
+  "autochk": 44,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 1556,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "244",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "244",
+    "0",
+    "0"
+   ],
+   "FEAT": [
+    "244",
+    "0",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "244",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "244",
+    "0",
+    "0"
+   ],
+   "FEAT": [
+    "244",
+    "0",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "50_02_042",
+  "op": "50",
+  "unit": 2,
+  "file": "260820-OP50-2 세타3 GDI_#1.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP50\\2호기\\260820-OP50-2 세타3 GDI_#1.txt",
+  "autochk": 42,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 1556,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "244",
+    "0",
+    "12"
+   ],
+   "OPER": [
+    "244",
+    "0",
+    "16"
+   ],
+   "FEAT": [
+    "244",
+    "0",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "244",
+    "0",
+    "12"
+   ],
+   "OPER": [
+    "244",
+    "0",
+    "16"
+   ],
+   "FEAT": [
+    "244",
+    "0",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "50_02_043",
+  "op": "50",
+  "unit": 2,
+  "file": "260821-OP50-2 세타3 MPI_#1.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP50\\2호기\\260821-OP50-2 세타3 MPI_#1.txt",
+  "autochk": 0,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 326,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "0",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "0",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "0",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "0",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "50_04_044",
+  "op": "50",
+  "unit": 4,
+  "file": "260619_OP50-4_세타3 T-GDI _ 시삭.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP50\\4호기\\260619_OP50-4_세타3 T-GDI _ 시삭.txt",
+  "autochk": 40,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 1559,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "245",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "245",
+    "0",
+    "0"
+   ],
+   "FEAT": [
+    "245",
+    "0",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "245",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "245",
+    "0",
+    "0"
+   ],
+   "FEAT": [
+    "245",
+    "0",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "50_04_045",
+  "op": "50",
+  "unit": 4,
+  "file": "260707_OP50-4_세타3 T-GDI _ 보정1회.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP50\\4호기\\260707_OP50-4_세타3 T-GDI _ 보정1회.txt",
+  "autochk": 40,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 1568,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "247",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "247",
+    "0",
+    "0"
+   ],
+   "FEAT": [
+    "247",
+    "0",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "247",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "247",
+    "0",
+    "0"
+   ],
+   "FEAT": [
+    "247",
+    "0",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "50_04_046",
+  "op": "50",
+  "unit": 4,
+  "file": "260708_OP50-4_세타3 T-GDI _ #2.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP50\\4호기\\260708_OP50-4_세타3 T-GDI _ #2.txt",
+  "autochk": 40,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 1568,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "247",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "247",
+    "0",
+    "0"
+   ],
+   "FEAT": [
+    "247",
+    "0",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "247",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "247",
+    "0",
+    "0"
+   ],
+   "FEAT": [
+    "247",
+    "0",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "50_04_047",
+  "op": "50",
+  "unit": 4,
+  "file": "260813_OP50-4_세타3 GDI _ 시삭.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP50\\4호기\\260813_OP50-4_세타3 GDI _ 시삭.txt",
+  "autochk": 40,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 1559,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "245",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "245",
+    "0",
+    "0"
+   ],
+   "FEAT": [
+    "245",
+    "0",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "245",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "245",
+    "0",
+    "0"
+   ],
+   "FEAT": [
+    "245",
+    "0",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "50_04_048",
+  "op": "50",
+  "unit": 4,
+  "file": "261001_OP50-4_세타3 GDI.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP50\\4호기\\261001_OP50-4_세타3 GDI.txt",
+  "autochk": 40,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 1559,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "245",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "245",
+    "0",
+    "0"
+   ],
+   "FEAT": [
+    "245",
+    "0",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "245",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "245",
+    "0",
+    "0"
+   ],
+   "FEAT": [
+    "245",
+    "0",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "50_06_049",
+  "op": "50",
+  "unit": 6,
+  "file": "260605_OP50-6_세타3 T-GDI.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP50\\6호기\\260605_OP50-6_세타3 T-GDI.txt",
+  "autochk": 40,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 1571,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "248",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "248",
+    "0",
+    "0"
+   ],
+   "FEAT": [
+    "248",
+    "0",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "248",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "248",
+    "0",
+    "0"
+   ],
+   "FEAT": [
+    "248",
+    "0",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "50_06_050",
+  "op": "50",
+  "unit": 6,
+  "file": "260608_OP50-6_세타3 T-GDI _ NO2.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP50\\6호기\\260608_OP50-6_세타3 T-GDI _ NO2.txt",
+  "autochk": 41,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 1571,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "248",
+    "1",
+    "1"
+   ],
+   "OPER": [
+    "248",
+    "0",
+    "2"
+   ],
+   "FEAT": [
+    "248",
+    "0",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "248",
+    "1",
+    "1"
+   ],
+   "OPER": [
+    "248",
+    "0",
+    "2"
+   ],
+   "FEAT": [
+    "248",
+    "0",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "50_06_051",
+  "op": "50",
+  "unit": 6,
+  "file": "260610_OP50-6_세타3 T-GDI _ NO1.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP50\\6호기\\260610_OP50-6_세타3 T-GDI _ NO1.txt",
+  "autochk": 43,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 1571,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "248",
+    "4",
+    "0"
+   ],
+   "OPER": [
+    "248",
+    "0",
+    "5"
+   ],
+   "FEAT": [
+    "248",
+    "0",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "248",
+    "4",
+    "0"
+   ],
+   "OPER": [
+    "248",
+    "0",
+    "5"
+   ],
+   "FEAT": [
+    "248",
+    "0",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "50_06_052",
+  "op": "50",
+  "unit": 6,
+  "file": "260819_OP50-6_세타3 T-GDI _ #1.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP50\\6호기\\260819_OP50-6_세타3 T-GDI _ #1.txt",
+  "autochk": 44,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 1571,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "248",
+    "1",
+    "2"
+   ],
+   "OPER": [
+    "248",
+    "0",
+    "3"
+   ],
+   "FEAT": [
+    "248",
+    "1",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "248",
+    "1",
+    "2"
+   ],
+   "OPER": [
+    "248",
+    "0",
+    "3"
+   ],
+   "FEAT": [
+    "248",
+    "1",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "50_08_053",
+  "op": "50",
+  "unit": 8,
+  "file": "260622_OP50-8_세타3 T-GDI _ 시삭.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP50\\8호기\\260622_OP50-8_세타3 T-GDI _ 시삭.txt",
+  "autochk": 44,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 1571,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "248",
+    "0",
+    "4"
+   ],
+   "OPER": [
+    "248",
+    "0",
+    "4"
+   ],
+   "FEAT": [
+    "248",
+    "1",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "248",
+    "0",
+    "4"
+   ],
+   "OPER": [
+    "248",
+    "0",
+    "4"
+   ],
+   "FEAT": [
+    "248",
+    "1",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "50_08_054",
+  "op": "50",
+  "unit": 8,
+  "file": "260623_OP50-8_세타3 T-GDI _ #1.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP50\\8호기\\260623_OP50-8_세타3 T-GDI _ #1.txt",
+  "autochk": 46,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 1571,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "248",
+    "0",
+    "5"
+   ],
+   "OPER": [
+    "248",
+    "0",
+    "8"
+   ],
+   "FEAT": [
+    "248",
+    "0",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "248",
+    "0",
+    "5"
+   ],
+   "OPER": [
+    "248",
+    "0",
+    "8"
+   ],
+   "FEAT": [
+    "248",
+    "0",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "50_08_055",
+  "op": "50",
+  "unit": 8,
+  "file": "260819_OP50-8_세타3 T-GDI _ #1.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP50\\8호기\\260819_OP50-8_세타3 T-GDI _ #1.txt",
+  "autochk": 45,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 1571,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "248",
+    "1",
+    "4"
+   ],
+   "OPER": [
+    "248",
+    "0",
+    "8"
+   ],
+   "FEAT": [
+    "248",
+    "0",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "248",
+    "1",
+    "4"
+   ],
+   "OPER": [
+    "248",
+    "0",
+    "8"
+   ],
+   "FEAT": [
+    "248",
+    "0",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "50_08_056",
+  "op": "50",
+  "unit": 8,
+  "file": "260819_OP50-8_세타3 T-GDI _ #2.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP50\\8호기\\260819_OP50-8_세타3 T-GDI _ #2.txt",
+  "autochk": 47,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 1571,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "248",
+    "0",
+    "7"
+   ],
+   "OPER": [
+    "248",
+    "0",
+    "9"
+   ],
+   "FEAT": [
+    "248",
+    "1",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "248",
+    "0",
+    "7"
+   ],
+   "OPER": [
+    "248",
+    "0",
+    "9"
+   ],
+   "FEAT": [
+    "248",
+    "1",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "50_10_057",
+  "op": "50",
+  "unit": 10,
+  "file": "260318-1 OP-50-10.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP50\\10호기\\260318-1 OP-50-10.txt",
+  "autochk": 0,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 326,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "0",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "0",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "0",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "0",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "50_10_058",
+  "op": "50",
+  "unit": 10,
+  "file": "260618_OP50-10_세타3 T-GDI _ 시삭.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP50\\10호기\\260618_OP50-10_세타3 T-GDI _ 시삭.txt",
+  "autochk": 42,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 1571,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "248",
+    "1",
+    "1"
+   ],
+   "OPER": [
+    "248",
+    "0",
+    "2"
+   ],
+   "FEAT": [
+    "248",
+    "0",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "248",
+    "1",
+    "1"
+   ],
+   "OPER": [
+    "248",
+    "0",
+    "2"
+   ],
+   "FEAT": [
+    "248",
+    "0",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "50_10_059",
+  "op": "50",
+  "unit": 10,
+  "file": "260619_OP50-10_세타3 T-GDI _ 보정1.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP50\\10호기\\260619_OP50-10_세타3 T-GDI _ 보정1.txt",
+  "autochk": 45,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 1571,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "248",
+    "1",
+    "0"
+   ],
+   "OPER": [
+    "248",
+    "0",
+    "1"
+   ],
+   "FEAT": [
+    "248",
+    "0",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "248",
+    "1",
+    "0"
+   ],
+   "OPER": [
+    "248",
+    "0",
+    "1"
+   ],
+   "FEAT": [
+    "248",
+    "0",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "50_10_060",
+  "op": "50",
+  "unit": 10,
+  "file": "260819_OP50-10_세타3 GDI _ #1.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP50\\10호기\\260819_OP50-10_세타3 GDI _ #1.txt",
+  "autochk": 43,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 1571,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "248",
+    "0",
+    "2"
+   ],
+   "OPER": [
+    "248",
+    "0",
+    "2"
+   ],
+   "FEAT": [
+    "248",
+    "1",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "248",
+    "0",
+    "2"
+   ],
+   "OPER": [
+    "248",
+    "0",
+    "2"
+   ],
+   "FEAT": [
+    "248",
+    "1",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "60_02_061",
+  "op": "60",
+  "unit": 2,
+  "file": "20260818-OP60-2 세타3 GDI.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP60\\2호기\\20260818-OP60-2 세타3 GDI.txt",
+  "autochk": 0,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 432,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "76",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "76",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "76",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "76",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "60_02_062",
+  "op": "60",
+  "unit": 2,
+  "file": "20260820-OP60-2 세타3 MPI #1.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP60\\2호기\\20260820-OP60-2 세타3 MPI #1.txt",
+  "autochk": 0,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 182,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "0",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "0",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "0",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "0",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "60_02_063",
+  "op": "60",
+  "unit": 2,
+  "file": "2606010_OP60-2_세타3 T-GDI_  NO1.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP60\\2호기\\2606010_OP60-2_세타3 T-GDI_  NO1.txt",
+  "autochk": 0,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 432,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "76",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "76",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "76",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "76",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "60_02_064",
+  "op": "60",
+  "unit": 2,
+  "file": "2606010_OP60-2_세타3 T-GDI_  NO2.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP60\\2호기\\2606010_OP60-2_세타3 T-GDI_  NO2.txt",
+  "autochk": 0,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 432,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "76",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "76",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "76",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "76",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "60_02_065",
+  "op": "60",
+  "unit": 2,
+  "file": "2606025_OP60-2_세타3 T-GDI_  #1.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP60\\2호기\\2606025_OP60-2_세타3 T-GDI_  #1.txt",
+  "autochk": 0,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 432,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "76",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "76",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "76",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "76",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "60_02_066",
+  "op": "60",
+  "unit": 2,
+  "file": "260818_OP60-2_세타3 GDI_.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP60\\2호기\\260818_OP60-2_세타3 GDI_.txt",
+  "autochk": 0,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 432,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "76",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "76",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "76",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "76",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "60_04_067",
+  "op": "60",
+  "unit": 4,
+  "file": "2606017_OP60-4_세타3 T-GDI_  #1.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP60\\4호기\\2606017_OP60-4_세타3 T-GDI_  #1.txt",
+  "autochk": 0,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 432,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "76",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "76",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "76",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "76",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "60_04_068",
+  "op": "60",
+  "unit": 4,
+  "file": "2606017_OP60-4_세타3 T-GDI_  시삭.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP60\\4호기\\2606017_OP60-4_세타3 T-GDI_  시삭.txt",
+  "autochk": 0,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 432,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "76",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "76",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "76",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "76",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "60_04_069",
+  "op": "60",
+  "unit": 4,
+  "file": "2606019_OP60-4_세타3 T-GDI_  #1.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP60\\4호기\\2606019_OP60-4_세타3 T-GDI_  #1.txt",
+  "autochk": 2,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 589,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "76",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "76",
+    "0",
+    "0"
+   ],
+   "FEAT": [
+    "76",
+    "0",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "76",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "76",
+    "0",
+    "0"
+   ],
+   "FEAT": [
+    "76",
+    "0",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "60_04_070",
+  "op": "60",
+  "unit": 4,
+  "file": "260818_OP60-4_세타3 GDI_.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP60\\4호기\\260818_OP60-4_세타3 GDI_.txt",
+  "autochk": 0,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 432,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "76",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "76",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "76",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "76",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "60_04_071",
+  "op": "60",
+  "unit": 4,
+  "file": "260820_OP60-4_세타3 MPI_  #1.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP60\\4호기\\260820_OP60-4_세타3 MPI_  #1.txt",
+  "autochk": 0,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 182,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "0",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "0",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "0",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "0",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "60_06_072",
+  "op": "60",
+  "unit": 6,
+  "file": "2606017_OP60-6_세타3 T-GDI_  시삭.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP60\\6호기\\2606017_OP60-6_세타3 T-GDI_  시삭.txt",
+  "autochk": 2,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 589,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "76",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "76",
+    "0",
+    "0"
+   ],
+   "FEAT": [
+    "76",
+    "0",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "76",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "76",
+    "0",
+    "0"
+   ],
+   "FEAT": [
+    "76",
+    "0",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "60_06_073",
+  "op": "60",
+  "unit": 6,
+  "file": "2606019_OP60-6_세타3 T-GDI_ #1.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP60\\6호기\\2606019_OP60-6_세타3 T-GDI_ #1.txt",
+  "autochk": 0,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 432,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "76",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "76",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "76",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "76",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "60_06_074",
+  "op": "60",
+  "unit": 6,
+  "file": "260814_OP60-6_세타3 GDI.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP60\\6호기\\260814_OP60-6_세타3 GDI.txt",
+  "autochk": 0,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 432,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "76",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "76",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "76",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "76",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "60_06_075",
+  "op": "60",
+  "unit": 6,
+  "file": "260818_OP60-6_세타3 GDI.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP60\\6호기\\260818_OP60-6_세타3 GDI.txt",
+  "autochk": 0,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 432,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "76",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "76",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "76",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "76",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "60_06_076",
+  "op": "60",
+  "unit": 6,
+  "file": "260820_OP60-6_세타3 MPI #1.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP60\\6호기\\260820_OP60-6_세타3 MPI #1.txt",
+  "autochk": 0,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 182,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "0",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "0",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "0",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "0",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "60_08_077",
+  "op": "60",
+  "unit": 8,
+  "file": "2026-08-20 OP60-8 세타3 MPI #1.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP60\\8호기\\2026-08-20 OP60-8 세타3 MPI #1.txt",
+  "autochk": 0,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 182,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "0",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "0",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "0",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "0",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "60_08_078",
+  "op": "60",
+  "unit": 8,
+  "file": "2606022_OP60-8_세타3 T-GDI_  시삭.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP60\\8호기\\2606022_OP60-8_세타3 T-GDI_  시삭.txt",
+  "autochk": 0,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 432,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "76",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "76",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "76",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "76",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "60_08_079",
+  "op": "60",
+  "unit": 8,
+  "file": "260716_OP60-8_세타3 T-GDI 관리보정TEST.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP60\\8호기\\260716_OP60-8_세타3 T-GDI 관리보정TEST.txt",
+  "autochk": 0,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 432,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "76",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "76",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "76",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "76",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "60_08_080",
+  "op": "60",
+  "unit": 8,
+  "file": "260818_OP60-8_세타3 GDI_.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP60\\8호기\\260818_OP60-8_세타3 GDI_.txt",
+  "autochk": 0,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 432,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "76",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "76",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "76",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "76",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "60_08_081",
+  "op": "60",
+  "unit": 8,
+  "file": "260916-1 OP60-8 세타3 GDI.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP60\\8호기\\260916-1 OP60-8 세타3 GDI.txt",
+  "autochk": 25,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 589,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "76",
+    "0",
+    "27"
+   ],
+   "OPER": [
+    "76",
+    "0",
+    "27"
+   ],
+   "FEAT": [
+    "76",
+    "5",
+    "0"
+   ]
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "76",
+    "0",
+    "27"
+   ],
+   "OPER": [
+    "76",
+    "0",
+    "27"
+   ],
+   "FEAT": [
+    "76",
+    "5",
+    "0"
+   ]
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "60_10_082",
+  "op": "60",
+  "unit": 10,
+  "file": "2606023_OP60-10_세타3 T-GDI_  시삭.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP60\\10호기\\2606023_OP60-10_세타3 T-GDI_  시삭.txt",
+  "autochk": 0,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 432,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "76",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "76",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "76",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "76",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "60_10_083",
+  "op": "60",
+  "unit": 10,
+  "file": "260818_OP60-10_세타3 GDI_.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP60\\10호기\\260818_OP60-10_세타3 GDI_.txt",
+  "autochk": 0,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 432,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "76",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "76",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "76",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "76",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "saved_diff_lines": 0
+ },
+ {
+  "key": "60_10_084",
+  "op": "60",
+  "unit": 10,
+  "file": "260820-OP60-10 세타3 MPI_#1.txt",
+  "src": "C:\\Users\\2647619\\OneDrive - Hyundai Motor and Kia\\바탕 화면\\광명)3차원측정 공정검토\\HDIA최종\\261002 측정프로그램\\데이터\\OP60\\10호기\\260820-OP60-10 세타3 MPI_#1.txt",
+  "autochk": 0,
+  "rc": [
+   0,
+   0
+  ],
+  "n_hdia": 182,
+  "internal_diff": 0,
+  "diff_kinds": {},
+  "first": [],
+  "hdia_counts": {
+   "ANGLE": [
+    "0",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "0",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "kalign_counts": {
+   "ANGLE": [
+    "0",
+    "0",
+    "0"
+   ],
+   "OPER": [
+    "0",
+    "0",
+    "0"
+   ],
+   "FEAT": null
+  },
+  "saved_diff_lines": 0
+ }
+]

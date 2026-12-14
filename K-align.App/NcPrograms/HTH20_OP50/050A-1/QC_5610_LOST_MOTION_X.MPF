@@ -1,0 +1,38 @@
+;(-----O5610-----)
+;(LOST-MOTION-X-AXIS)
+;VERSION:01. 2015.05.20
+;CUSTOMER:Hyundai-WIA
+;M-Type:WH50C	
+;(---------------)
+R1=1000.  ;( FEED)
+R2=0.  ;(X-POSITION)
+;(---------------)
+G90G53G00X=R2
+G91
+G04F4. 
+G91G00X-50. 
+G00X50. 
+G04F4. 
+G91G00X50.
+G00X-50.
+G04F4. 
+G91G00X-50. 
+G00X50. 
+G04F4. 
+G00X50.
+G00X-50.
+G04F4.
+;(G01)
+G91G01X-20.F=R1
+G01X20.         
+G4F4.            
+G91G01X20.F=R1
+G01X-20.        
+G4F4.            
+G91G01X-20.F=R1
+G01X20.         
+G4F4.            
+G91G01X20.F=R1
+G01X-20.        
+G4F4.            
+M17

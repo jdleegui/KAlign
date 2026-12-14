@@ -1,0 +1,66 @@
+M175 ;AIR_ZERO ALARM CANCEL
+IF FIXTURE_ALL_CLAMPED<>1
+   FIX_CLAMPING
+ENDIF
+R66=R66+1
+STOPRE
+IF AIR_ZERO_OK<>1     ;MC AIR_0_OK
+  G4 F0.2
+  $AC_TIMER[1]=0
+  R65=0
+  REPEAT
+  STOPRE
+IF R66>=2 GOTOF AIR_0_END
+STOPRE
+;============================================================
+ IF FIXTURE_ALL_CLAMPED<>0 
+    FIX_UNCLAMPING
+ ENDIF
+;============================================================
+;============================================================
+  M96 ; M-CODE RELODING_END_WAITIG
+;============================================================
+IF FIXTURE_ALL_CLAMPED<>1
+   FIX_CLAMPING
+   G4F1
+ENDIF
+;============================================================
+  STOPRE
+   IF AIR_ZERO_OK==1 GOTOF AIR_0_OK      ;M13.2 
+   IF $A_IN[32]==1 GOTOF AIR_0_NG        ;M13.7 LAST NG FROM GANTRY
+   IF AIR_ZERO_OK <> 1 GOTOF AIR_0_OK_WAIT
+    G4 F0.2
+    AIR_0_NG:
+    GOTOF FIN_AIR_0
+  AIR_0_OK_WAIT:
+   G4F0.2
+  STOPRE
+  ID=1 WHEN $AC_TIMER[1]>=120 DO SETAL(66711,"AIR-0 ALARM AFTER RELOADING")
+  STOPRE
+  R65=$AC_TIMER[1]
+  UNTIL(AIR_ZERO_OK==1)                  ;MC AIR_0_OK WAITING
+  CANCEL(1)
+ELSE
+  AIR_0_OK:
+  G4 F0.1
+ENDIF
+
+$AC_TIMER[1]=0
+AIR_0_END:
+IF FIXTURE_ALL_CLAMPED<>1
+   FIX_CLAMPING
+ENDIF
+R66=0
+RET
+STOPRE
+
+FIN_AIR_0:
+STOPRE
+$AC_TIMER[1]=0
+STOPRE
+
+$A_OUT[25]=1  ;AIR_0 NG OUTPUT TO PLC
+G4F1
+STOPRE
+SETAL(66711,"AIR-0 ALARM AFTER RELOADING")
+M30 ;PROGRAM STOP

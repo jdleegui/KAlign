@@ -1,0 +1,145 @@
+;----------------------------------------------------
+;== HYUNDAI-WIA-FA MANUFACTURING MANAGEMENT TEAM ==
+;== INITIAL SETTING ==
+;== V1.9 ==
+;----------------------------------------------------
+
+DEF INT ERR_NO, TMP_NO
+
+$MN_LUD_EXTENDED_SCOPE=1
+STOPRE
+
+IF ($MN_LUD_EXTENDED_SCOPE==0) GOTOF ERR3
+
+;=============================
+; OP NO. & MACH NO.
+;=============================
+NAME_OP="50"
+NAME_CLONE="A"
+
+;=============================
+; WARM-UP
+;=============================
+T_NO_WARMINGUP=20005001
+S_MAX_T_WARMINGUP=3000 ;MAXIMUM SPINDLE RPM
+NBR_CYCLE=2    ;LOOP COUNTER
+OPT_COOLANT=1 ;COOLANT USE->1, NO USE->0
+
+;=============================
+; 1st TOOLCHANGE DURING LD/UNLD
+;=============================
+OPT_TCALL=1 ; (1:ON 0:OFF)
+T_NO_1ST[1]=SET(20005001,20005001,20005001,20005001,20005001,20005001,20005001,20005001,20005001,20005001,20005061,20005061,)
+ANG_A_1ST[1]=SET(0)
+ANG_B_1ST[1]=SET(0)
+
+;=============================
+; RPM DOWN(TO 20%) IN SIMULATION MODE
+; Prevent long tool breakage
+;=============================
+OPT_OVR_RPM=0 ; (1:ON 0:OFF)
+
+;=============================
+; SKIP FACE BRUSH TOOL
+;=============================
+OPT_SKP_BRUSH=0 ; (1:ON 0:OFF)
+
+;=============================
+; CUTTING / NON-CUTTING TIME CHECK
+;=============================
+OPT_CT_CHK=0 ; (1:ON 0:OFF)
+
+;=============================
+; RPM / FEED OVERRIDE CHECK
+; If rpm override is smaller than feed override, alarm happen
+;=============================
+OPT_RPM_FEED_CHK=0 ; (1:ON 0:OFF)
+
+;=============================
+; CONTINUOUS MACH'G COUNT WHILE SPC STA' HAS PART
+;=============================
+NTSPC_MACHINING_SETTING_VALUE=0
+
+;=============================
+; MACHINE TYPE
+;=============================
+TMP_NO=$MN_USER_DATA_HEX[7]+($MN_USER_DATA_HEX[8]*256)
+STOPRE
+
+CASE TMP_NO OF 1 GOTOF _WH63TM
+CASE TMP_NO OF 2 GOTOF _WH63TMB
+CASE TMP_NO OF 4 GOTOF _WH100TM
+CASE TMP_NO OF 64 GOTOF _WH50TFC
+CASE TMP_NO OF 512 GOTOF _WH40R
+
+_WH63TM:
+_WH63TMB:
+_WH100TM:
+  MACH_TYPE=2
+  GOTOF ENDCASE
+
+_WH50TFC:
+_WH40R:
+  MACH_TYPE=1
+  GOTOF ENDCASE
+
+ELSECASE:
+GOTOF ERR1
+
+ENDCASE:
+
+;=============================
+; TABLE TYPE
+;=============================
+IF $MN_USER_DATA_HEX[10]  B_AND 'h01'
+  OPT_B=1
+ENDIF
+IF $MN_USER_DATA_HEX[10]  B_AND 'h02'
+  OPT_A=1
+ENDIF
+IF $MN_USER_DATA_HEX[10]  B_AND 'h04'
+  OPT_AB=1
+ENDIF
+IF NOT (OPT_A OR OPT_B OR OPT_AB) AND (TMP_NO<>8) GOTOF ERR2
+
+;=============================
+; TOUCH PROBE
+;=============================
+T_NO_PROBE=0    ; MEASURING TOOL NO.
+TB_PRI_CNT=1     ; MEASURING PRIOD
+
+;=============================
+; MCC CLEAN
+;=============================
+OPT_MCC_CLN=0         ; MCC flushing (1:ON 0:OFF)
+OPT_JIG_CLN=0           ; JIG change flushing (1:ON 0:OFF)
+T_NO_CLEANUP=0       ; CLEANING TOOL NO.
+CLN_PRI_CNT=100      ; CLEANING PROID
+
+;----------------------------------------------------
+FIN:
+BRUSH_OV=0
+DELETE(ERR_NO,TOOL_CHK_LOG) ; DELETE TOOL LENGTH CHECK LOGFILE
+
+BASE_WO           ; LOAD MACH & FIX. COORDINATE
+GAN_LOAD_POS  ; LD/UNLD POS. For table Safety check
+TOOL_LENGTH_CHECK
+IF(OPT_CT_CHK)
+ $MC_PROCESSTIMER_MODE='h06'
+ $AC_CUTTING_TIME=0
+ELSE
+ $MC_PROCESSTIMER_MODE='h0'
+ENDIF
+RET
+
+ERR1:
+SETAL(66757, "MACHINE TYPE ERROR")
+M30
+
+ERR2:
+SETAL(66758, "TABLE TYPE ERROR")
+M30
+
+ERR3:
+SETAL(66760, "ACT. MD11120 PARAM")
+M30

@@ -1,0 +1,1616 @@
+{
+ "40/04002": {
+  "op": "40",
+  "case": "04002",
+  "part": "04002",
+  "hdia_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 10
+  },
+  "hdia_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 0
+  },
+  "kalign_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 10
+  },
+  "kalign_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 0
+  }
+ },
+ "40/04002_LOG_131": {
+  "op": "40",
+  "case": "04002_LOG_131",
+  "part": "04002",
+  "hdia_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 10
+  },
+  "hdia_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 10
+  },
+  "kalign_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 10
+  },
+  "kalign_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 10
+  }
+ },
+ "40/04002_LOG_136": {
+  "op": "40",
+  "case": "04002_LOG_136",
+  "part": "04002",
+  "hdia_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 10
+  },
+  "hdia_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 0
+  },
+  "kalign_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 10
+  },
+  "kalign_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 0
+  }
+ },
+ "40/04004": {
+  "op": "40",
+  "case": "04004",
+  "part": "04004",
+  "hdia_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 8
+  },
+  "hdia_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 0
+  },
+  "kalign_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 8
+  },
+  "kalign_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 0
+  }
+ },
+ "40/04004_LOG_141": {
+  "op": "40",
+  "case": "04004_LOG_141",
+  "part": "04004",
+  "hdia_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 8
+  },
+  "hdia_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 0
+  },
+  "kalign_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 8
+  },
+  "kalign_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 0
+  }
+ },
+ "40/04004_LOG_142": {
+  "op": "40",
+  "case": "04004_LOG_142",
+  "part": "04004",
+  "hdia_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 8
+  },
+  "hdia_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 0
+  },
+  "kalign_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 8
+  },
+  "kalign_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 0
+  }
+ },
+ "40/04006": {
+  "op": "40",
+  "case": "04006",
+  "part": "04006",
+  "hdia_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 4
+  },
+  "hdia_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 0
+  },
+  "kalign_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 4
+  },
+  "kalign_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 0
+  }
+ },
+ "40/04006_LOG_133": {
+  "op": "40",
+  "case": "04006_LOG_133",
+  "part": "04006",
+  "hdia_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 4
+  },
+  "hdia_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 11
+  },
+  "kalign_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 4
+  },
+  "kalign_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 11
+  }
+ },
+ "40/04006_LOG_135": {
+  "op": "40",
+  "case": "04006_LOG_135",
+  "part": "04006",
+  "hdia_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 4
+  },
+  "hdia_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 0
+  },
+  "kalign_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 4
+  },
+  "kalign_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 0
+  }
+ },
+ "40/04007": {
+  "op": "40",
+  "case": "04007",
+  "part": "04007",
+  "hdia_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 8
+  },
+  "hdia_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 0
+  },
+  "kalign_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 8
+  },
+  "kalign_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 0
+  }
+ },
+ "40/04007_LOG_143": {
+  "op": "40",
+  "case": "04007_LOG_143",
+  "part": "04007",
+  "hdia_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 8
+  },
+  "hdia_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 0
+  },
+  "kalign_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 8
+  },
+  "kalign_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 0
+  }
+ },
+ "40/04010": {
+  "op": "40",
+  "case": "04010",
+  "part": "04010",
+  "hdia_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 7
+  },
+  "hdia_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 0
+  },
+  "kalign_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 7
+  },
+  "kalign_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 0
+  }
+ },
+ "40/04010_LOG_147": {
+  "op": "40",
+  "case": "04010_LOG_147",
+  "part": "04010",
+  "hdia_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 7
+  },
+  "hdia_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 0
+  },
+  "kalign_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 7
+  },
+  "kalign_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 2,
+   "tail_exp": 2,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 0
+  }
+ },
+ "50/05002": {
+  "op": "50",
+  "case": "05002",
+  "part": "05002",
+  "hdia_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 6,
+   "tail_exp": 6,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 9
+  },
+  "hdia_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 6,
+   "tail_exp": 6,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 0
+  },
+  "kalign_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 6,
+   "tail_exp": 6,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 9
+  },
+  "kalign_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 6,
+   "tail_exp": 6,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 0
+  }
+ },
+ "50/05002_LOG_132": {
+  "op": "50",
+  "case": "05002_LOG_132",
+  "part": "05002",
+  "hdia_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 6,
+   "tail_exp": 6,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 9
+  },
+  "hdia_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 6,
+   "tail_exp": 6,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 0
+  },
+  "kalign_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 6,
+   "tail_exp": 6,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 9
+  },
+  "kalign_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 6,
+   "tail_exp": 6,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 0
+  }
+ },
+ "50/05004": {
+  "op": "50",
+  "case": "05004",
+  "part": "05004",
+  "hdia_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 5,
+   "tail_exp": 5,
+   "bytes_equal_except_date": false,
+   "value_diff_lines": 1,
+   "details": [
+    {
+     "line": 78,
+     "mine": "P_G541 (1007.0, 1.2, 731.0, 3.0, 0.015, 0.008,0.147,\"\",\"\")",
+     "exp": "P_G541 (1007.0, 1.2, 731.0, 3.0, 0.015, 0.008,-0.001,\"\",\"\")",
+     "org": "P_G541 (1007.0, 1.2, 731.0, 3.0, 0.009, 0.014,0.073,\"\",\"\")"
+    }
+   ],
+   "exp_changed_lines": 9
+  },
+  "hdia_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 5,
+   "tail_exp": 5,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 0
+  },
+  "kalign_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 5,
+   "tail_exp": 5,
+   "bytes_equal_except_date": false,
+   "value_diff_lines": 1,
+   "details": [
+    {
+     "line": 78,
+     "mine": "P_G541 (1007.0, 1.2, 731.0, 3.0, 0.015, 0.008,0.147,\"\",\"\")",
+     "exp": "P_G541 (1007.0, 1.2, 731.0, 3.0, 0.015, 0.008,-0.001,\"\",\"\")",
+     "org": "P_G541 (1007.0, 1.2, 731.0, 3.0, 0.009, 0.014,0.073,\"\",\"\")"
+    }
+   ],
+   "exp_changed_lines": 9
+  },
+  "kalign_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 5,
+   "tail_exp": 5,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 0
+  }
+ },
+ "50/05004_LOG_140": {
+  "op": "50",
+  "case": "05004_LOG_140",
+  "part": "05004",
+  "hdia_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 5,
+   "tail_exp": 5,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 9
+  },
+  "hdia_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 5,
+   "tail_exp": 5,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 0
+  },
+  "kalign_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 5,
+   "tail_exp": 5,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 9
+  },
+  "kalign_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 5,
+   "tail_exp": 5,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 0
+  }
+ },
+ "50/05004_LOG_145": {
+  "op": "50",
+  "case": "05004_LOG_145",
+  "part": "05004",
+  "hdia_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 5,
+   "tail_exp": 5,
+   "bytes_equal_except_date": false,
+   "value_diff_lines": 1,
+   "details": [
+    {
+     "line": 78,
+     "mine": "P_G541 (1007.0, 1.2, 731.0, 3.0, 0.015, 0.008,0.147,\"\",\"\")",
+     "exp": "P_G541 (1007.0, 1.2, 731.0, 3.0, 0.015, 0.008,-0.001,\"\",\"\")",
+     "org": "P_G541 (1007.0, 1.2, 731.0, 3.0, 0.009, 0.014,0.073,\"\",\"\")"
+    }
+   ],
+   "exp_changed_lines": 9
+  },
+  "hdia_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 5,
+   "tail_exp": 5,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 0
+  },
+  "kalign_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 5,
+   "tail_exp": 5,
+   "bytes_equal_except_date": false,
+   "value_diff_lines": 1,
+   "details": [
+    {
+     "line": 78,
+     "mine": "P_G541 (1007.0, 1.2, 731.0, 3.0, 0.015, 0.008,0.147,\"\",\"\")",
+     "exp": "P_G541 (1007.0, 1.2, 731.0, 3.0, 0.015, 0.008,-0.001,\"\",\"\")",
+     "org": "P_G541 (1007.0, 1.2, 731.0, 3.0, 0.009, 0.014,0.073,\"\",\"\")"
+    }
+   ],
+   "exp_changed_lines": 9
+  },
+  "kalign_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 5,
+   "tail_exp": 5,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 0
+  }
+ },
+ "50/05006": {
+  "op": "50",
+  "case": "05006",
+  "part": "05006",
+  "hdia_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 3,
+   "tail_exp": 3,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 11
+  },
+  "hdia_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 3,
+   "tail_exp": 3,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 1
+  },
+  "kalign_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 3,
+   "tail_exp": 3,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 11
+  },
+  "kalign_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 3,
+   "tail_exp": 3,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 1
+  }
+ },
+ "50/05006_LOG_137": {
+  "op": "50",
+  "case": "05006_LOG_137",
+  "part": "05006",
+  "hdia_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 3,
+   "tail_exp": 3,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 11
+  },
+  "hdia_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 3,
+   "tail_exp": 3,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 1
+  },
+  "kalign_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 3,
+   "tail_exp": 3,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 11
+  },
+  "kalign_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 3,
+   "tail_exp": 3,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 1
+  }
+ },
+ "50/05008": {
+  "op": "50",
+  "case": "05008",
+  "part": "05008",
+  "hdia_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 4,
+   "tail_exp": 4,
+   "bytes_equal_except_date": false,
+   "value_diff_lines": 1,
+   "details": [
+    {
+     "line": 78,
+     "mine": "P_G541 (1007.0, 1.2, 731.0, 3.0, 0.012, -0.016, -0.005,\"\",\"\")",
+     "exp": "P_G541 (1007.0, 1.2, 731.0, 3.0, 0.012, -0.016, 0.135,\"\",\"\")",
+     "org": "P_G541 (1007.0, 1.2, 731.0, 3.0, 0.001, -0.014, 0.065,\"\",\"\")"
+    }
+   ],
+   "exp_changed_lines": 11
+  },
+  "hdia_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 4,
+   "tail_exp": 4,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 0
+  },
+  "kalign_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 4,
+   "tail_exp": 4,
+   "bytes_equal_except_date": false,
+   "value_diff_lines": 1,
+   "details": [
+    {
+     "line": 78,
+     "mine": "P_G541 (1007.0, 1.2, 731.0, 3.0, 0.012, -0.016, -0.005,\"\",\"\")",
+     "exp": "P_G541 (1007.0, 1.2, 731.0, 3.0, 0.012, -0.016, 0.135,\"\",\"\")",
+     "org": "P_G541 (1007.0, 1.2, 731.0, 3.0, 0.001, -0.014, 0.065,\"\",\"\")"
+    }
+   ],
+   "exp_changed_lines": 11
+  },
+  "kalign_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 4,
+   "tail_exp": 4,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 0
+  }
+ },
+ "50/05008_LOG_150": {
+  "op": "50",
+  "case": "05008_LOG_150",
+  "part": "05008",
+  "hdia_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 4,
+   "tail_exp": 4,
+   "bytes_equal_except_date": false,
+   "value_diff_lines": 1,
+   "details": [
+    {
+     "line": 78,
+     "mine": "P_G541 (1007.0, 1.2, 731.0, 3.0, 0.012, -0.016, -0.005,\"\",\"\")",
+     "exp": "P_G541 (1007.0, 1.2, 731.0, 3.0, 0.012, -0.016, 0.135,\"\",\"\")",
+     "org": "P_G541 (1007.0, 1.2, 731.0, 3.0, 0.001, -0.014, 0.065,\"\",\"\")"
+    }
+   ],
+   "exp_changed_lines": 11
+  },
+  "hdia_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 4,
+   "tail_exp": 4,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 0
+  },
+  "kalign_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 4,
+   "tail_exp": 4,
+   "bytes_equal_except_date": false,
+   "value_diff_lines": 1,
+   "details": [
+    {
+     "line": 78,
+     "mine": "P_G541 (1007.0, 1.2, 731.0, 3.0, 0.012, -0.016, -0.005,\"\",\"\")",
+     "exp": "P_G541 (1007.0, 1.2, 731.0, 3.0, 0.012, -0.016, 0.135,\"\",\"\")",
+     "org": "P_G541 (1007.0, 1.2, 731.0, 3.0, 0.001, -0.014, 0.065,\"\",\"\")"
+    }
+   ],
+   "exp_changed_lines": 11
+  },
+  "kalign_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 4,
+   "tail_exp": 4,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 0
+  }
+ },
+ "50/05010": {
+  "op": "50",
+  "case": "05010",
+  "part": "05010",
+  "hdia_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 3,
+   "tail_exp": 3,
+   "bytes_equal_except_date": false,
+   "value_diff_lines": 1,
+   "details": [
+    {
+     "line": 78,
+     "mine": "P_G541 (1007.0, 1.2, 731.0, 3.0, -0.032, 0.044, -0.088,\"\",\"\")",
+     "exp": "P_G541 (1007.0, 1.2, 731.0, 3.0, -0.032, 0.044, 0.02,\"\",\"\")",
+     "org": "P_G541 (1007.0, 1.2, 731.0, 3.0, -0.031, 0.034, -0.034,\"\",\"\")"
+    }
+   ],
+   "exp_changed_lines": 10
+  },
+  "hdia_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 3,
+   "tail_exp": 3,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 1
+  },
+  "kalign_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 3,
+   "tail_exp": 3,
+   "bytes_equal_except_date": false,
+   "value_diff_lines": 1,
+   "details": [
+    {
+     "line": 78,
+     "mine": "P_G541 (1007.0, 1.2, 731.0, 3.0, -0.032, 0.044, -0.088,\"\",\"\")",
+     "exp": "P_G541 (1007.0, 1.2, 731.0, 3.0, -0.032, 0.044, 0.02,\"\",\"\")",
+     "org": "P_G541 (1007.0, 1.2, 731.0, 3.0, -0.031, 0.034, -0.034,\"\",\"\")"
+    }
+   ],
+   "exp_changed_lines": 10
+  },
+  "kalign_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 3,
+   "tail_exp": 3,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 1
+  }
+ },
+ "50/05010_LOG_160": {
+  "op": "50",
+  "case": "05010_LOG_160",
+  "part": "05010",
+  "hdia_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 3,
+   "tail_exp": 3,
+   "bytes_equal_except_date": false,
+   "value_diff_lines": 1,
+   "details": [
+    {
+     "line": 78,
+     "mine": "P_G541 (1007.0, 1.2, 731.0, 3.0, -0.032, 0.044, -0.088,\"\",\"\")",
+     "exp": "P_G541 (1007.0, 1.2, 731.0, 3.0, -0.032, 0.044, 0.02,\"\",\"\")",
+     "org": "P_G541 (1007.0, 1.2, 731.0, 3.0, -0.031, 0.034, -0.034,\"\",\"\")"
+    }
+   ],
+   "exp_changed_lines": 10
+  },
+  "hdia_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 3,
+   "tail_exp": 3,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 1
+  },
+  "kalign_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 3,
+   "tail_exp": 3,
+   "bytes_equal_except_date": false,
+   "value_diff_lines": 1,
+   "details": [
+    {
+     "line": 78,
+     "mine": "P_G541 (1007.0, 1.2, 731.0, 3.0, -0.032, 0.044, -0.088,\"\",\"\")",
+     "exp": "P_G541 (1007.0, 1.2, 731.0, 3.0, -0.032, 0.044, 0.02,\"\",\"\")",
+     "org": "P_G541 (1007.0, 1.2, 731.0, 3.0, -0.031, 0.034, -0.034,\"\",\"\")"
+    }
+   ],
+   "exp_changed_lines": 10
+  },
+  "kalign_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 3,
+   "tail_exp": 3,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 1
+  }
+ },
+ "60/06002": {
+  "op": "60",
+  "case": "06002",
+  "part": "06002",
+  "hdia_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 4,
+   "tail_exp": 4,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 2
+  },
+  "hdia_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 4,
+   "tail_exp": 4,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 0
+  },
+  "kalign_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 4,
+   "tail_exp": 4,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 2
+  },
+  "kalign_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 4,
+   "tail_exp": 4,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 0
+  }
+ },
+ "60/06002_LOG_134": {
+  "op": "60",
+  "case": "06002_LOG_134",
+  "part": "06002",
+  "hdia_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 4,
+   "tail_exp": 4,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 2
+  },
+  "hdia_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 4,
+   "tail_exp": 4,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 0
+  },
+  "kalign_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 4,
+   "tail_exp": 4,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 2
+  },
+  "kalign_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 4,
+   "tail_exp": 4,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 0
+  }
+ },
+ "60/06004": {
+  "op": "60",
+  "case": "06004",
+  "part": "06004",
+  "hdia_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 3,
+   "tail_exp": 3,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 3
+  },
+  "hdia_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 3,
+   "tail_exp": 3,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 1
+  },
+  "kalign_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 3,
+   "tail_exp": 3,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 3
+  },
+  "kalign_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 3,
+   "tail_exp": 3,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 1
+  }
+ },
+ "60/06004_LOG_139": {
+  "op": "60",
+  "case": "06004_LOG_139",
+  "part": "06004",
+  "hdia_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 3,
+   "tail_exp": 3,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 3
+  },
+  "hdia_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 3,
+   "tail_exp": 3,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 1
+  },
+  "kalign_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 3,
+   "tail_exp": 3,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 3
+  },
+  "kalign_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 3,
+   "tail_exp": 3,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 1
+  }
+ },
+ "60/06006": {
+  "op": "60",
+  "case": "06006",
+  "part": "06006",
+  "hdia_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 3,
+   "tail_exp": 3,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 3
+  },
+  "hdia_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 3,
+   "tail_exp": 3,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 1
+  },
+  "kalign_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 3,
+   "tail_exp": 3,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 3
+  },
+  "kalign_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 3,
+   "tail_exp": 3,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 1
+  }
+ },
+ "60/06006_LOG_138": {
+  "op": "60",
+  "case": "06006_LOG_138",
+  "part": "06006",
+  "hdia_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 3,
+   "tail_exp": 3,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 3
+  },
+  "hdia_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 3,
+   "tail_exp": 3,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 1
+  },
+  "kalign_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 3,
+   "tail_exp": 3,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 3
+  },
+  "kalign_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 3,
+   "tail_exp": 3,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 1
+  }
+ },
+ "60/06008": {
+  "op": "60",
+  "case": "06008",
+  "part": "06008",
+  "hdia_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 4,
+   "tail_exp": 4,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 3
+  },
+  "hdia_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 4,
+   "tail_exp": 4,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 1
+  },
+  "kalign_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 4,
+   "tail_exp": 4,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 3
+  },
+  "kalign_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 4,
+   "tail_exp": 4,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 1
+  }
+ },
+ "60/06008_LOG_144": {
+  "op": "60",
+  "case": "06008_LOG_144",
+  "part": "06008",
+  "hdia_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 4,
+   "tail_exp": 4,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 3
+  },
+  "hdia_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 4,
+   "tail_exp": 4,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 1
+  },
+  "kalign_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 4,
+   "tail_exp": 4,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 3
+  },
+  "kalign_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 4,
+   "tail_exp": 4,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 1
+  }
+ },
+ "60/06010": {
+  "op": "60",
+  "case": "06010",
+  "part": "06010",
+  "hdia_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 4,
+   "tail_exp": 4,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 2
+  },
+  "hdia_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 4,
+   "tail_exp": 4,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 0
+  },
+  "kalign_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 4,
+   "tail_exp": 4,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 2
+  },
+  "kalign_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 4,
+   "tail_exp": 4,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 0
+  }
+ },
+ "60/06010_LOG_149": {
+  "op": "60",
+  "case": "06010_LOG_149",
+  "part": "06010",
+  "hdia_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 4,
+   "tail_exp": 4,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 2
+  },
+  "hdia_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 4,
+   "tail_exp": 4,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 0
+  },
+  "kalign_7513": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 4,
+   "tail_exp": 4,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 2
+  },
+  "kalign_7013": {
+   "equal_bytes": false,
+   "date_only": 1,
+   "tail_mine": 4,
+   "tail_exp": 4,
+   "bytes_equal_except_date": true,
+   "value_diff_lines": 0,
+   "details": [],
+   "exp_changed_lines": 0
+  }
+ }
+}
