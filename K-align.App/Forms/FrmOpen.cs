@@ -1,6 +1,7 @@
 using System;
 using System.Drawing;
 using System.IO;
+using System.Text.RegularExpressions;
 using System.Windows.Forms;
 
 namespace KAlign.App
@@ -50,6 +51,16 @@ namespace KAlign.App
             // ---- 측정 데이터 카드
             var cardCmm = new SectionBox { Caption = "측정 데이터", Location = new Point(m, cardOp.Bottom + 12), Size = new Size(cw, 92) };
             textBoxCMMDataPathName = MakeFileRow(cardCmm, "측정 데이터 파일", 16, delegate { openFileDialog(textBoxCMMDataPathName, "측정 데이터 파일 열기", "Text files (*.txt)|*.txt|All files (*.*)|*.*"); });
+
+            // 측정 데이터 카드 제목은 파일 경로 변경 및 최초 복원 시 자동 갱신한다.
+            textBoxCMMDataPathName.TextChanged += delegate
+            {
+                string info = GetCMMFileInfo(textBoxCMMDataPathName.Text.Trim());
+                cardCmm.Caption = string.IsNullOrEmpty(info)
+                    ? "측정 데이터"
+                    : $"측정 데이터 ({info})";
+                cardCmm.Invalidate();
+            };
 
             // ---- 보정 데이터 카드
             var cardNc = new SectionBox { Caption = "보정 대상 NC", Location = new Point(m, cardCmm.Bottom + 12), Size = new Size(cw, 134) };
@@ -139,11 +150,24 @@ namespace KAlign.App
                 }
                 else
                 {
+                    string correction = "";
+
                     if (File.Exists(path))
+                    {
                         name = Path.GetFileName(path);
+
+                        if (caption == "좌표 보정 파일")
+                            correction = GetNCCorrectionType(path, "G541");
+                        else if (caption == "개별 보정 파일")
+                            correction = GetNCCorrectionType(path, "G441");
+                    }
+
                     l.Text = string.IsNullOrEmpty(name)
                         ? caption
                         : $"{caption} ({name})";
+
+                    if (!string.IsNullOrEmpty(correction))
+                        l.Text += " - " + correction;
                 }
             };
 
@@ -152,6 +176,72 @@ namespace KAlign.App
             card.Controls.Add(tb);
             card.Controls.Add(b);
             return tb;
+        }
+
+        private static string GetCMMFileInfo(string path)
+        {
+            if (!File.Exists(path)) return "";
+
+            try
+            {
+                var rx = new Regex(
+                    @"(?<![A-Za-z0-9_])SN=" +
+                    @"(HTH|HNU)(10|20|30)([0-9]{3})([0-9]{2})" +
+                    @"M([0-9]{2})D([0-9]{8})" +
+                    @"(WI|WB|WC|HI|HB|HC|GI|GB|GC)([0-9]{4})" +
+                    @"(?![A-Za-z0-9_])");
+
+                foreach (string line in File.ReadLines(path, KAlign.Core.Common.Util.DetectEncoding(path)))
+                {
+                    Match m = rx.Match(line);
+                    if (!m.Success) continue;
+
+                    string factory = m.Groups[1].Value == "HTH" ? "화성쎄타" : "화성누우";
+                    string part = m.Groups[2].Value == "10" ? "블럭"
+                        : m.Groups[2].Value == "20" ? "헤드" : "크랑크";
+                    string operation = m.Groups[3].Value;
+                    string machine = m.Groups[4].Value;
+                    string model = m.Groups[5].Value;
+                    string date = m.Groups[6].Value;
+                    string state = m.Groups[7].Value;
+                    string sequence = m.Groups[8].Value;
+
+                    return $"공장={factory}, 부위={part}, 공정={operation}, 호기={machine}, " +
+                           $"모델={model}, 날짜={date}, 데이터상태={state}, 순번={sequence}";
+                }
+                return "";
+            }
+            catch (Exception ex)
+            {
+                OutputLog.Write("측정 데이터 분석 실패: " + ex.Message);
+                return "";
+            }
+        }
+
+        private static string GetNCCorrectionType(string path, string code)
+        {
+            try
+            {
+                var rx = new Regex(
+                    @"^\s*(P_)?" + Regex.Escape(code) + @"(?![0-9])");
+
+                foreach (string line in File.ReadLines(
+                    path, KAlign.Core.Common.Util.DetectEncoding(path)))
+                {
+                    Match m = rx.Match(line);
+
+                    if (m.Success)
+                        return m.Groups[1].Success
+                            ? "지멘스 보정"
+                            : "화낙 보정";
+                }
+            }
+            catch (Exception ex)
+            {
+                OutputLog.Write("NC 보정 파일 분석 실패: " + ex.Message);
+            }
+
+            return "";
         }
 
         private const string LastOpenedSection = "LastOpenedFiles";
