@@ -76,7 +76,6 @@ namespace KAlign.App
             Controls.Add(btnCancel);
             AcceptButton = null;
 
-            comboBoxOperationName.SelectedIndexChanged += delegate { setOperationPathName(comboBoxOperationName.Text); };
             Load += FrmOpen_Load;
             Shown += delegate { btnOK.Focus(); };
         }
@@ -106,11 +105,48 @@ namespace KAlign.App
         private static TextBox MakeFileRow(Control card, string caption, int top, EventHandler browse)
         {
             Label l = UiKit.MakeLabel(caption, true);
+
+            l.AutoSize = true;
             l.Location = new Point(16, SectionBox.TitleHeight - 2 + (top > 16 ? top - 16 : 0));
             var tb = new TextBox { BorderStyle = BorderStyle.FixedSingle, Font = UiKit.Body, BackColor = Color.White, ForeColor = ThemeColors.crText };
             tb.SetBounds(16, l.Top + 18, card.Width - 16 * 2 - 118, 26);
             var b = new RoundButton { Text = "찾아보기", Icon = IconKind.Folder, Kind = ButtonKind.Secondary, Size = new Size(106, 30) };
             b.Location = new Point(tb.Right + 8, tb.Top - 2);
+
+            tb.TextChanged += delegate
+            {
+                string path = tb.Text.Trim();
+                string name = "";
+                if (caption == "이미지 폴더")
+                {
+                    if (Directory.Exists(path))
+                    {
+                        name = Path.GetFileName(path.TrimEnd(
+                            Path.DirectorySeparatorChar,
+                            Path.AltDirectorySeparatorChar));
+                        if (string.IsNullOrEmpty(name))
+                            name = path;
+                    }
+
+                    SectionBox section = card as SectionBox;
+                    if (section != null)
+                    {
+                        section.Caption = string.IsNullOrEmpty(name)
+                            ? "썸네일 이미지 (선택)"
+                            : $"썸네일 이미지 (선택) ({name})";
+                        section.Invalidate();
+                    }
+                }
+                else
+                {
+                    if (File.Exists(path))
+                        name = Path.GetFileName(path);
+                    l.Text = string.IsNullOrEmpty(name)
+                        ? caption
+                        : $"{caption} ({name})";
+                }
+            };
+
             b.Click += browse;
             card.Controls.Add(l);
             card.Controls.Add(tb);
@@ -118,22 +154,73 @@ namespace KAlign.App
             return tb;
         }
 
+        private const string LastOpenedSection = "LastOpenedFiles";
+
         private void FrmOpen_Load(object sender, EventArgs e)
         {
-            if (comboBoxColumn.Items.Count > 0) comboBoxColumn.SelectedIndex = 0;
-            if (comboBoxMachineNo.Items.Count > 0) comboBoxMachineNo.SelectedIndex = 0;
-            if (comboBoxOperationName.Items.Count > 0) comboBoxOperationName.SelectedIndex = 0;
+            if (!AppEnv.Headless) AppEnv.LoadConfig();
+            SelectSavedItem(comboBoxOperationName, "LastOperation", "40");
+            SelectSavedItem(comboBoxColumn, "LastColumn", "A");
+            SelectSavedItem(comboBoxMachineNo, "LastMachine", "1");
+
+            setOperationPathName(comboBoxOperationName.Text);
+
+            comboBoxOperationName.SelectedIndexChanged += delegate { setOperationPathName(comboBoxOperationName.Text); };
+        }
+
+        private static void SelectSavedItem(ComboBox combo, string key, string fallback)
+        {
+            if (combo.Items.Count == 0) return;
+            string value = AppEnv.Config.Get(LastOpenedSection, key, fallback);
+            int index = combo.Items.IndexOf(value);
+            combo.SelectedIndex = index >= 0 ? index : 0;
+        }
+
+        private static string RestorePath(string op, string lastKey, string defaultKey, bool folder)
+        {
+            var cfg = AppEnv.Config;
+            string path = cfg.Get(LastOpenedSection, op + "_" + lastKey, "");
+            if (folder ? Directory.Exists(path) : File.Exists(path)) return path;
+            return cfg.Get("DefaultFolderPath", op + "_" + defaultKey, "");
         }
 
         private void setOperationPathName(string op)
         {
-            var cfg = AppEnv.Config;
-            const string sec = "DefaultFolderPath";
-            if (!cfg.Sections.ContainsKey(sec)) return;
-            if (cfg.Has(sec, op + "_CMMFolder")) textBoxCMMDataPathName.Text = cfg.Get(sec, op + "_CMMFolder");
-            if (cfg.Has(sec, op + "_CoordinateFolder")) textBoxCoordinatePathName.Text = cfg.Get(sec, op + "_CoordinateFolder");
-            if (cfg.Has(sec, op + "_FeatureFolder")) textBoxFeaturePathName.Text = cfg.Get(sec, op + "_FeatureFolder");
-            if (cfg.Has(sec, op + "_ImageFolder")) textBoxImagePathName.Text = cfg.Get(sec, op + "_ImageFolder");
+            textBoxCMMDataPathName.Text = RestorePath(op, "CMMFile", "CMMFolder", false);
+            textBoxCoordinatePathName.Text = RestorePath(op, "CoordinateFile", "CoordinateFolder", false);
+            textBoxFeaturePathName.Text = RestorePath(op, "FeatureFile", "FeatureFolder", false);
+            textBoxImagePathName.Text = RestorePath(op, "ImageFolder", "ImageFolder", true);
+        }
+
+        private void SaveLastOpenedFiles()
+        {
+            // 개발용 자동 시나리오가 실제 사용자 설정을 덮어쓰지 않도록 한다.
+            if (AppEnv.Headless) return;
+            string op = comboBoxOperationName.Text;
+            try
+            {
+                bool ok = true;
+                ok &= AppEnv.WriteConfig(LastOpenedSection, "LastOperation", op);
+                ok &= AppEnv.WriteConfig(LastOpenedSection, "LastColumn", comboBoxColumn.Text);
+                ok &= AppEnv.WriteConfig(LastOpenedSection, "LastMachine", comboBoxMachineNo.Text);
+                ok &= AppEnv.WriteConfig(LastOpenedSection, op + "_CMMFile", textBoxCMMDataPathName.Text);
+                ok &= AppEnv.WriteConfig(LastOpenedSection, op + "_CoordinateFile", textBoxCoordinatePathName.Text);
+                ok &= AppEnv.WriteConfig(LastOpenedSection, op + "_FeatureFile", textBoxFeaturePathName.Text);
+                ok &= AppEnv.WriteConfig(LastOpenedSection, op + "_ImageFolder", textBoxImagePathName.Text);
+                AppEnv.LoadConfig();
+                if (!ok)
+                {
+                    string message = "마지막 파일 경로 저장 실패: Config.ini 쓰기 권한을 확인하세요.\n" + AppEnv.ConfigPath;
+                    OutputLog.Write(message);
+                    Msg.Show(message);
+                }
+            }
+            catch (Exception ex)
+            {
+                string message = "마지막 파일 경로 저장 실패: " + ex.Message + "\n" + AppEnv.ConfigPath;
+                OutputLog.Write(message);
+                Msg.Show(message);
+            }
         }
 
         private void openFileDialog(TextBox tb, string title, string filter)
@@ -142,27 +229,26 @@ namespace KAlign.App
             {
                 dlg.Title = title;
                 dlg.Filter = filter;
-                dlg.FilterIndex = 1;
-                dlg.Multiselect = false;
-                dlg.CheckFileExists = true;
-                dlg.CheckPathExists = true;
+                dlg.RestoreDirectory = true;
+
                 string t = tb.Text;
-                if (!string.IsNullOrWhiteSpace(t))
+
+                if (File.Exists(t))
                 {
-                    if (File.Exists(t))
-                    {
-                        Directory.SetCurrentDirectory(Path.GetDirectoryName(t));
-                        dlg.InitialDirectory = Path.GetDirectoryName(t);
-                        dlg.FileName = t;
-                    }
-                    else if (Directory.Exists(t))
-                    {
-                        Directory.SetCurrentDirectory(t);
-                        dlg.InitialDirectory = t;
-                        dlg.FileName = "";
-                    }
+                    dlg.InitialDirectory = Path.GetDirectoryName(
+                        Path.GetFullPath(t));
+
+                    dlg.FileName = t;
                 }
-                if (dlg.ShowDialog(this) == DialogResult.OK) tb.Text = dlg.FileName;
+                else if (Directory.Exists(t))
+                {
+                    dlg.InitialDirectory = t;
+                }
+
+                if (dlg.ShowDialog(this) == DialogResult.OK)
+                {
+                    tb.Text = dlg.FileName;
+                }
             }
         }
 
@@ -184,27 +270,33 @@ namespace KAlign.App
 
         private void btnOK_Click(object sender, EventArgs e)
         {
-            if (string.IsNullOrEmpty(textBoxCMMDataPathName.Text) || !File.Exists(textBoxCMMDataPathName.Text))
+            if (!File.Exists(textBoxCMMDataPathName.Text))
             {
                 Msg.Show("측정 데이터 파일의 경로가 없거나 파일을 열 수 없습니다.");
                 focusAndSelectAll(textBoxCMMDataPathName);
                 return;
             }
-            if (string.IsNullOrEmpty(textBoxCoordinatePathName.Text) || !File.Exists(textBoxCoordinatePathName.Text))
+
+            if (!File.Exists(textBoxCoordinatePathName.Text))
             {
                 Msg.Show("좌표 보정에 필요한 파일의 경로가 없거나 파일을 열 수 없습니다.");
                 focusAndSelectAll(textBoxCoordinatePathName);
                 return;
             }
-            if (string.IsNullOrEmpty(textBoxFeaturePathName.Text) || !File.Exists(textBoxFeaturePathName.Text))
+
+            if (!File.Exists(textBoxFeaturePathName.Text))
             {
                 Msg.Show("개별 보정에 필요한 파일의 경로가 없거나 파일을 열 수 없습니다.");
                 focusAndSelectAll(textBoxFeaturePathName);
                 return;
             }
+
             // 원본은 폴더 경로에도 File.Exists 를 써서 유효한 폴더여도 항상 이 로그가 나온다. 폴더는 Directory.Exists 로 확인한다.
-            if (string.IsNullOrEmpty(textBoxImagePathName.Text) || !Directory.Exists(textBoxImagePathName.Text))
+            if (!Directory.Exists(textBoxImagePathName.Text))
                 OutputLog.Write("썸네일 이미지 폴더 설정이 되어 있지 않아 이미지를 표시하지 않습니다.");
+
+            SaveLastOpenedFiles();
+
             DialogResult = DialogResult.OK;
             Close();
         }

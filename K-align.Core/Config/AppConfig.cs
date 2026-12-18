@@ -23,6 +23,8 @@ namespace KAlign.Core.Config
             Encoding enc;
             if (b.Length >= 2 && b[0] == 0xFF && b[1] == 0xFE) enc = Encoding.Unicode;
             else if (b.Length >= 2 && b[0] == 0xFE && b[1] == 0xFF) enc = Encoding.BigEndianUnicode;
+            else if (b.Length >= 3 && b[0] == 0xEF && b[1] == 0xBB && b[2] == 0xBF)
+                enc = new UTF8Encoding(true, true);
             else enc = Util.DetectEncoding(path);
             return Parse(enc.GetString(b));
         }

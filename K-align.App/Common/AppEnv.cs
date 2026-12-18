@@ -125,13 +125,71 @@ namespace KAlign.App
         [DllImport("kernel32.dll", CharSet = CharSet.Unicode)]
         private static extern bool WritePrivateProfileString(string section, string key, string val, string file);
 
+        private static readonly object ConfigWriteLock = new object();
+        /// <summary>UTF-8 BOM으로 설정을 저장하고 기존 주석과 설정을 유지한다.</summary>
         /// <summary>Config.ini 에 한 값을 쓰고 메모리 사전도 갱신한다.</summary>
         public static bool WriteConfig(string section, string key, string value)
         {
-            bool ok = WritePrivateProfileString(section, key, value, ConfigPath);
-            Dictionary<string, string> sec;
-            if (ok && Config.Sections.TryGetValue(section, out sec)) sec[key] = value;
-            return ok;
+            lock (ConfigWriteLock)
+            {
+                string temp = null;
+                try
+                {
+                    string path = ConfigPath;
+                    var encoding = new UTF8Encoding(true, true);
+                    var lines = File.Exists(path)
+                        ? new List<string>(File.ReadAllLines(path, encoding))
+                        : new List<string>();
+                    string current = null;
+                    int insertAt = -1;
+                    int found = -1;
+                    for (int i = 0; i < lines.Count; i++)
+                    {
+                        string line = lines[i].Trim();
+                        if (line.StartsWith("[") && line.EndsWith("]"))
+                        {
+                            current = line.Substring(1, line.Length - 2).Trim();
+                        }
+                        if (!string.Equals(current, section, StringComparison.OrdinalIgnoreCase))
+                            continue;
+                        insertAt = i + 1;
+                        if (line.StartsWith("#") || line.StartsWith(";")) continue;
+                        int eq = line.IndexOf('=');
+                        if (eq > 0 && string.Equals(line.Substring(0, eq).Trim(), key,
+                            StringComparison.OrdinalIgnoreCase)) found = i;
+                    }
+                    string entry = key + " = " + (value ?? "");
+                    if (found >= 0) lines[found] = entry;
+                    else if (insertAt >= 0) lines.Insert(insertAt, entry);
+                    else
+                    {
+                        if (lines.Count > 0) lines.Add("");
+                        lines.Add("[" + section + "]");
+                        lines.Add(entry);
+                    }
+                    temp = path + "." + Guid.NewGuid().ToString("N") + ".tmp";
+                    File.WriteAllLines(temp, lines, encoding);
+                    if (File.Exists(path)) File.Replace(temp, path, null);
+                    else File.Move(temp, path);
+                    Dictionary<string, string> sec;
+                    if (!Config.Sections.TryGetValue(section, out sec))
+                    {
+                        sec = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+                        Config.Sections[section] = sec;
+                    }
+                    sec[key] = value ?? "";
+                    return true;
+                }
+                catch (Exception ex)
+                {
+                    OutputLog.Write("Config.ini 저장 실패: " + ex.Message);
+                    return false;
+                }
+                finally
+                {
+                    if (temp != null) { try { File.Delete(temp); } catch { } }
+                }
+            }
         }
     }
 

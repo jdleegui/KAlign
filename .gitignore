@@ -13,3 +13,4 @@ shots/
 # 기본 설정 K-align.App/Config.ini 는 저장소에 포함한다(계정·암호 없음, 서버 전송 기본 꺼짐).
 # 서버·설비 계정이 필요해지면 이 파일에 쓰지 말고 별도 파일로 두고 여기에 제외 규칙을 추가한다.
 K-align.App/bin/**/Config.ini
+K-align.Tests/app.config
